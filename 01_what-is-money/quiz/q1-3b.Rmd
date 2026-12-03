@@ -1,0 +1,28 @@
+Question
+========
+"There is no magic money tree" (Theresa May, 2017). Which imaginary is doing the argumentative work in this statement?
+
+Answerlist
+----------
+* Metallist: money is a scarce thing that the state must collect before it can spend
+* Chartalist: the state is the currency issuer
+* Money commons: money is a democratically governed infrastructure
+* None: the statement is purely technical
+
+Solution
+========
+The phrase treats public money as a fixed, scarce stock that must first be raised from taxpayers, the household analogy that follows from the Metallist imaginary.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: There is no magic money tree (Theresa
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

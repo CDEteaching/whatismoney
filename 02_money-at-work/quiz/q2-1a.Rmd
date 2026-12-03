@@ -1,0 +1,28 @@
+Question
+========
+According to the Bank of England (McLeay et al. 2014), how does bank lending actually work?
+
+Answerlist
+----------
+* Bank lending creates a matching deposit, thereby creating new money
+* Banks lend out pre-existing deposits collected from savers
+* Only central banks can create new money
+* Banks must hold 100% reserves against every loan
+
+Solution
+========
+"Whenever a bank makes a loan, it simultaneously creates a matching deposit in the borrower's bank account, thereby creating new money." Loans create deposits, not the other way round.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: According to the Bank of England (McLeay
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

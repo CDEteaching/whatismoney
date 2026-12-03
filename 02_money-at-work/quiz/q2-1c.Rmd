@@ -1,0 +1,28 @@
+Question
+========
+You take out a loan of CHF 10,000. How does this look from the bank's perspective?
+
+Answerlist
+----------
+* Your loan is an asset for the bank (a claim on you); the deposit in your account is a liability (the bank owes you cash)
+* Your loan is a liability for the bank; your deposit is an asset
+* The bank transfers CHF 10,000 from another customer's savings account to yours
+* The bank has to borrow CHF 10,000 from the central bank first
+
+Solution
+========
+Two promises come into existence at the same time: you owe the bank (its asset), and the bank owes you cash on demand (its liability).
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: You take out a loan of CHF 10,000. How d
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

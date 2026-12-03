@@ -1,0 +1,28 @@
+Question
+========
+What role did demurrage play in the Wörgl scrip?
+
+Answerlist
+----------
+* Notes lost value monthly unless a stamp was bought, which penalised hoarding and sped up circulation
+* It rewarded people for saving the currency
+* It converted the scrip into gold on demand
+* It fixed the exchange rate to the Austrian schilling
+
+Solution
+========
+A charge of 1% per month made holding the scrip costly, so people spent it forward.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What role did demurrage play in the Wörg
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

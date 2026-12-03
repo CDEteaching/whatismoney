@@ -1,0 +1,2663 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Redesigning Money – What Is Money?</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../04_money-commons/4_chapter.html" rel="next">
+<link href="../02_money-at-work/2_chapter.html" rel="prev">
+<link href="../images/cdelogo_e.png" rel="icon" type="image/png">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d18980ec2ddd166e1e4ab3dad7ac7cb3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-7a71dccf7913d4dcf1cbe071b9ef3f19.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-d18980ec2ddd166e1e4ab3dad7ac7cb3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../webex.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../01_what-is-money/1_chapter.html">Self-paced course</a></li><li class="breadcrumb-item"><a href="../03_redesigning-money/3_chapter.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Redesigning Money</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/cdelogo_e.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">What Is Money?</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/CDEteaching/whatismoney/issues/new" title="Report issue" class="quarto-navigation-tool px-1" aria-label="Report issue"><i class="bi bi-bug"></i></a>
+    <a href="https://github.com/CDEteaching/whatismoney" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Self-paced course</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01_what-is-money/1_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">What Is Money, Really?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../02_money-at-work/2_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">How Is Money Made to Work?</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03_redesigning-money/3_chapter.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Redesigning Money</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04_money-commons/4_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Money Commons</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../05_money-sustainability/5_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Money for Sustainability</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06_trading-floor/6_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Classroom Experiment: The Trading Floor</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../07_takeaways/7_chapter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Key Takeaways</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Spring course (in person)</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spring course overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/session-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Session 1: Playing with money</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/session-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Session 2: The Swiss debt brake on trial</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/session-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Session 3: Currency design studio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/session-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Session 4: Money for sustainability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../spring/handins.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hand-ins and assignments</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#why-redesign-money-private-bank-money-drives-unsustainability" id="toc-why-redesign-money-private-bank-money-drives-unsustainability" class="nav-link active" data-scroll-target="#why-redesign-money-private-bank-money-drives-unsustainability"><span class="header-section-number">3.1</span> Why redesign money? Private bank money drives unsustainability</a></li>
+  <li><a href="#three-types-of-complementary-currency" id="toc-three-types-of-complementary-currency" class="nav-link" data-scroll-target="#three-types-of-complementary-currency"><span class="header-section-number">3.2</span> Three Types of Complementary Currency</a>
+  <ul class="collapse">
+  <li><a href="#citizen-money" id="toc-citizen-money" class="nav-link" data-scroll-target="#citizen-money"><span class="header-section-number">3.2.1</span> Citizen money</a></li>
+  <li><a href="#municipal-money" id="toc-municipal-money" class="nav-link" data-scroll-target="#municipal-money"><span class="header-section-number">3.2.2</span> Municipal money</a></li>
+  <li><a href="#algorithmic-money" id="toc-algorithmic-money" class="nav-link" data-scroll-target="#algorithmic-money"><span class="header-section-number">3.2.3</span> Algorithmic money</a></li>
+  </ul></li>
+  <li><a href="#comparing-monetary-architectures" id="toc-comparing-monetary-architectures" class="nav-link" data-scroll-target="#comparing-monetary-architectures"><span class="header-section-number">3.3</span> Comparing Monetary Architectures</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/CDEteaching/whatismoney/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../01_what-is-money/1_chapter.html">Self-paced course</a></li><li class="breadcrumb-item"><a href="../03_redesigning-money/3_chapter.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Redesigning Money</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Redesigning Money</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="why-redesign-money-private-bank-money-drives-unsustainability" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="why-redesign-money-private-bank-money-drives-unsustainability"><span class="header-section-number">3.1</span> Why redesign money? Private bank money drives unsustainability</h2>
+<p>Until now, we have understood that private banks lend money into existence. Socioeconomic relations underpin those mechanics: commercial bank money rests on debt-credit relationships individuals enter with banks. The creation of bank money rests on individuals borrowing (your demand), and on banks wanting to lend. This process carries structural biases with real consequences.</p>
+<p>First, lending decisions of private banks are based on the their assessed creditworthiness, e.g.&nbsp;collateral, steady income, an established business. Those who already hold wealth get access to new money relatively easy; those without assets or stable work are left out. This deepens inequality by design, not by accident <span class="citation" data-cites="standingPrecariatNewDangerous2011">(see e.g. <a href="../references.html#ref-standingPrecariatNewDangerous2011" role="doc-biblioref">Standing 2011</a>)</span>.</p>
+<p>Second, private bank lending is self-reinforcing. When bankers expect growth, they lend freely thus inflating asset prices, fuelling employment, and directing capital towards sectors they believe in e.g.&nbsp;real estate over renewables <span class="citation" data-cites="quinsonBanksAlwaysBacked2021">(<a href="../references.html#ref-quinsonBanksAlwaysBacked2021" role="doc-biblioref">Quinson and Benhamou 2021</a>)</span>. When confidence dips, lending contracts, demand falls, and the downturn deepens. Banks’ expectations for the future end up shaping that future, locking the real economy into boom-bust cycles <span class="citation" data-cites="minskyFinancialInstabilityHypothesis1992">(<a href="../references.html#ref-minskyFinancialInstabilityHypothesis1992" role="doc-biblioref">Minsky 1992</a>)</span>.</p>
+<p>Third, compound interest compounds inequality. Debt grows exponentially regardless of a borrower’s actual capacity to repay, transferring wealth from debtors to creditors and forcing businesses and workers into ever-longer hours just to keep up <span class="citation" data-cites="pettiforProductionMoneyHow2017">(<a href="../references.html#ref-pettiforProductionMoneyHow2017" role="doc-biblioref">Pettifor 2017, 46</a>)</span>. Some trace the resulting growth imperative to interest itself <span class="citation" data-cites="kennedyInterestInflationFree1995">(<a href="../references.html#ref-kennedyInterestInflationFree1995" role="doc-biblioref">Kennedy 1995</a>)</span>; others point instead to hoarded saving and idle corporate cash, which starve the system the money debtors need to repay what they owe <span class="citation" data-cites="faulkenderWhyAreUS2022">(<a href="../references.html#ref-faulkenderWhyAreUS2022" role="doc-biblioref">Faulkender et al. 2022</a>)</span>. Thus, pushing continual expansion, and with it, resource extraction, as the only way to service debt <span class="citation" data-cites="arnspergerMonetaryAdaptationPlanetary2021">(<a href="../references.html#ref-arnspergerMonetaryAdaptationPlanetary2021" role="doc-biblioref">Arnsperger et al. 2021</a>)</span>.</p>
+<p>The point isn’t so much moral failure on the part of the greedy corporations or ignorant consumers. It’s that these outcomes are built into the mechanics of how money is created in the first place. But since we understand money as a sociotechnical arrangement, shaped by interests, imaginaries, and governance choices, then the money system can be redesigned.</p>
+<p><strong>Conventional money</strong> flows where profit can be extracted, not where needs are greatest or where ecological value is generated. <strong>Complementary currencies</strong> attempt to redirect monetary flows, toward community needs, local production, or ecosystem services, by redesigning the architecture of money itself.</p>
+<p>The central design question is: <strong>what is the perpetuum mobile?</strong> Hyman Minsky phrased the problem elegantly: “Everyone can create money; the problem is to get it accepted” <span class="citation" data-cites="minskyStabilizingUnstableEconomy1986">(<a href="../references.html#ref-minskyStabilizingUnstableEconomy1986" role="doc-biblioref">Minsky 1986, 255</a>)</span>. Every currency needs a mechanism that makes people accept tokens and spend them forward. What creates that obligation?</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Patterns of interaction: relational principles
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><em>based on <span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024, 132–33</a>)</span></em></p>
+<p>Reciprocity, solidarity and mutuality present themselves as three interactional patterns variously folded into the social relationships in which money is entangled.</p>
+<p><strong>Reciprocity</strong> is the pattern proper of person-to-person exchange. It builds on a notion of equivalence that demands a tit-for-tat independent of individual abilities, resources and needs.</p>
+<p><strong>Solidarity</strong> is the pattern of interaction between the individual and the hierarchically organised collective in which one functions and lives.</p>
+<p><strong>Mutuality</strong> is a pattern of interaction found in horizontal collectives. It operates on the principle of “from each according to their abilities, to each according to their needs”.</p>
+<p>In reciprocal relations, the obligation is individual-to-individual, discharged at the very moment the exchange is completed. Since both interacting parties have agreed and exchanged on equivalent offerings, none of them is obliged to continue interacting. For solidarity and mutual interactions, the obligation persists even after the exchange has concluded.</p>
+</div>
+</div>
+</div>
+<section id="check-your-understanding" class="level3 unnumbered unlisted">
+<h3 class="unnumbered unlisted anchored" data-anchor-id="check-your-understanding">Check your understanding</h3>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Which structural biases of private bank money creation does this section describe? Select all that apply.</p>
+<div id="webex-9d0b4bb6213627b663be91dbeb5d5a0e" class="webex-checkboxgroup" data-answer="YlQcUxhSTgceAG4=">
+<label><input type="checkbox" autocomplete="off" name="9d0b4bb6213627b663be91dbeb5d5a0e"><span>Banks can only lend what savers have deposited</span></label><label><input type="checkbox" autocomplete="off" name="9d0b4bb6213627b663be91dbeb5d5a0e"><span>Compound interest transfers wealth from debtors to creditors and adds pressure to grow</span></label><label><input type="checkbox" autocomplete="off" name="9d0b4bb6213627b663be91dbeb5d5a0e"><span>The central bank decides on each individual loan</span></label><label><input type="checkbox" autocomplete="off" name="9d0b4bb6213627b663be91dbeb5d5a0e"><span>Lending favours those who already hold collateral, wealth, or stable income</span></label><label><input type="checkbox" autocomplete="off" name="9d0b4bb6213627b663be91dbeb5d5a0e"><span>Lending is self-reinforcing and amplifies boom-bust cycles</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Unequal access to credit, procyclical lending, and compound interest are built into how bank money is created. The last two options repeat the intermediary myth from chapter 2.</p>
+<ul>
+<li>False</li>
+<li>True</li>
+<li>False</li>
+<li>True</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>What is the central design question for any currency, according to this module?</p>
+<div id="webex-2273b0d0075a0294c5f56a8f2e3ab59d" class="webex-radiogroup" data-answer="aQMbA04ASABt">
+<label><input type="radio" autocomplete="off" name="2273b0d0075a0294c5f56a8f2e3ab59d"><span>What is the perpetuum mobile: what makes people accept the token and spend it forward?</span></label><label><input type="radio" autocomplete="off" name="2273b0d0075a0294c5f56a8f2e3ab59d"><span>How can the currency be pegged to Bitcoin?</span></label><label><input type="radio" autocomplete="off" name="2273b0d0075a0294c5f56a8f2e3ab59d"><span>What interest rate should be charged?</span></label><label><input type="radio" autocomplete="off" name="2273b0d0075a0294c5f56a8f2e3ab59d"><span>How can the currency avoid all forms of governance?</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>“Everyone can create money; the problem is to get it accepted” (Minsky 1986). Every currency needs a mechanism that creates acceptance and circulation.</p>
+<ul>
+<li>True</li>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Which relational pattern follows the principle “from each according to their abilities, to each according to their needs”?</p>
+<div id="webex-8faa360d2035abb8b1afb02a2f73220e" class="webex-radiogroup" data-answer="Y1ZNUR8GHFVv">
+<label><input type="radio" autocomplete="off" name="8faa360d2035abb8b1afb02a2f73220e"><span>Reciprocity</span></label><label><input type="radio" autocomplete="off" name="8faa360d2035abb8b1afb02a2f73220e"><span>Solidarity</span></label><label><input type="radio" autocomplete="off" name="8faa360d2035abb8b1afb02a2f73220e"><span>Market exchange</span></label><label><input type="radio" autocomplete="off" name="8faa360d2035abb8b1afb02a2f73220e"><span>Mutuality</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Mutuality is found in horizontal collectives. Reciprocity is person-to-person tit-for-tat; solidarity links the individual to a hierarchically organised collective.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Reflect
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Which of the three biases (unequal access to credit, procyclical lending, compound interest) can you observe around you, for example in the housing market, student loans, or small businesses?</li>
+<li>Is a growth imperative built into interest-bearing debt money? Which position in the debate do you find more convincing, and why?</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="three-types-of-complementary-currency" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="three-types-of-complementary-currency"><span class="header-section-number">3.2</span> Three Types of Complementary Currency</h2>
+<p><span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024, 16–17</a>)</span> identifies three “entrepreneurial spaces” currently reorganising money: grassroots communities designing local currencies, local public administrations issuing city-wide money, and crypto-entrepreneurs building global payment infrastructures. Each rests on a different imaginary, community, and form of governance, and each answers one question differently: <strong>what keeps the money moving?</strong> Barinaga calls this the <em>perpetuum mobile</em> of a currency: the reason people accept it and pass it on instead of keeping it.</p>
+<p>Real initiatives “do not fit neatly” into any one box (p.&nbsp;17). The Turuta case in section 5.3, for example, combines citizen money with an ecological purpose. Read the three types as ideal types, not as a checklist.</p>
+<div class="grid currency-cards">
+<div class="g-col-12 g-col-md-4">
+<div class="currency-card cc-citizen">
+<p><span class="cc-icon"><i class="bi bi-people-fill"></i></span></p>
+<p><span class="cc-title">Citizen money</span></p>
+<p><span class="cc-motto">Give it forward</span></p>
+<p><strong>Who creates it?</strong> The members themselves, with every trade</p>
+<p><strong>What keeps it moving?</strong> An obligation to the community</p>
+<p><strong>Examples:</strong> Sardex, Málaga Común, WIR</p>
+<p><strong>Main challenge:</strong> credit limits and the stigma of a negative balance</p>
+<p><a href="#citizen-money" class="cc-link">Read more ↓</a></p>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="currency-card cc-municipal">
+<p><span class="cc-icon"><i class="bi bi-bank2"></i></span></p>
+<p><span class="cc-title">Municipal money</span></p>
+<p><span class="cc-motto">Tax it forward</span></p>
+<p><strong>Who creates it?</strong> A local public authority</p>
+<p><strong>What keeps it moving?</strong> It can be used to pay local taxes</p>
+<p><strong>Example:</strong> the Wörgl scrip (Austria, 1932–1933)</p>
+<p><strong>Main challenge:</strong> resistance from higher levels of government</p>
+<p><a href="#municipal-money" class="cc-link">Read more ↓</a></p>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="currency-card cc-algorithmic">
+<p><span class="cc-icon"><i class="bi bi-cpu-fill"></i></span></p>
+<p><span class="cc-title">Algorithmic money</span></p>
+<p><span class="cc-motto">HODL it forward</span></p>
+<p><strong>Who creates it?</strong> A protocol written in code</p>
+<p><strong>What keeps it moving?</strong> Nothing: there is no built-in reason to spend</p>
+<p><strong>Example:</strong> Bitcoin</p>
+<p><strong>Main challenge:</strong> it is hoarded rather than spent</p>
+<p><a href="#algorithmic-money" class="cc-link">Read more ↓</a></p>
+</div>
+</div>
+</div>
+<p>Section 3.3 compares the three types side by side with conventional bank money. Below, each type is described in the same four steps: how it works, what keeps it moving, examples, and design challenges.</p>
+<section id="citizen-money" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="citizen-money"><span class="header-section-number">3.2.1</span> Citizen money</h3>
+<p><span class="cc-source"><span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024</a>)</span>, ch.&nbsp;4, “Give It Forward: The Form and Reason of Citizen Money,” pp.&nbsp;65–88</span></p>
+<div class="cc-nutshell cc-citizen">
+<p><strong>In a nutshell:</strong> no one issues the money. It comes into existence when members trade with each other, and every plus on one account is matched by a minus on another.</p>
+</div>
+<section id="how-it-works" class="level4">
+<h4 class="anchored" data-anchor-id="how-it-works">How it works</h4>
+<p>Money is created mutually between members through “a process of direct creation and clearing of credits and debits among buyers and sellers, where neither credits nor debits bear interest” (p.&nbsp;76). All accounts start at zero. Barinaga’s worked example: Oscar repairs Vanesa’s bike for 15 <em>comunes</em>. The trade “has resulted in two recording actions on the ledger” (p.&nbsp;77): Oscar’s account is credited and Vanesa’s debited by the same amount. Because credits and debits always move together, the community’s total always adds up to zero.</p>
+<div class="grid">
+<div class="g-col-12 g-col-sm-6">
+<table class="caption-top table">
+<caption><strong>Before any trade:</strong> all accounts start at zero. Table 4.1 in <span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024, 76</a>)</span></caption>
+<thead>
+<tr class="header">
+<th>Member</th>
+<th style="text-align: right;">Balance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Oscar</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Vanesa</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>Sara</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="g-col-12 g-col-sm-6">
+<table class="caption-top table">
+<caption><strong>After the bike repair:</strong> Oscar’s plus is Vanesa’s minus. Table 4.2 in <span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024</a>, ch.&nbsp;4)</span></caption>
+<thead>
+<tr class="header">
+<th>Member</th>
+<th style="text-align: right;">Change</th>
+<th style="text-align: right;">Balance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Oscar</td>
+<td style="text-align: right;">+15</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td>Vanesa</td>
+<td style="text-align: right;">−15</td>
+<td style="text-align: right;">−15</td>
+</tr>
+<tr class="odd">
+<td>Sara</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="what-keeps-it-moving" class="level4">
+<h4 class="anchored" data-anchor-id="what-keeps-it-moving">What keeps it moving</h4>
+<p>Not interest or scarcity, but an obligation to the community. A negative balance is not owed to the individual trading partner but is “a debt towards the community” (p.&nbsp;78): a promise to contribute goods or services of equal value in the future. Drawing on Georg Simmel, Barinaga describes the resulting credit as “a claim upon society” (p.&nbsp;76). The rules are usually set together: “general assemblies to which all users are invited to decide on the rules for the creation and circulation of the currency are common practice among grassroots communities” (p.&nbsp;17).</p>
+</section>
+<section id="examples" class="level4">
+<h4 class="anchored" data-anchor-id="examples">Examples</h4>
+<ul>
+<li><strong>Sardex:</strong> a business-to-business mutual credit network in Sardinia, running since 2009.</li>
+<li><strong>Málaga Común:</strong> a Spanish community currency that emerged during the post-2008 crisis. Members paid rent and bought food in comunes earned through domestic services, childcare, and crafts (Prelude, p.&nbsp;xiii; ch.&nbsp;4).</li>
+<li><strong>The wider family:</strong> time banks, Local Exchange Trading Systems (LETS), and the Swiss <strong>WIR</strong>, a business-to-business mutual credit system running continuously since 1934 (p.&nbsp;71).</li>
+</ul>
+</section>
+<section id="design-challenges" class="level4">
+<h4 class="anchored" data-anchor-id="design-challenges">Design challenges</h4>
+<p>From her fieldwork in Málaga Común, Barinaga documents two recurring problems:</p>
+<ol type="1">
+<li><strong>Credit and debit limits.</strong> “Many a mutual credit network… sets such limits, constantly negotiating their level depending on the earning and spending capacity of individual traders” (p.&nbsp;81).</li>
+<li><strong>The stigma of a negative balance, and a mismatch of needs.</strong> As one member put it, “the person who has comunes does not know where to spend them and the person who wants to get them doesn’t know how to get them” (p.&nbsp;81).</li>
+</ol>
+<p>Some scholars explain the small scale of such systems by this management burden, others by needs the network cannot meet (p.&nbsp;81).</p>
+</section>
+</section>
+<section id="municipal-money" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="municipal-money"><span class="header-section-number">3.2.2</span> Municipal money</h3>
+<p><span class="cc-source"><span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024</a>)</span>, ch.&nbsp;5, “Tax It Forward: The Form and Reason of Municipal Money,” pp.&nbsp;89–106</span></p>
+<div class="cc-nutshell cc-municipal">
+<p><strong>In a nutshell:</strong> a town spends its own money into circulation and accepts it back as payment for local taxes.</p>
+</div>
+<section id="how-it-works-1" class="level4">
+<h4 class="anchored" data-anchor-id="how-it-works-1">How it works</h4>
+<p>The local authority is both the issuer of the currency and the tax collector. Barinaga’s case study is the <strong>Wörgl scrip</strong>: from 1 August 1932 to 1 September 1933, the mayor of the Austrian town, Michael Unterguggenberger, paid for infrastructure works in a local currency that lost 1% of its value every month (12% a year) unless a stamp was bought to keep it valid (pp.&nbsp;89, 99). This loss of value over time is called <em>demurrage</em>: it makes holding on to the money costly and encourages spending.</p>
+</section>
+<section id="what-keeps-it-moving-1" class="level4">
+<h4 class="anchored" data-anchor-id="what-keeps-it-moving-1">What keeps it moving</h4>
+<p>The town’s willingness to accept the currency for local taxes. “Taxes made Wörgl’s money acceptable,” Barinaga writes: the scrip “worked because of Wörgl’s residents’ obligation to pay taxes alongside the possibility to pay those taxes in the new money” (p.&nbsp;103). Spending had to come before taxation, not the other way round: “money needs first to be injected into the economy” before residents can use it to settle what they owe (p.&nbsp;103). This is the same logic that MMT applies to the state in chapter 2.</p>
+</section>
+<section id="example-what-happened-in-wörgl" class="level4">
+<h4 class="anchored" data-anchor-id="example-what-happened-in-wörgl">Example: what happened in Wörgl</h4>
+<p>During the 13 months the scrip circulated, unemployment in Wörgl fell by 25%. Neighbouring municipalities began issuing their own versions, until Austria’s central bank shut the experiment down on the grounds that “Wörgl broke the law” (p.&nbsp;90).</p>
+</section>
+<section id="design-challenges-1" class="level4">
+<h4 class="anchored" data-anchor-id="design-challenges-1">Design challenges</h4>
+<ol type="1">
+<li><strong>Easy exchange back into the national currency.</strong> If the local currency can be swapped one-to-one for the national one at any time, there is little reason to use it at all.</li>
+<li><strong>Political resistance from above.</strong> As Wörgl’s closure shows, higher levels of government push back precisely because such schemes demonstrate monetary sovereignty at the local level.</li>
+</ol>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Other municipal currencies
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Examples often discussed alongside Wörgl, such as the Bristol Pound or the Chiemgauer, are not covered in Barinaga’s book. If you use them as examples, cite a separate source.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="algorithmic-money" class="level3" data-number="3.2.3">
+<h3 data-number="3.2.3" class="anchored" data-anchor-id="algorithmic-money"><span class="header-section-number">3.2.3</span> Algorithmic money</h3>
+<p><span class="cc-source"><span class="citation" data-cites="barinagamartinRemakingMoneySustainable2024">Barinaga (<a href="../references.html#ref-barinagamartinRemakingMoneySustainable2024" role="doc-biblioref">2024</a>)</span>, ch.&nbsp;6, “HODL It Forward: The Form and Reason of Algorithmic Money,” pp.&nbsp;107–130</span></p>
+<div class="cc-nutshell cc-algorithmic">
+<p><strong>In a nutshell:</strong> rules written in code decide how much money exists and how it is transferred. No authority or assembly governs it, and nothing in it encourages spending.</p>
+</div>
+<section id="how-it-works-2" class="level4">
+<h4 class="anchored" data-anchor-id="how-it-works-2">How it works</h4>
+<p>Issuance and transfer rules are hardcoded into a protocol rather than set by a central authority or a community assembly. Barinaga’s case study is Bitcoin, which its advocates describe as “a decentralized, apolitical, free-market alternative to central banks” (p.&nbsp;107). In her reading, it revives the metallist (commodity) imaginary (Barinaga’s chapter 2), with scarcity now fixed by code instead of geology.</p>
+</section>
+<section id="what-keeps-it-moving-nothing" class="level4">
+<h4 class="anchored" data-anchor-id="what-keeps-it-moving-nothing">What keeps it moving: nothing</h4>
+<p>This is Barinaga’s sharpest point. Unlike mutual credit or municipal scrip, Bitcoin builds in no obligation to spend: “A perpetuum mobile is altogether absent in bitcoin. Nowhere is there in bitcoin a mechanism triggering holders to move their money, to spend it forward” (p.&nbsp;122). A newly mined coin goes to its finder “as property,” with no obligation to anyone attached. Her conclusion: “without perpetuum mobile, no currency at all. Just an asset” (p.&nbsp;122).</p>
+</section>
+<section id="example-bitcoin-in-practice" class="level4">
+<h4 class="anchored" data-anchor-id="example-bitcoin-in-practice">Example: Bitcoin in practice</h4>
+<p>Because the supply is fixed, holding pays off more than spending: by some estimates, 80% of bitcoin owners have never sold (p.&nbsp;121). The currency is pushed towards speculation and price swings rather than everyday exchange. In September 2021, El Salvador became the only state in the book to make an algorithmic currency legal tender (p.&nbsp;107).</p>
+</section>
+<section id="design-challenges-2" class="level4">
+<h4 class="anchored" data-anchor-id="design-challenges-2">Design challenges</h4>
+<ol type="1">
+<li><strong>Technical complexity</strong> keeps non-expert users out.</li>
+<li><strong>Governance sits with developers and miners.</strong> Unlike in Sardex or Málaga Común, ordinary holders have no formal say over the rules.</li>
+<li><strong>No perpetuum mobile:</strong> the currency tends to be hoarded rather than circulated.</li>
+</ol>
+</section>
+</section>
+<section id="check-your-understanding-1" class="level3 unnumbered unlisted">
+<h3 class="unnumbered unlisted anchored" data-anchor-id="check-your-understanding-1">Check your understanding</h3>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>In a mutual credit system, the community’s aggregate balance always sums to zero. What does this mean?</p>
+<div id="webex-8948bbe5669968cc101b48d3dc07a189" class="webex-radiogroup" data-answer="YwkYCU5SSQVr">
+<label><input type="radio" autocomplete="off" name="8948bbe5669968cc101b48d3dc07a189"><span>The currency has failed</span></label><label><input type="radio" autocomplete="off" name="8948bbe5669968cc101b48d3dc07a189"><span>Every credit one member holds is exactly matched by a debit held by another</span></label><label><input type="radio" autocomplete="off" name="8948bbe5669968cc101b48d3dc07a189"><span>The currency is pegged to a national currency</span></label><label><input type="radio" autocomplete="off" name="8948bbe5669968cc101b48d3dc07a189"><span>No transactions have taken place</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Each trade records a credit and an equal debit. A negative balance is a debt towards the community, not towards one trading partner.</p>
+<ul>
+<li>False</li>
+<li>True</li>
+<li>False</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>What made Wörgl’s scrip acceptable to residents in the first place?</p>
+<div id="webex-7e70093d8202e3b136c43295de6caf3e" class="webex-radiogroup" data-answer="bFUbABwIH1Rl">
+<label><input type="radio" autocomplete="off" name="7e70093d8202e3b136c43295de6caf3e"><span>It was backed by gold</span></label><label><input type="radio" autocomplete="off" name="7e70093d8202e3b136c43295de6caf3e"><span>It was issued by Austria’s central bank</span></label><label><input type="radio" autocomplete="off" name="7e70093d8202e3b136c43295de6caf3e"><span>Residents could pay their local taxes in it</span></label><label><input type="radio" autocomplete="off" name="7e70093d8202e3b136c43295de6caf3e"><span>It paid interest to holders</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>“Taxes made Wörgl’s money acceptable” (Barinaga 2024, p.&nbsp;103), the same tax-driven logic MMT attributes to the state.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>What role did demurrage play in the Wörgl scrip?</p>
+<div id="webex-5a4aafd77b43a7bfac16c7dfee0c0772" class="webex-radiogroup" data-answer="blEYUU1WSAZq">
+<label><input type="radio" autocomplete="off" name="5a4aafd77b43a7bfac16c7dfee0c0772"><span>It converted the scrip into gold on demand</span></label><label><input type="radio" autocomplete="off" name="5a4aafd77b43a7bfac16c7dfee0c0772"><span>It fixed the exchange rate to the Austrian schilling</span></label><label><input type="radio" autocomplete="off" name="5a4aafd77b43a7bfac16c7dfee0c0772"><span>It rewarded people for saving the currency</span></label><label><input type="radio" autocomplete="off" name="5a4aafd77b43a7bfac16c7dfee0c0772"><span>Notes lost value monthly unless a stamp was bought, which penalised hoarding and sped up circulation</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>A charge of 1% per month made holding the scrip costly, so people spent it forward.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Why does Barinaga conclude that Bitcoin is “just an asset” rather than a currency?</p>
+<div id="webex-1cc4d4d4c1e5b8c85938e99625c6f578" class="webex-radiogroup" data-answer="alNPBEgESAU+">
+<label><input type="radio" autocomplete="off" name="1cc4d4d4c1e5b8c85938e99625c6f578"><span>Because it is not issued by a state</span></label><label><input type="radio" autocomplete="off" name="1cc4d4d4c1e5b8c85938e99625c6f578"><span>Because its supply grows too fast</span></label><label><input type="radio" autocomplete="off" name="1cc4d4d4c1e5b8c85938e99625c6f578"><span>Because it is digital</span></label><label><input type="radio" autocomplete="off" name="1cc4d4d4c1e5b8c85938e99625c6f578"><span>It has no perpetuum mobile: nothing in its design obliges holders to spend it forward</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>A newly mined coin carries no counterparty obligation. Fixed, deflationary supply rewards holding over spending.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Reflect
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Which of the three currency types would you trust most as a user? Which would you trust least as a policymaker responsible for financial stability?</li>
+<li>Bitcoin was designed as an alternative to central banks. After reading Barinaga’s argument, is it an alternative money or an alternative asset?</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="comparing-monetary-architectures" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="comparing-monetary-architectures"><span class="header-section-number">3.3</span> Comparing Monetary Architectures</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 22%">
+<col style="width: 21%">
+<col style="width: 24%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Conventional money</th>
+<th>Citizen money / Mutual credit</th>
+<th>Municipal</th>
+<th>Ecological crypto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Who creates?</td>
+<td>Commercial banks</td>
+<td>Community members (mutually)</td>
+<td>Local authority</td>
+<td>Protocol / algorithm</td>
+</tr>
+<tr class="even">
+<td>Backed by</td>
+<td>State / central bank</td>
+<td>Trust / reciprocal obligation</td>
+<td>National currency / tax acceptance</td>
+<td>Community assets / services</td>
+</tr>
+<tr class="odd">
+<td>Governance</td>
+<td>Central bank + commercial banks</td>
+<td>Community assembly</td>
+<td>Local government</td>
+<td>Code + developers</td>
+</tr>
+<tr class="even">
+<td>Purpose</td>
+<td>Private profit</td>
+<td>Community exchange</td>
+<td>Local welfare / circulation</td>
+<td>Inclusion / ecological services</td>
+</tr>
+<tr class="odd">
+<td>Scalability</td>
+<td>Global</td>
+<td>Local</td>
+<td>Regional</td>
+<td>Variable</td>
+</tr>
+<tr class="even">
+<td>Demurrage?</td>
+<td>No (stores value)</td>
+<td>Sometimes</td>
+<td>Classic Wörgl model: yes</td>
+<td>Sometimes</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Exercise: analysing a currency design
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Choose one of the following (or a complementary currency you know): Sardex (Sardinia, B2B mutual credit); WIR (Switzerland, since 1934, for SMEs); CarbonCoin (hypothetical ecological currency). For your chosen case, answer: (1) Who creates the money? Who governs it? (2) What is the perpetuum mobile? Why do people accept and spend it? (3) What imaginary of money does it embody? (4) What sustainability potential does it have, and what are its limits?</p>
+</div>
+</div>
+</div>
+<section id="check-your-understanding-2" class="level3 unnumbered unlisted">
+<h3 class="unnumbered unlisted anchored" data-anchor-id="check-your-understanding-2">Check your understanding</h3>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>In the comparison table, who governs algorithmic (crypto) money?</p>
+<div id="webex-8754858faba1638a45cb17d32ad95c65" class="webex-radiogroup" data-answer="YwcZBBQFFFc8">
+<label><input type="radio" autocomplete="off" name="8754858faba1638a45cb17d32ad95c65"><span>The central bank</span></label><label><input type="radio" autocomplete="off" name="8754858faba1638a45cb17d32ad95c65"><span>Local government</span></label><label><input type="radio" autocomplete="off" name="8754858faba1638a45cb17d32ad95c65"><span>A community assembly</span></label><label><input type="radio" autocomplete="off" name="8754858faba1638a45cb17d32ad95c65"><span>Code and developers</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>Issuance and transfer rules are hard-coded in a protocol. Ordinary holders have no formal say in the rules.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Which monetary architecture is created mutually by its members, without a central issuer?</p>
+<div id="webex-2327ad5aa562dfea260e4655bd27737f" class="webex-radiogroup" data-answer="aQIeB01UGVE8">
+<label><input type="radio" autocomplete="off" name="2327ad5aa562dfea260e4655bd27737f"><span>Citizen money / mutual credit</span></label><label><input type="radio" autocomplete="off" name="2327ad5aa562dfea260e4655bd27737f"><span>Conventional money</span></label><label><input type="radio" autocomplete="off" name="2327ad5aa562dfea260e4655bd27737f"><span>Municipal money</span></label><label><input type="radio" autocomplete="off" name="2327ad5aa562dfea260e4655bd27737f"><span>Algorithmic money</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>In mutual credit, members create money between themselves through matched credits and debits.</p>
+<ul>
+<li>True</li>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Reflect
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ul>
+<li>Can you think of an existing informal exchange practice around you (a favour economy, a shared meal rota, a tool library) that already functions like mutual credit, even without being called “money”?</li>
+<li>Which row of the comparison table would you add, and why?</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-arnspergerMonetaryAdaptationPlanetary2021" class="csl-entry" role="listitem">
+Arnsperger, Christian, Jem Bendell, and Matthew Slater. 2021. <em>Monetary Adaptation to Planetary Emergency: Addressing the Monetary Growth Imperative</em>. IFLAS Occasional Paper No. 8. University of Cumbria.
+</div>
+<div id="ref-barinagamartinRemakingMoneySustainable2024" class="csl-entry" role="listitem">
+Barinaga, Ester. 2024. <em>Remaking Money for a Sustainable Future: Money Commons</em>. Bristol University Press. <a href="https://doi.org/10.47674/9781529225402">https://doi.org/10.47674/9781529225402</a>.
+</div>
+<div id="ref-faulkenderWhyAreUS2022" class="csl-entry" role="listitem">
+Faulkender, Michael, W. Kristine Hankins, and A. Mitchell Petersen. 2022. <span>“Why Are <span>U.S.</span> Companies Hoarding so Much Cash?”</span> Kellogg Insight, April 29. <a href="https://insight.kellogg.northwestern.edu/article/companies-hoarding-cash">https://insight.kellogg.northwestern.edu/article/companies-hoarding-cash</a>.
+</div>
+<div id="ref-kennedyInterestInflationFree1995" class="csl-entry" role="listitem">
+Kennedy, Margrit. 1995. <em>Interest and Inflation Free Money: Creating an Exchange Medium That Works for Everybody and Protects the Earth</em>. Rev. and expanded. Seva International.
+</div>
+<div id="ref-minskyStabilizingUnstableEconomy1986" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1986. <em>Stabilizing an Unstable Economy</em>. Yale University Press.
+</div>
+<div id="ref-minskyFinancialInstabilityHypothesis1992" class="csl-entry" role="listitem">
+Minsky, Hyman P. 1992. <em>The Financial Instability Hypothesis</em>. Working Paper No. 74. The Jerome Levy Economics Institute of Bard College.
+</div>
+<div id="ref-pettiforProductionMoneyHow2017" class="csl-entry" role="listitem">
+Pettifor, Ann. 2017. <em>The Production of Money: How to Break the Power of Bankers</em>. Verso.
+</div>
+<div id="ref-quinsonBanksAlwaysBacked2021" class="csl-entry" role="listitem">
+Quinson, Tim, and Mathieu Benhamou. 2021. <span>“Banks Always Backed Fossil Fuel over Green Projects, Until This Year.”</span> Bloomberg, May 19. <a href="https://www.bloomberg.com/graphics/2021-wall-street-banks-ranked-green-projects-fossil-fuels/">https://www.bloomberg.com/graphics/2021-wall-street-banks-ranked-green-projects-fossil-fuels/</a>.
+</div>
+<div id="ref-standingPrecariatNewDangerous2011" class="csl-entry" role="listitem">
+Standing, Guy. 2011. <em>The Precariat: The New Dangerous Class</em>. Bloomsbury Academic.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+
+
+
+/* definition of content for the buttons */
+
+const webex_buttons = {check_hidden:          "<b>&check;</b>",
+
+                       check_hidden_alt:      "Check answer",
+
+                       check_shown:           "<b>&lsh;</b>",
+
+                       check_shown_alt:       "Hide check",
+
+                       check_of_total:        "/",
+
+                       solution:              "<b>&quest;</b>",
+
+                       solution_alt:          "Correct solution",
+
+                       question_next:         "<b>&#8634;</b>",
+
+                       question_next_alt:     "Next question",
+
+                       question_previous:     "",
+
+                       question_previous_alt: ""}
+
+
+
+
+
+/* update total correct if #webex-total_correct exists */
+
+update_total_correct = function() {
+
+  console.log("webex: update total_correct");
+
+
+
+  document.querySelectorAll(".webex-total_correct").forEach(total => {
+
+    p = total.closest(".webex-box");
+
+    var correct = p.getElementsByClassName("webex-correct").length;
+
+    var solvemes = p.getElementsByClassName("webex-solveme").length;
+
+    var radiogroups = p.getElementsByClassName("webex-radiogroup").length;
+
+    var selects = p.getElementsByClassName("webex-select").length;
+
+    /* no specific class on input node, thus searching via query selector */
+
+    var checkboxgroups = p.querySelectorAll("div[class=webex-checkboxgroup] input[type=checkbox]").length
+
+
+
+    /* show number of correct / total number of answers */
+
+    total.innerHTML = correct + "&nbsp;" + webex_buttons.check_of_total + "&nbsp;" + (solvemes + radiogroups + checkboxgroups + selects);
+
+  });
+
+}
+
+
+
+/* check answers */
+
+check_func = function() {
+
+  console.log("webex: check answer");
+
+
+
+  //var cl = elem.parentElement.classList;
+
+  var cl = this.closest(".webex-box").classList;
+
+  if (cl.contains("unchecked")) {
+
+    cl.remove("unchecked");
+
+    this.innerHTML = webex_buttons.check_shown; //"Hide check";
+
+    if (webex_buttons.check_shown_alt.length > 0) this.setAttribute("title", webex_buttons.check_shown_alt);
+
+  } else {
+
+    cl.add("unchecked");
+
+    this.innerHTML = webex_buttons.check_hidden; //"Check answer";
+
+    if (webex_buttons.check_hidden_alt.length > 0) this.setAttribute("title", webex_buttons.check_hidden_alt);
+
+  }
+
+}
+
+
+
+/* helper functions for checking the webex ID */
+
+const id_checker = {"fmt": new RegExp("[g-zG-Z]"),
+
+                    "load": function(e) { return e.getAttribute("id").match("(?<=(-)).*$")[0]; },
+
+                    "eval": new TextEncoder(),
+
+                    "dval": new TextDecoder()}
+
+
+
+/* Show/hide correct solution */
+
+solution_func = function() {
+
+  console.log("webex: show/hide solution");
+
+
+
+  var div = this.closest(".webex-question").querySelector(".webex-solution");
+
+  var cl = div.classList;
+
+
+
+  if (cl.contains("visible")) {
+
+    cl.remove("visible");
+
+  } else {
+
+    cl.add("visible");
+
+  }
+
+}
+
+
+
+/* function to check if the real answer is numeric */
+
+convert_to_numeric = function(x) {
+
+  if (typeof x == "string") {
+
+    /* do nothing */
+
+  } else if (x.length == 1) {
+
+    /* take first element */
+
+    x = x[0]
+
+  } else {
+
+    return NaN;
+
+  }
+
+
+
+  /* remove spaces for easier parsing */
+
+  x = x.replace(/\s/g, "");
+
+
+
+  /* Define patterns for different formats, note that spaces have been removed above */
+
+  const patterns = [
+
+    {regex: /^[+-]?\d+(\.\d{3})*,\d+$/, decimal: ",", thousand: "." },  // Format: "1.100.100.100,3"
+
+    {regex: /^[+-]?\d+(,\d{3})*\.\d+$/, decimal: ".", thousand: "," },  // Format: "1,100,100,100.3"
+
+    {regex: /^[+-]?\d+(\.|\.\d+)?$/, decimal: "." },                    // Format: "1100100100.5" or "1100100100."
+
+    {regex: /^[+-]?\d+(,|,\d+)$/, decimal: "," }                        // Format: "1100100100,5" or "1100100100,"
+
+  ];
+
+
+
+
+
+  /* testing all regular expressions, convert to float if possible */
+
+  for (const { regex, decimal, thousand } of patterns) {
+
+    if (regex.test(x)) {
+
+      let numeric = x;
+
+      if (thousand) numeric = numeric.replace(new RegExp(`\\${thousand}`, "g"), "");
+
+      numeric = numeric.replace(decimal, ".");
+
+      return parseFloat(numeric);
+
+    }
+
+  }
+
+
+
+  /* input of length 1 but none of the known formats, return NaN */
+
+  return NaN;
+
+}
+
+
+
+/* Checking webex ID, returns formalsol */
+
+check_id = function(e) {
+
+  /* loading webex ID */
+
+  var id = id_checker["load"](e);
+
+
+
+  /* extracting answer */
+
+  let answer = e.dataset.answer;
+
+
+
+  /* checking unique id, prepare and return array */
+
+  if (!id_checker["fmt"].test(id)) {
+
+    const a = id_checker["eval"].encode(atob(answer));
+
+    const b = id_checker["eval"].encode(id);
+
+    const res = a.map((byte, index) => byte^b[index % b.length]);
+
+    answer = id_checker["dval"].decode(res);
+
+    /* Replacing &amp; with ' before parsing */
+
+    answer = answer.replaceAll("&apos;", "'");
+
+  }
+
+
+
+  return JSON.parse(answer);
+
+}
+
+
+
+/* function for checking solveme answers */
+
+solveme_func = function(e) {
+
+  /* avoid that keyup and keychange twice execute this function within nms = 10
+
+   * ms, clearing inputTimer and add timeout */
+
+  console.log("webex: check solveme");
+
+
+
+  /* float, precision for checking numeric answers */
+
+  const eps = 0.00000000000001;
+
+
+
+  /* get last checked user answer */
+
+  const question = this.closest(".webex-question")
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+  var my_answer = this.value;
+
+
+
+  /* extracting classes */
+
+  var cl = this.classList;
+
+
+
+  /* empty answer? Job done */
+
+  if (my_answer == "") {
+
+    cl.remove("webex-correct");
+
+    cl.remove("webex-incorrect");
+
+    return false;
+
+  }
+
+
+
+  /* Find closest (parent) webex-question */
+
+  let formalsols = check_id(this)
+
+
+
+  /* by default we assume the users' answer is incorrect */
+
+  var user_answer_correct = false;
+
+
+
+  /* check if the correct answer is numeric, i.e. if 
+
+   * formalsols is of length 1 containing one single numeric
+
+   * value in a known format, else, NaN is returned */
+
+  const num_formalsol = convert_to_numeric(formalsols);
+
+  const num_my_answer = convert_to_numeric(my_answer);
+
+
+
+  /* if the correct answer is numeric (float), the user's answer
+
+   * must also be numeric. If not, it is wrong. Else we can
+
+   * compare floating point numbers */
+
+  if (!isNaN(num_formalsol) && !isNaN(num_my_answer)) {
+
+    /* check if the real answer and the user input are numerically the same;
+
+     * adding 'delta' to avoid precision issues */
+
+    var diff = Math.abs(num_formalsol - num_my_answer);
+
+    if (diff < parseFloat(this.dataset.tol) + eps) { user_answer_correct = true; }
+
+
+
+  /* if the question contains regex, a regular expression is used
+
+   * to evaluate the users answer. Allows for multiple regular expressions */
+
+  } else if (cl.contains("regex")) {
+
+    for (let i = 0; i < formalsols.length; i++) {
+
+        let regex = new RegExp(formalsols[i], cl.contains("ignorecase") ? "i" : "");
+
+        if (regex.test(my_answer)) { user_answer_correct = true; break; }
+
+    }
+
+
+
+  /* else we evaluate on 'string level', considering the creators preferences
+
+   * regarding set options */
+
+  } else {
+
+    /* modify/prepare answer */
+
+    if (cl.contains("ignorecase")) { my_answer = my_answer.toLowerCase(); }
+
+    if (cl.contains("nospaces"))   { my_answer = my_answer.replace(/ /g, ""); }
+
+
+
+    /* if the real answer includes user input - correct */
+
+    if (formalsols.includes(my_answer)) {
+
+      user_answer_correct = true;
+
+  
+
+      // added regex bit
+
+      if (cl.contains("regex")) {
+
+        answer_regex = RegExp(formalsols.join("|"))
+
+        if (answer_regex.test(my_answer)) {
+
+          cl.add("webex-correct");
+
+        }
+
+      }
+
+    }
+
+  }
+
+
+
+  if (user_answer_correct) {
+
+      cl.add("webex-correct");
+
+      cl.remove("webex-incorrect");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+      cl.remove("webex-correct");
+
+  }
+
+
+
+  update_total_correct();
+
+
+
+}
+
+
+
+/* function for checking select answers */
+
+select_func = function(e) {
+
+  console.log("webex: check select");
+
+
+
+  var options   = [];
+
+  Array.from(this.querySelectorAll("option")).forEach((option, index) => {
+
+    if (!option.hasAttribute("value") || !option.getAttribute("value") === "blank") {
+
+      options.push(option);
+
+    }
+
+  });
+
+
+
+  /* get selected option */
+
+  function get_selected(options) { return options.findIndex(option => option.selected); }
+
+  var option_index = get_selected(options)
+
+
+
+  /* loading webex ID */
+
+  var formalsol = check_id(this)
+
+
+
+  /* add class for current selection */
+
+  this.classList.remove("webex-incorrect");
+
+  this.classList.remove("webex-correct");
+
+  if (option_index >= 0) {
+
+    this.classList.add(formalsol[option_index] === 1 ? "webex-correct" : "webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* function for checking radiogroups answers */
+
+radiogroups_func = function(e) {
+
+  console.log("webex: check radiogroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var id = e.target.getAttribute("name");
+
+  var group = document.querySelector(".webex-radiogroup[id='webex-" + id + "']");
+
+  var formalsol = check_id(group)
+
+
+
+  /* check which radiobuttion is selected (user answer) */
+
+  function get_checked(radios) {
+
+    return radios.findIndex(radios => radios.checked);
+
+  }
+
+  var radios = Array.from(group.querySelectorAll("input[type='radio']"))
+
+  var radio_index = get_checked(radios);
+
+
+
+  /* remove existing classes */
+
+  radios.forEach(radio => {
+
+    let cl = radio.closest("label").classList
+
+    cl.remove("webex-incorrect");
+
+    cl.remove("webex-correct");
+
+  });
+
+
+
+  /* add class for current selection */
+
+  let cl = radios[radio_index].closest("label").classList
+
+  if (formalsol[radio_index] === 1) {
+
+      cl.add("webex-correct");
+
+  } else {
+
+      cl.add("webex-incorrect");
+
+  }
+
+
+
+  update_total_correct();
+
+}
+
+
+
+
+
+/* function for checking checkboxgroups answers */
+
+checkboxgroups_func = function(e) {
+
+  console.log("webex: check checkboxgroups");
+
+
+
+  /* get real answer (binary integer array) */
+
+  var group = document.querySelector(".webex-checkboxgroup[id='" + this.id + "']");
+
+  var formalsol = check_id(group);
+
+
+
+  /* check which checkbox is checked (user answer) */
+
+  function get_checked(group) {
+
+      const checkboxes = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+      return checkboxes.reduce((indices, checkbox, index) => {
+
+          if (checkbox.checked) indices.push(index);
+
+          return indices;
+
+      }, []);
+
+  }
+
+  var checks = Array.from(group.querySelectorAll("input[type='checkbox']"));
+
+  var check_index = get_checked(group);
+
+
+
+  checks.forEach((e, index) => {
+
+    var label = e.parentNode;
+
+    var ans = formalsol[index];
+
+    if ((e.checked && ans === 1) || (!e.checked && ans === 0)) {
+
+        label.setAttribute("class", "webex-correct")
+
+    } else {
+
+        label.setAttribute("class", "webex-incorrect")
+
+    }
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+/* shuffling array (thanks to stack overflow)
+
+ * If argument x is an integer we create an integer sequence
+
+ * from 0, 1, ..., (x - 1) and return a shuffled version. If
+
+ * the input is an array, we simply shuffle it */
+
+shuffle_array = function(x) {
+
+   if (Number.isInteger(x) && !isNaN(x)) {
+
+     x = Array.from({length: x}, (v, i) => i);
+
+   }
+
+   let shuffled = x.map(value => ({ value, sort: Math.random() }))
+
+        .sort((a, b) => a.sort - b.sort).map(({ value }) => value)
+
+   return shuffled;
+
+}
+
+
+
+/* ---------------------------------------------------------
+
+ * ---------------------------------------------------------
+
+ * --------------------------------------------------------- */
+
+window.onload = function() {
+
+  //console.log("webex: onload");
+
+
+
+  /* setting up buttons and actions to show/hide answers */
+
+  document.querySelectorAll(".webex-check").forEach(section => {
+
+    section.classList.add("unchecked");
+
+
+
+    /* ul to take up the list items with buttons */
+
+    let button_ul = document.createElement("ul");
+
+    button_ul.setAttribute("class", "webex-button-list");
+
+    section.appendChild(button_ul);
+
+
+
+    /* button to _check_ if answers given are correct */
+
+    let li_check = document.createElement("li");
+
+    button_ul.appendChild(li_check); /* add list item to ul */
+
+    let btn_check = document.createElement("button");
+
+    btn_check.innerHTML = webex_buttons.check_hidden;  // "Check answer";
+
+    btn_check.setAttribute("class", "webex-button webex-button-check");
+
+    if (webex_buttons.check_hidden_alt.length > 0) btn_check.setAttribute("title", webex_buttons.check_hidden_alt);
+
+    btn_check.onclick = check_func;
+
+    li_check.appendChild(btn_check);
+
+
+
+    /* span to show current number of points (when _check_ active) */
+
+    let spn = document.createElement("span");
+
+    spn.classList.add("webex-total_correct");
+
+    li_check.appendChild(spn);
+
+
+
+    /* button to show the _solution_ if there is one */
+
+    var has_solution = section.parentNode.querySelectorAll(".webex-solution").length > 0;
+
+    if (has_solution) {
+
+      let li_solution = document.createElement("li");
+
+      button_ul.appendChild(li_solution); /* add list item to ul */
+
+      let btn_solution = document.createElement("button");
+
+      btn_solution.innerHTML = webex_buttons.solution; // "Correct answer";
+
+      btn_solution.setAttribute("class", "webex-button webex-button-solution");
+
+      if (webex_buttons.solution_alt.length > 0) btn_solution.setAttribute("title", webex_buttons.solution_alt);
+
+      btn_solution.onclick = solution_func;
+
+      li_solution.appendChild(btn_solution);
+
+    }
+
+
+
+  });
+
+
+
+  /* set up webex-solveme inputs */
+
+  document.querySelectorAll(".webex-solveme").forEach(solveme => {
+
+    solveme.setAttribute("autocomplete","off");
+
+    solveme.setAttribute("autocorrect", "off");
+
+    solveme.setAttribute("autocapitalize", "off");
+
+    solveme.setAttribute("spellcheck", "false");
+
+    solveme.value = "";
+
+
+
+    /* adjust answer for 'no spaces' (ignore spaces) */
+
+    if (solveme.classList.contains("nospaces")) {
+
+      solveme.dataset.answer = solveme.dataset.answer.replace(/ /g, "");
+
+    }
+
+
+
+    /* attach checking function, triggered on key up, change, and when
+
+     * elemnt is out of focus. Only evaluated once by tracking changes
+
+     * via variable solveme_last_user_answer */
+
+    solveme.addEventListener("keyup",  solveme_func);
+
+    solveme.addEventListener("change", solveme_func);
+
+    solveme.addEventListener("blur",   solveme_func);
+
+
+
+    /* adding span to show correct/incorrect icon */
+
+    solveme.insertAdjacentHTML("afterend", " <span class='webex-icon'></span>")
+
+  });
+
+
+
+  /* set up radiogroups (single choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+    radiogroup.onchange = radiogroups_func;
+
+  });
+
+
+
+  /* set up checkboxgroups (multiple choice questions with display = "buttons") */
+
+  document.querySelectorAll(".webex-checkboxgroup").forEach(checkboxgroup => {
+
+    checkboxgroup.onchange = checkboxgroups_func;
+
+  });
+
+
+
+  /* set up selects (dropdown menus) */
+
+  document.querySelectorAll(".webex-select").forEach(select => {
+
+    select.onchange = select_func;
+
+    /* append webex-icon for correct/incorrect icons */
+
+    var elem = document.createElement("span")
+
+    elem.classList.add("webex-icon")
+
+    select.parentNode.appendChild(elem)
+
+  });
+
+
+
+  /* change to next/previous question if multiple are available */
+
+  function handleQuestionClick(group, questions, step) {
+
+    return async function() {
+
+      /* get question order as integer vector */
+
+      let questionOrder = group.dataset.questionOrder.split(",").map(str => parseInt(str));
+
+
+
+      /* current question/position */
+
+      let currentPosition = parseInt(group.dataset.currentPosition);
+
+
+
+      /* Hide the current question */
+
+      questions.forEach(question => { question.classList.remove("active"); });
+
+
+
+      /* Move to the next question index */
+
+      currentPosition = (currentPosition + step) % questionOrder.length;
+
+      if (currentPosition < 0) currentPosition = currentPosition + questionOrder.length
+
+
+
+      /* Display the new question */
+
+      questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+      // Update the currentPosition data attribute on the group div
+
+      group.dataset.currentPosition = currentPosition;
+
+    };
+
+  }
+
+
+
+  document.querySelectorAll(".webex-group").forEach(group => {
+
+    const questions = Array.from(group.querySelectorAll(".webex-question"));
+
+
+
+    /* Create vector with question order. If the webex-group does
+
+     * not have class '.noshuffle' we will randomly shuffle the order */
+
+    let questionOrder = Array.from({length: questions.length}, (v, i) => i);
+
+    if (!group.classList.contains("noshuffle")) {
+
+      questionOrder = shuffle_array(questionOrder);
+
+    }
+
+
+
+    /* take start position (if set) or start at 0 */
+
+    const currentPosition = parseInt(group.getAttribute("data-start-position")) || 0;
+
+
+
+    /* show the default question for each group */
+
+    questions[questionOrder[currentPosition]].classList.add("active");
+
+
+
+    /* store random order of questions as well as current position */
+
+    group.dataset.questionOrder   = questionOrder;
+
+    group.dataset.currentPosition = currentPosition;
+
+
+
+    /* find all webex-questions, search for .webex-button-list and
+
+     * populate the list with necessary <li><button>...</button></li> elements */
+
+    questions.forEach(question => {
+
+        let button_ul = question.querySelector("ul.webex-button-list");
+
+
+
+        let li_next = document.createElement("li");
+
+        let nextButton = document.createElement("button");
+
+        nextButton.setAttribute("class", "webex-button webex-button-next");
+
+        if (webex_buttons.question_next_alt.length > 0) nextButton.setAttribute("title", webex_buttons.question_next_alt);
+
+        nextButton.innerHTML = webex_buttons.question_next; // "Next question";
+
+        nextButton.addEventListener("click", handleQuestionClick(group, questions, 1));
+
+        li_next.appendChild(nextButton);
+
+
+
+        let li_previous = document.createElement("li");
+
+        let previousButton = document.createElement("button");
+
+        previousButton.setAttribute("class", "webex-button webex-button-previous");
+
+        if (webex_buttons.question_previous_alt.length > 0) previousButton.setAttribute("title", webex_buttons.question_previous_alt);
+
+        previousButton.innerHTML = webex_buttons.question_previous; // "Previous question";
+
+        previousButton.addEventListener("click", handleQuestionClick(group, questions, -1));
+
+        li_previous.appendChild(previousButton);
+
+
+
+        if (webex_buttons.question_previous.length > 0) button_ul.appendChild(li_previous);
+
+        if (webex_buttons.question_next.length > 0) button_ul.appendChild(li_next);
+
+    });
+
+  });
+
+
+
+  /* Development options */
+
+  document.querySelectorAll(".webex-question.check").forEach(question => {
+
+      question.querySelector(".webex-button-check").click()
+
+  });
+
+  document.querySelectorAll(".webex-question.solution").forEach(question => {
+
+      let btn = question.querySelector(".webex-button-solution");
+
+      if (btn !== null) { btn.click(); }
+
+  });
+
+
+
+  /* Pre-filling <input> fields */
+
+  document.querySelectorAll(".webex-question.prefill").forEach(question => {
+
+      question.querySelectorAll("input.webex-solveme").forEach(solveme => {
+
+          let x = JSON.parse(solveme.dataset.answer);
+
+          solveme.value = x[0];
+
+          /* Trigger the on change event */
+
+          solveme.dispatchEvent(new Event("change"));
+
+      });
+
+
+
+      /* Pre-filling radiogroups, that is for schoice questions */
+
+      question.querySelectorAll(".webex-radiogroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let idx = x.indexOf(1);
+
+          let radios = radiogroup.querySelectorAll('input[type="radio"]');
+
+          radios[idx].checked = true;
+
+          /* Trigger the on change event */
+
+          radios[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for schoice questions w/ dropdown menus */
+
+      question.querySelectorAll(".webex-select").forEach(dropdown => {
+
+          let x = JSON.parse(dropdown.dataset.answer);
+
+          let idx = x.indexOf(1) + 1; /* +1 to skip the first blank option */
+
+          let options = dropdown.querySelectorAll("option");
+
+          options[idx].selected = true;
+
+          /* Trigger the on change event */
+
+          options[idx].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+
+
+      /* Pre-filling checkboxgroups, that is for mchoice questions */
+
+      question.querySelectorAll(".webex-checkboxgroup").forEach(radiogroup => {
+
+          let x = JSON.parse(radiogroup.dataset.answer);
+
+          let checkboxes = radiogroup.querySelectorAll('input[type="checkbox"]');
+
+          for (let i = 0; i < checkboxes.length; i++) {
+
+              checkboxes[i].checked = x[i];
+
+          }
+
+          /* Trigger the on change event */
+
+          checkboxes[0].dispatchEvent(new Event("change", { bubbles: true }));
+
+      });
+
+  });
+
+
+
+  /* Show set tolerance (devel option) */
+
+  function calc_width(x, txt, offset = 20) {
+
+      /* We do the following:
+
+       * Create a new span, insert the value we need in the .tolerance
+
+       * input node, and calculate its offsetWidth. Then remove it
+
+       * again; this is just used to calculate the required width. */
+
+      var cwtmp = document.createElement("span");
+
+      x.appendChild(cwtmp);
+
+      cwtmp.innerHTML = txt || "";
+
+      var w = parseInt(cwtmp.getBoundingClientRect().width) + offset;
+
+      cwtmp.remove();
+
+      return w;
+
+  }
+
+
+
+  /* If tolerance should be shown (devel option) we calculate:
+
+   * - the width required to properly display the solution
+
+   * - the width required to properly display the tolerance
+
+   * - add a new element to display the tolerance
+
+   * - reduce the width of the solution input box. */
+
+  document.querySelectorAll(".webex-question.tolerance").forEach(question => {
+
+      question.querySelectorAll("input[data-tol]").forEach(elem => {
+
+          var w = null;
+
+
+
+          /* Add new element showing the tolerance */
+
+          let tol = document.createElement("input");
+
+          tol.type = "text"; // <inpyt type="text">
+
+          tol.disabled = true; // Disable input element
+
+          tol.classList.add("tolerance"); // Appending class
+
+          tol.value = "Â± " + elem.getAttribute("data-tol");
+
+
+
+          /* Add new node */
+
+          elem.parentNode.insertBefore(tol, elem)
+
+
+
+          var body     = document.querySelector("body");
+
+          //tol.value = "Â± " + "0.0000007";
+
+          //tol.value = "Â± " + "0.07";
+
+          w    = calc_width(body, tol.value);
+
+          wold = parseInt(elem.getBoundingClientRect().width);
+
+          wmin = calc_width(body, elem.value);
+
+
+
+          /* Calculate required width of the 'tolerance' node, and the
+
+           * reduction of the original 'input' node */
+
+          let wnew = Math.max(wmin, wold - w);
+
+          tol.style.width  = w + "px";
+
+          elem.style.width = wnew + "px";
+
+      });
+
+  });
+
+
+
+  update_total_correct();
+
+}
+
+
+
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/cdeteaching\.github\.io\/whatismoney\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../02_money-at-work/2_chapter.html" class="pagination-link" aria-label="How Is Money Made to Work?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">How Is Money Made to Work?</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../04_money-commons/4_chapter.html" class="pagination-link" aria-label="Money Commons">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Money Commons</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>This is a product of <a href="https://www.cde.unibe.ch/"><img src="../images/cdelogo_e.png" class="img-fluid" style="width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;"></a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/CDEteaching/whatismoney/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>. This work is licensed under a <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC-BY-NC-SA 4.0 Int License</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

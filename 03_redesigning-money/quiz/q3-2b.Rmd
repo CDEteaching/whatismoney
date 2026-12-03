@@ -1,0 +1,28 @@
+Question
+========
+What made Wörgl's scrip acceptable to residents in the first place?
+
+Answerlist
+----------
+* Residents could pay their local taxes in it
+* It was backed by gold
+* It was issued by Austria's central bank
+* It paid interest to holders
+
+Solution
+========
+"Taxes made Wörgl's money acceptable" (Barinaga 2024, p. 103), the same tax-driven logic MMT attributes to the state.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What made Wörgl's scrip acceptable to re
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

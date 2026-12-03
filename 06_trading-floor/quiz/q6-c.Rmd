@@ -1,0 +1,28 @@
+Question
+========
+Under the game's rules, why can not everyone repay in Round 3?
+
+Answerlist
+----------
+* The interest owed is never itself issued as greens, so the greens in circulation cannot cover all debts plus interest
+* Interest payments are always larger than the original loan
+* Players are not allowed to trade in Round 3
+* The facilitator removes nuts from the bowl
+
+Solution
+========
+Within the round, only principal is lent into circulation. Whether this holds in real economies is debated: there, banks also spend interest income back into circulation.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Under the game's rules, why can not ever
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

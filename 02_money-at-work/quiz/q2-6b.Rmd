@@ -1,0 +1,28 @@
+Question
+========
+Why can taxes not logically precede government spending in a sovereign currency?
+
+Answerlist
+----------
+* Because people can only pay taxes in a currency that has already been issued
+* Because tax laws are always passed after budgets
+* Because tax revenue is collected only once a year
+* Because taxes are paid to the central bank, not the government
+
+Solution
+========
+You cannot tax what has not yet been issued: the state must first spend its currency into the economy.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why can taxes not logically precede gove
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

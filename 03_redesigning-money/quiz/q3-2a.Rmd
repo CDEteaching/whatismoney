@@ -1,0 +1,28 @@
+Question
+========
+In a mutual credit system, the community's aggregate balance always sums to zero. What does this mean?
+
+Answerlist
+----------
+* Every credit one member holds is exactly matched by a debit held by another
+* The currency has failed
+* No transactions have taken place
+* The currency is pegged to a national currency
+
+Solution
+========
+Each trade records a credit and an equal debit. A negative balance is a debt towards the community, not towards one trading partner.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In a mutual credit system, the community
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

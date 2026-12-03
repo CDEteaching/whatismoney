@@ -1,0 +1,82 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - "*.png"
+    - "*.svg"
+
+execute:
+  engine: knitr
+  echo: false
+
+book:
+  title: "What Is Money?"
+  subtitle: "Heterodox monetary theory and the politics of monetary design"
+  author: "Christoph Bader"
+  favicon: images/cdelogo_e.png
+  reader-mode: true
+  page-navigation: true
+  back-to-top-navigation: true
+  search: true
+  site-url: https://cdeteaching.github.io/whatismoney/
+  repo-url: https://github.com/CDEteaching/whatismoney
+  repo-actions: [issue]
+
+  sidebar:
+    search: true
+    logo: images/cdelogo_e.png
+    tools:
+      - icon: bug
+        href: https://github.com/CDEteaching/whatismoney/issues/new
+        text: "Report issue"
+
+  page-footer:
+    border: true
+    left: |
+      This is a product of <a href="https://www.cde.unibe.ch/">![](/images/cdelogo_e.png){style='width: auto; height: 35px; padding-left: 10px; padding-right: 10px; margin-bottom:5px;'}</a>
+    right: |
+      This book was built with <a href="https://quarto.org/">Quarto</a>. This work is licensed under a [CC-BY-NC-SA 4.0 Int License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+  chapters:
+    - index.qmd
+    - part: "Self-paced course"
+      chapters:
+        - 01_what-is-money/1_chapter.qmd
+        - 02_money-at-work/2_chapter.qmd
+        - 03_redesigning-money/3_chapter.qmd
+        - 04_money-commons/4_chapter.qmd
+        - 05_money-sustainability/5_chapter.qmd
+        - 06_trading-floor/6_chapter.qmd
+        - 07_takeaways/7_chapter.qmd
+    - part: "Spring course (in person)"
+      chapters:
+        - spring/overview.qmd
+        - spring/session-1.qmd
+        - spring/session-2.qmd
+        - spring/session-3.qmd
+        - spring/session-4.qmd
+        - spring/handins.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+number-depth: 3
+
+format:
+  html:
+    mainfont: "Roboto, 'Helvetica Neue', Arial, sans-serif"
+    monofont: "'Fira Code', Consolas, monospace"
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    theme:
+      light: [theme.scss]
+      dark: [darkly]
+    toggle: true
+    default-mode: light
+    callout-icon: false
+    css: webex.css
+    include-after-body: webex.js
+    df-print: kable

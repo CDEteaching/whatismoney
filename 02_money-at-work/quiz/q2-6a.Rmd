@@ -1,0 +1,28 @@
+Question
+========
+From an MMT perspective, which functions do taxes perform for a currency-issuing state? Select all that apply.
+
+Answerlist
+----------
+* They create demand for the currency by obliging people to earn it
+* They drain money from the economy to manage inflation
+* They fund government spending, which cannot happen without them
+* They repay the central bank for the money it created
+
+Solution
+========
+Taxes do not fund spending in logical terms: the currency has to be spent into existence before it can be taxed back. Taxes create currency demand and regulate inflation.
+
+Answerlist
+----------
+* True
+* True
+* False
+* False
+
+Meta-information
+================
+exname: From an MMT perspective, which functions
+extype: mchoice
+exsolution: 1100
+exshuffle: TRUE

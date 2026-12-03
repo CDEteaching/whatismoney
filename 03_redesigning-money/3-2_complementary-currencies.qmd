@@ -1,0 +1,199 @@
+## Three Types of Complementary Currency
+
+@barinagamartinRemakingMoneySustainable2024 [pp. 16–17] identifies three "entrepreneurial spaces" currently reorganising money: grassroots communities designing local currencies, local public administrations issuing city-wide money, and crypto-entrepreneurs building global payment infrastructures. Each rests on a different imaginary, community, and form of governance, and each answers one question differently: **what keeps the money moving?** Barinaga calls this the *perpetuum mobile* of a currency: the reason people accept it and pass it on instead of keeping it.
+
+Real initiatives "do not fit neatly" into any one box (p. 17). The Turuta case in section 5.3, for example, combines citizen money with an ecological purpose. Read the three types as ideal types, not as a checklist.
+
+::: {.grid .currency-cards}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.currency-card .cc-citizen}
+[<i class="bi bi-people-fill"></i>]{.cc-icon}
+
+[Citizen money]{.cc-title}
+
+[Give it forward]{.cc-motto}
+
+**Who creates it?** The members themselves, with every trade
+
+**What keeps it moving?** An obligation to the community
+
+**Examples:** Sardex, Málaga Común, WIR
+
+**Main challenge:** credit limits and the stigma of a negative balance
+
+[Read more ↓](#citizen-money){.cc-link}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.currency-card .cc-municipal}
+[<i class="bi bi-bank2"></i>]{.cc-icon}
+
+[Municipal money]{.cc-title}
+
+[Tax it forward]{.cc-motto}
+
+**Who creates it?** A local public authority
+
+**What keeps it moving?** It can be used to pay local taxes
+
+**Example:** the Wörgl scrip (Austria, 1932–1933)
+
+**Main challenge:** resistance from higher levels of government
+
+[Read more ↓](#municipal-money){.cc-link}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.currency-card .cc-algorithmic}
+[<i class="bi bi-cpu-fill"></i>]{.cc-icon}
+
+[Algorithmic money]{.cc-title}
+
+[HODL it forward]{.cc-motto}
+
+**Who creates it?** A protocol written in code
+
+**What keeps it moving?** Nothing: there is no built-in reason to spend
+
+**Example:** Bitcoin
+
+**Main challenge:** it is hoarded rather than spent
+
+[Read more ↓](#algorithmic-money){.cc-link}
+:::
+:::
+
+:::
+
+Section 3.3 compares the three types side by side with conventional bank money. Below, each type is described in the same four steps: how it works, what keeps it moving, examples, and design challenges.
+
+### Citizen money {#citizen-money}
+
+[@barinagamartinRemakingMoneySustainable2024, ch. 4, "Give It Forward: The Form and Reason of Citizen Money," pp. 65–88]{.cc-source}
+
+::: {.cc-nutshell .cc-citizen}
+**In a nutshell:** no one issues the money. It comes into existence when members trade with each other, and every plus on one account is matched by a minus on another.
+:::
+
+#### How it works
+
+Money is created mutually between members through "a process of direct creation and clearing of credits and debits among buyers and sellers, where neither credits nor debits bear interest" (p. 76). All accounts start at zero. Barinaga's worked example: Oscar repairs Vanesa's bike for 15 *comunes*. The trade "has resulted in two recording actions on the ledger" (p. 77): Oscar's account is credited and Vanesa's debited by the same amount. Because credits and debits always move together, the community's total always adds up to zero.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-sm-6}
+| Member    | Balance |
+|-----------|--------:|
+| Oscar     | 0       |
+| Vanesa    | 0       |
+| Sara      | 0       |
+| **Total** | **0**   |
+
+: **Before any trade:** all accounts start at zero. Table 4.1 in @barinagamartinRemakingMoneySustainable2024 [p. 76]
+:::
+
+::: {.g-col-12 .g-col-sm-6}
+| Member    | Change | Balance |
+|-----------|-------:|--------:|
+| Oscar     | +15    | 15      |
+| Vanesa    | −15    | −15     |
+| Sara      | 0      | 0       |
+| **Total** | **0**  | **0**   |
+
+: **After the bike repair:** Oscar's plus is Vanesa's minus. Table 4.2 in @barinagamartinRemakingMoneySustainable2024 [ch. 4]
+:::
+
+:::
+
+#### What keeps it moving
+
+Not interest or scarcity, but an obligation to the community. A negative balance is not owed to the individual trading partner but is "a debt towards the community" (p. 78): a promise to contribute goods or services of equal value in the future. Drawing on Georg Simmel, Barinaga describes the resulting credit as "a claim upon society" (p. 76). The rules are usually set together: "general assemblies to which all users are invited to decide on the rules for the creation and circulation of the currency are common practice among grassroots communities" (p. 17).
+
+#### Examples
+
+- **Sardex:** a business-to-business mutual credit network in Sardinia, running since 2009.
+- **Málaga Común:** a Spanish community currency that emerged during the post-2008 crisis. Members paid rent and bought food in comunes earned through domestic services, childcare, and crafts (Prelude, p. xiii; ch. 4).
+- **The wider family:** time banks, Local Exchange Trading Systems (LETS), and the Swiss **WIR**, a business-to-business mutual credit system running continuously since 1934 (p. 71).
+
+#### Design challenges
+
+From her fieldwork in Málaga Común, Barinaga documents two recurring problems:
+
+1. **Credit and debit limits.** "Many a mutual credit network... sets such limits, constantly negotiating their level depending on the earning and spending capacity of individual traders" (p. 81).
+2. **The stigma of a negative balance, and a mismatch of needs.** As one member put it, "the person who has comunes does not know where to spend them and the person who wants to get them doesn't know how to get them" (p. 81).
+
+Some scholars explain the small scale of such systems by this management burden, others by needs the network cannot meet (p. 81).
+
+### Municipal money {#municipal-money}
+
+[@barinagamartinRemakingMoneySustainable2024, ch. 5, "Tax It Forward: The Form and Reason of Municipal Money," pp. 89–106]{.cc-source}
+
+::: {.cc-nutshell .cc-municipal}
+**In a nutshell:** a town spends its own money into circulation and accepts it back as payment for local taxes.
+:::
+
+#### How it works
+
+The local authority is both the issuer of the currency and the tax collector. Barinaga's case study is the **Wörgl scrip**: from 1 August 1932 to 1 September 1933, the mayor of the Austrian town, Michael Unterguggenberger, paid for infrastructure works in a local currency that lost 1% of its value every month (12% a year) unless a stamp was bought to keep it valid (pp. 89, 99). This loss of value over time is called *demurrage*: it makes holding on to the money costly and encourages spending.
+
+#### What keeps it moving
+
+The town's willingness to accept the currency for local taxes. "Taxes made Wörgl's money acceptable," Barinaga writes: the scrip "worked because of Wörgl's residents' obligation to pay taxes alongside the possibility to pay those taxes in the new money" (p. 103). Spending had to come before taxation, not the other way round: "money needs first to be injected into the economy" before residents can use it to settle what they owe (p. 103). This is the same logic that MMT applies to the state in chapter 2.
+
+#### Example: what happened in Wörgl
+
+During the 13 months the scrip circulated, unemployment in Wörgl fell by 25%. Neighbouring municipalities began issuing their own versions, until Austria's central bank shut the experiment down on the grounds that "Wörgl broke the law" (p. 90).
+
+#### Design challenges
+
+1. **Easy exchange back into the national currency.** If the local currency can be swapped one-to-one for the national one at any time, there is little reason to use it at all.
+2. **Political resistance from above.** As Wörgl's closure shows, higher levels of government push back precisely because such schemes demonstrate monetary sovereignty at the local level.
+
+::: {.callout-note collapse="true"}
+## Other municipal currencies
+
+Examples often discussed alongside Wörgl, such as the Bristol Pound or the Chiemgauer, are not covered in Barinaga's book. If you use them as examples, cite a separate source.
+:::
+
+### Algorithmic money {#algorithmic-money}
+
+[@barinagamartinRemakingMoneySustainable2024, ch. 6, "HODL It Forward: The Form and Reason of Algorithmic Money," pp. 107–130]{.cc-source}
+
+::: {.cc-nutshell .cc-algorithmic}
+**In a nutshell:** rules written in code decide how much money exists and how it is transferred. No authority or assembly governs it, and nothing in it encourages spending.
+:::
+
+#### How it works
+
+Issuance and transfer rules are hardcoded into a protocol rather than set by a central authority or a community assembly. Barinaga's case study is Bitcoin, which its advocates describe as "a decentralized, apolitical, free-market alternative to central banks" (p. 107). In her reading, it revives the metallist (commodity) imaginary (Barinaga's chapter 2), with scarcity now fixed by code instead of geology.
+
+#### What keeps it moving: nothing
+
+This is Barinaga's sharpest point. Unlike mutual credit or municipal scrip, Bitcoin builds in no obligation to spend: "A perpetuum mobile is altogether absent in bitcoin. Nowhere is there in bitcoin a mechanism triggering holders to move their money, to spend it forward" (p. 122). A newly mined coin goes to its finder "as property," with no obligation to anyone attached. Her conclusion: "without perpetuum mobile, no currency at all. Just an asset" (p. 122).
+
+#### Example: Bitcoin in practice
+
+Because the supply is fixed, holding pays off more than spending: by some estimates, 80% of bitcoin owners have never sold (p. 121). The currency is pushed towards speculation and price swings rather than everyday exchange. In September 2021, El Salvador became the only state in the book to make an algorithmic currency legal tender (p. 107).
+
+#### Design challenges
+
+1. **Technical complexity** keeps non-expert users out.
+2. **Governance sits with developers and miners.** Unlike in Sardex or Málaga Común, ordinary holders have no formal say over the rules.
+3. **No perpetuum mobile:** the currency tends to be hoarded rather than circulated.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q3-2a.Rmd", "quiz/q3-2b.Rmd", "quiz/q3-2c.Rmd", "quiz/q3-2d.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Which of the three currency types would you trust most as a user? Which would you trust least as a policymaker responsible for financial stability?
+- Bitcoin was designed as an alternative to central banks. After reading Barinaga's argument, is it an alternative money or an alternative asset?
+:::

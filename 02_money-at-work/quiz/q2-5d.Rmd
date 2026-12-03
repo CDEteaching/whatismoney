@@ -1,0 +1,28 @@
+Question
+========
+Writing the debt brake into the Federal Constitution, so that it can only be changed by a popular vote with a majority of people and cantons, is an example of depoliticisation at which level (following Jessop)?
+
+Answerlist
+----------
+* Polity: the decision is moved out of reach of ordinary majorities
+* Policy: a political choice is presented as a neutral, technical tool
+* Politics: the range of positions treated as reasonable narrows
+* None: a constitutional rule is by definition political
+
+Solution
+========
+Constitutionalising a rule binds future parliaments and changes the institutional framework in which decisions are made: this is depoliticisation at the level of polity. Presenting the rule as neutral and scientific is the policy level; the absence of alternative economic views in the debate is the politics level (Morgan et al. 2026).
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Writing the debt brake into the Federal
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

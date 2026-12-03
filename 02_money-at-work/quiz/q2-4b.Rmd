@@ -1,0 +1,28 @@
+Question
+========
+The federal government spends CHF 100 billion and collects CHF 97 billion in taxes. What happens to the CHF 3 billion difference?
+
+Answerlist
+----------
+* It ends up as additional income or financial wealth for households, firms, or the rest of the world
+* It disappears from the economy
+* It must be paid by the Swiss National Bank out of its reserves
+* It is automatically added to next year's taxes
+
+Solution
+========
+Every franc the government spends is received by someone. If it spends more than it collects in taxes, the difference stays with the non-government sectors as a financial surplus: the government's red ink is someone else's black ink.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: The federal government spends CHF 100 bi
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

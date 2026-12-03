@@ -1,0 +1,17 @@
+## The Climate Finance Problem
+
+The ecological transition requires enormous investment: in renewables, heat pumps, insulation, public transport, ecosystem restoration. Most of this investment is economically rational over its lifetime [@globalcommissiononadaptationAdaptNowGlobal2019]: a well-insulated building saves energy costs that repay the initial outlay many times over. Yet private capital does not flow at the required speed or scale, for three structural reasons: (1) an **upfront cost barrier**: households and SMEs cannot afford the initial outlay even when long-run returns are positive; (2) **risk aversion**: conventional finance prices in uncertainty and demands short payback periods; (3) the **profit imperative**: private banks create money for profit and do not lend where profit cannot be extracted [@christophersPriceWrongWhy2024].
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-1a.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Pick one transition investment in your municipality, such as a heat network or cycling infrastructure. Which of the three barriers blocks it?
+- @christophersPriceWrongWhy2024 argues that the problem is profitability, not price. What does that imply for carbon pricing as the main climate policy instrument?
+:::

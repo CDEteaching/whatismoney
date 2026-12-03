@@ -1,0 +1,28 @@
+Question
+========
+What is the total cost of Zambia's NDC Implementation Framework (2023 to 2030)?
+
+Answerlist
+----------
+* USD 17.2 billion
+* USD 17.2 million
+* USD 1.72 billion
+* USD 172 billion
+
+Solution
+========
+USD 17.2 billion, confirmed by the NDC Partnership. A slide in the original presentation read "million", which was a typo.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What is the total cost of Zambia's NDC I
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

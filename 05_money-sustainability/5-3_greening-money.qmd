@@ -1,0 +1,18 @@
+## Greening Money Through Design
+
+Beyond macroeconomic climate finance, @barinagamartinRemakingMoneySustainable2024 [ch. 8, "Greening Monies," pp. 161–162] shows how complementary currencies can be designed to remunerate ecological services directly. Turuta, a mutual credit currency in Vilanova i la Geltrú (Catalonia, Spain), follows the same design logic as Sardex and Málaga Común in section 3.2, applied here to an ecological purpose. It pays members ten turutas (equivalent to ten euros) per hour of labour invested in community land-recuperation projects: reclaiming urban plots for collective farming, restoring degraded land, and clearing invasive species along local footpaths. These tokens are credited to the member's account and debited to the account of the land-recuperation project itself, then circulate as a means of exchange with local merchants. The monetary system literally makes visible, and compensable, labour that conventional markets treat as a free gift.
+-> here Bern example with Bidi
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-3a.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Turuta compensates ecological work with currency tokens. What are the risks of monetising ecological labour in this way, even when the intent is inclusive?
+- Could a city like Bern pay for ecological volunteer work in a local currency? What would be its perpetuum mobile?
+:::

@@ -1,0 +1,26 @@
+---
+title: "How Is Money Made to Work?"
+lightbox: true
+---
+
+We now have a better sense of how differently money can be thought about, and that entirely different political conclusions follow from each perspective. Even though several theories of the monetary system exist, a well-founded discussion also needs to engage with actual practice: money is not only theory, it is concrete practice.
+
+::: {.callout-note}
+## Predict before you read
+
+Before continuing, write down your own answer: when a bank issues you a loan, whose money is it lending you: yours (from other savers' deposits), the central bank's, or the bank's own? Hold your answer; the next section tells you what actually happens.
+:::
+
+{{< include "2-1_money-creation.qmd" >}}
+
+{{< include "2-2_investment.qmd" >}}
+
+{{< include "2-3_limits-spending.qmd" >}}
+
+{{< include "2-4_deficits.qmd" >}}
+
+{{< include "2-5_debt-brake.qmd" >}}
+
+{{< include "2-6_taxes.qmd" >}}
+
+{{< include "2-7_limits-mmt.qmd" >}}

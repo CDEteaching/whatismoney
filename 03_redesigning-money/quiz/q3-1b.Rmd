@@ -1,0 +1,28 @@
+Question
+========
+What is the central design question for any currency, according to this module?
+
+Answerlist
+----------
+* What is the perpetuum mobile: what makes people accept the token and spend it forward?
+* What interest rate should be charged?
+* How can the currency be pegged to Bitcoin?
+* How can the currency avoid all forms of governance?
+
+Solution
+========
+"Everyone can create money; the problem is to get it accepted" (Minsky 1986). Every currency needs a mechanism that creates acceptance and circulation.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What is the central design question for
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

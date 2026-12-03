@@ -1,0 +1,28 @@
+Question
+========
+Why does the section suggest replacing the question "What is money?" with "How does money work?"
+
+Answerlist
+----------
+* Because what money is has shifted with time, place, and purpose, so fixed ontological answers mislead
+* Because economists have finally agreed on a definition of money
+* Because money no longer exists in physical form
+* Because the question is too political to be studied
+
+Solution
+========
+Historians and anthropologists show that societies leaned on commodity money or debt money depending on era and purpose. Presenting one answer as an ontological truth is where confusion starts.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why does the section suggest replacing t
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

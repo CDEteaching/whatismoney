@@ -1,0 +1,28 @@
+Question
+========
+What changes for the distribution of wealth between Round 3 and Round 4?
+
+Answerlist
+----------
+* It becomes more even, since interest-free mutual credit replaces most bank borrowing
+* Nothing; both rounds produce identical outcomes
+* It becomes more unequal once mutual credit is introduced
+* Round 4 abolishes trading entirely
+
+Solution
+========
+Productivity stays similar, but nobody ends in unpayable debt and nuts are spread more evenly.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What changes for the distribution of wea
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+In a given year, the Swiss government runs a surplus of 1% of GDP and the rest of the world's balance with Switzerland is zero (exports equal imports). What is the balance of the Swiss private sector?
+
+Answerlist
+----------
+* A deficit of 1% of GDP
+* A surplus of 1% of GDP
+* Zero
+* It cannot be determined from this information
+
+Solution
+========
+The three sectoral balances always add up to zero: +1% (government) + 0% (rest of the world) + private balance = 0, so the private sector must be in deficit by 1% of GDP. Households and firms, taken together, spend more than they earn and draw down savings or borrow.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In a given year, the Swiss government ru
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,25 @@
+## A Monetary Solution: Climate Bank and Climate Agency
+
+@oberholzerGeldUndNachhaltigkeit2020 proposes a public monetary solution to the climate finance problem:
+
+| Actor | Function |
+|---|---|
+| **Climate Bank** (public) | Issues all necessary credit to the Climate Agency; no profit requirement; low interest rates |
+| **Climate Agency** | Takes ownership of the investment (installation, equipment) on behalf of households/firms |
+| **Household or firm** | Becomes an energy service customer, not a debtor; pays a monthly service fee (lower than the energy bill it replaces) |
+
+The key insight: from a heterodox monetary perspective, the question is not "where does the money come from?" but "do we have the real resources (workers, materials, technology) to carry out the transition?" If the answer is yes, the monetary financing can be created. The obstacle is political will, not monetary constraint.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-2a.Rmd", "quiz/q5-2b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- The Climate Bank / Climate Agency model reframes households as "energy service customers" rather than debtors. What might this change about who is willing and able to take part in the transition?
+- Which real resources would be the bottleneck for a rapid heat pump rollout in Switzerland?
+:::

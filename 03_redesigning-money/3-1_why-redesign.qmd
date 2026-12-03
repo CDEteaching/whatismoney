@@ -1,0 +1,46 @@
+## Why redesign money? Private bank money drives unsustainability
+
+Until now, we have understood that private banks lend money into existence. Socioeconomic relations underpin those mechanics: commercial bank money rests on debt-credit relationships individuals enter with banks. The creation of bank money rests on individuals borrowing (your demand), and on banks wanting to lend. This process carries structural biases with real consequences.
+
+First, lending decisions of private banks are based on the their assessed creditworthiness, e.g. collateral, steady income, an established business. Those who already hold wealth get access to new money relatively easy; those without assets or stable work are left out. This deepens inequality by design, not by accident [see e.g. @standingPrecariatNewDangerous2011].
+
+Second, private bank lending is self-reinforcing. When bankers expect growth, they lend freely thus inflating asset prices, fuelling employment, and directing capital towards sectors they believe in e.g. real estate over renewables [@quinsonBanksAlwaysBacked2021]. When confidence dips, lending contracts, demand falls, and the downturn deepens. Banks' expectations for the future end up shaping that future, locking the real economy into boom-bust cycles [@minskyFinancialInstabilityHypothesis1992].
+
+Third, compound interest compounds inequality. Debt grows exponentially regardless of a borrower's actual capacity to repay, transferring wealth from debtors to creditors and forcing businesses and workers into ever-longer hours just to keep up [@pettiforProductionMoneyHow2017, p. 46]. Some trace the resulting growth imperative to interest itself [@kennedyInterestInflationFree1995]; others point instead to hoarded saving and idle corporate cash, which starve the system the money debtors need to repay what they owe [@faulkenderWhyAreUS2022]. Thus, pushing continual expansion, and with it, resource extraction, as the only way to service debt [@arnspergerMonetaryAdaptationPlanetary2021].
+
+The point isn't so much moral failure on the part of the greedy corporations or ignorant consumers. It's that these outcomes are built into the mechanics of how money is created in the first place. But since we understand money as a sociotechnical arrangement, shaped by interests, imaginaries, and governance choices, then the money system can be redesigned. 
+
+**Conventional money** flows where profit can be extracted, not where needs are greatest or where ecological value is generated. **Complementary currencies** attempt to redirect monetary flows, toward community needs, local production, or ecosystem services, by redesigning the architecture of money itself.
+
+The central design question is: **what is the perpetuum mobile?** Hyman Minsky phrased the problem elegantly: "Everyone can create money; the problem is to get it accepted" [@minskyStabilizingUnstableEconomy1986, p. 255]. Every currency needs a mechanism that makes people accept tokens and spend them forward. What creates that obligation?
+
+::: {.callout-note collapse="true"}
+## Patterns of interaction: relational principles
+
+*based on @barinagamartinRemakingMoneySustainable2024 [pp. 132–133]*
+
+Reciprocity, solidarity and mutuality present themselves as three interactional patterns variously folded into the social relationships in which money is entangled.
+
+**Reciprocity** is the pattern proper of person-to-person exchange. It builds on a notion of equivalence that demands a tit-for-tat independent of individual abilities, resources and needs.
+
+**Solidarity** is the pattern of interaction between the individual and the hierarchically organised collective in which one functions and lives.
+
+**Mutuality** is a pattern of interaction found in horizontal collectives. It operates on the principle of "from each according to their abilities, to each according to their needs".
+
+In reciprocal relations, the obligation is individual-to-individual, discharged at the very moment the exchange is completed. Since both interacting parties have agreed and exchanged on equivalent offerings, none of them is obliged to continue interacting.
+For solidarity and mutual interactions, the obligation persists even after the exchange has concluded.
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q3-1a.Rmd", "quiz/q3-1b.Rmd", "quiz/q3-1c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Which of the three biases (unequal access to credit, procyclical lending, compound interest) can you observe around you, for example in the housing market, student loans, or small businesses?
+- Is a growth imperative built into interest-bearing debt money? Which position in the debate do you find more convincing, and why?
+:::

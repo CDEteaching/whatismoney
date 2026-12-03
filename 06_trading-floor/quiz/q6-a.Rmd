@@ -1,0 +1,28 @@
+Question
+========
+In Round 1 (barter), what slows trade down?
+
+Answerlist
+----------
+* The double coincidence of wants: finding a partner who has what you need and wants what you have
+* Players are unwilling to cooperate
+* There are too many playing cards in circulation
+* The facilitator withholds nuts
+
+Solution
+========
+Without a common means of payment, every trade needs a matching counterpart.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In Round 1 (barter), what slows trade do
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

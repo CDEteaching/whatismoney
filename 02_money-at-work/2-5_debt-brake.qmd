@@ -1,0 +1,161 @@
+## The Swiss Debt Brake Up Close
+
+> "The smaller the state's share, the more the private economy can flourish." (Kaspar Villiger, Federal Councillor and father of the debt brake)
+
+Switzerland is often held up as a model of sound public finances, and the debt brake is the reason most people give. In this section we look at it from four angles: how the rule works, how it came to look like a technical necessity, what it means for the rest of the economy, and how it shapes the current federal savings programme. We draw mainly on a recent working paper by Marc Morgan and colleagues [-@morganBudgetaryReliefWhom2026] at the University of Geneva. You do not need any economics background: everything rests on one simple accounting rule, which we introduce step by step.
+
+### How the rule works
+
+::: {.callout-note collapse="true"}
+## Watch: the Swiss debt brake explained (1:49)
+
+<div class="ratio ratio-16x9">
+<iframe src="https://tobira.unibe.ch/~embed/!v/EZCvAE7D57s" title="The Swiss debt brake explained" allow="fullscreen" allowfullscreen></iframe>
+</div>
+
+*Clip from the CDE "What is Money" learning event, hosted on Tobira (University of Bern).*
+:::
+
+The Swiss debt brake has a surprisingly personal origin. In 1996, FDP Finance Minister Kaspar Villiger, a mechanical engineer by training, lay awake worrying about rising federal debt and sent a memo to his officials the next morning. In the 1990s the federal debt had risen from 11% to 25% of GDP. His officials drafted a plan; in 2000 a parliamentary majority passed it; in December 2001, 85% of voters and all cantons approved it; in 2003 the debt brake came into force (Art. 126 of the Federal Constitution).
+
+The rule in plain words:
+
+- **Balanced over the business cycle, not every year.** Over a full cycle of good and bad years, federal spending may not exceed federal revenue.
+- **A spending ceiling for every budget.** Each year, the ceiling is the expected revenue, adjusted for the state of the economy. In a downturn, the federal government may spend a little more than it takes in; in a boom, it must spend a little less. It works like a thermostat that allows a bit more heating in winter and requires a bit less in summer.
+- **Overspending must be made up later; underspending is lost.** If the government overspends, it has to cut in the following years. If it spends less than allowed, the unused amount cannot be spent later: it goes to paying down debt. It therefore works less as a brake than as a one-way ratchet: debt can go down, but not up.
+- **Exceptions for emergencies.** Extraordinary spending, such as the Covid support programmes, can go beyond the ceiling, but it must be paid back from ordinary budgets over the following years.
+- **Revenues are systematically underestimated.** From Villiger to Keller-Sutter, actual revenues have often turned out higher than budgeted, so the federal government regularly spends less than the rule would allow.
+
+One more feature matters for what follows: the Federal Constitution caps the rates of the two main federal taxes (direct federal tax and VAT). Raising them requires a popular vote with a majority of people and cantons, whereas new spending only needs a majority in parliament. In practice, this acts as a second brake on the revenue side. When the budget does not add up, cutting spending is the path of least resistance [@morganBudgetaryReliefWhom2026].
+
+![Government debt around the world, % of GDP. Source: Visual Capitalist, based on IMF World Economic Outlook (April 2025). [Rights to check before open publication.]](images/government-debt-world.png)
+
+Seen internationally, Swiss public debt is very low. In 2024, 86% of federal debt was held by Swiss investors, and the rest, held abroad, is also in Swiss francs [@morganBudgetaryReliefWhom2026]. In other words, the federal government owes almost all of its debt to its own residents, in a currency it issues.
+
+### How a political choice became a "technical" rule
+
+Supporters of the debt brake presented it as a neutral instrument that "has no political value of its own". Morgan and colleagues show that it is better understood as a case of *depoliticisation*: removing a decision from political debate by presenting it as a technical necessity. Following the political scientist Bob Jessop [-@jessopRepoliticisingDepoliticisationTheoretical2014], depoliticisation can happen at three levels:
+
+| Level | What it means | In the Swiss debt brake debate |
+|---|---|---|
+| **Policy** | A political choice is presented as a neutral, technical tool. | The rule was framed with financial formulas and IMF expertise, giving it "scientific" authority. |
+| **Politics** | The range of positions treated as reasonable narrows. | Alternatives such as functional finance or MMT (sections 1.3 and 2.3) never came up in the parliamentary debate. |
+| **Polity** | Decisions are moved out of reach of ordinary majorities. | Written into the constitution, the rule can only be changed by a popular vote with a majority of people and cantons. |
+
+Villiger himself used a striking image: the state must be like Odysseus, tied to the mast so that he cannot follow the sirens' song of spending. The idea comes from public choice theory, in particular James Buchanan and Richard Wagner [-@buchananDemocracyDeficitPolitical1977]. They argued that voters underestimate the cost of public spending, so democracies drift towards ever higher deficits unless their hands are tied by rules. The debt brake, in this reading, rests on a distrust of the democratic process itself. Villiger also cited the idea of "expansionary austerity": that cutting public spending boosts the economy because people expect lower taxes in the future. Later research has largely rejected this; on average, cutting public budgets slows the economy down [@guajardoExpansionaryAusterityInternational2014].
+
+::: {.callout-tip collapse="true"}
+## Exercise: can a popular vote depoliticise?
+
+85% of Swiss voters approved the debt brake in 2001. Does this contradict the argument that it depoliticises fiscal policy? Write down one argument for each side before reading on.
+
+*One way to think about it:* a vote can democratically decide to bind future majorities. The question is then whether later generations can still debate the rule on its merits, or whether it has become part of the background that "everybody knows". Compare with section 1.3: an economic imaginary is strongest when it no longer looks like one.
+:::
+
+### Someone's deficit is someone's surplus
+
+In section 2.4, Stephanie Kelton argued that the government's red ink is someone else's black ink. This is not a figure of speech. It follows from a simple accounting rule: **every franc that someone spends is a franc that someone else receives.**
+
+Divide an economy into three groups, or *sectors*:
+
+1. **The government** (federal government, cantons and municipalities),
+2. **The private sector** (households and firms in Switzerland),
+3. **The rest of the world** (everyone abroad who buys from and sells to Switzerland).
+
+In a given year, each sector either spends less than it earns (a *surplus*: it saves and builds up financial wealth) or spends more than it earns (a *deficit*: it draws down savings or borrows). Because every franc spent lands somewhere, **the three balances always add up to zero.** If one sector has a surplus, at least one other must have a deficit of the same size.
+
+The consequence for fiscal rules: if the government insists on a balanced budget or a surplus, the private sector can only save if the rest of the world runs a deficit with us, that is, if we export more than we import. Otherwise households and firms must, on balance, spend more than they earn, and that means taking on debt. Looking only at the public budget, as the debt brake does, ignores the other two sectors. Morgan and colleagues call this a *fallacy of composition*: something that looks sensible for one part of the economy can be harmful for the whole [@morganBudgetaryReliefWhom2026].
+
+![Switzerland's three sectoral balances, 1983–2024, in % of GDP. Above zero: the sector spends less than it earns (surplus); below zero: it spends more than it earns (deficit). In every year, the bars above and below zero are the same size. Data: @assaMacroeconomics3DThree2025, based on IMF World Economic Outlook (October 2025). Theoretical framework: @nikiforosStockflowConsistentMacroeconomic2017a. Chart: CDE.](images/sectoral-balances-ch.png)
+
+How to read the Swiss picture:
+
+- **The private sector (purple) has been in surplus almost every year**, usually by 5 to 14% of GDP. Swiss households and firms, taken together, earn more than they spend.
+- **The government (olive) hovers around zero.** It ran deficits in the 1990s and in 2020, and small surpluses in most years since the debt brake.
+- **The rest of the world (brown) mirrors the private sector.** It is in deficit with Switzerland because Switzerland earns more abroad (from exports and from income on its large foreign investments) than it spends there.
+
+In 2024, for example: private sector +7.1%, government +0.6%, rest of the world −7.7% of GDP. Together: zero. Switzerland can have a saving private sector *and* a balanced budget because the rest of the world absorbs the deficit. Two consequences follow. First, this model cannot be copied by everyone: every export is someone else's import, and not all countries can be net exporters at the same time. Second, it makes Switzerland dependent on foreign demand. Around 18% of Swiss exports go to the United States, and in mid-2025 exports fell more sharply than at any time since 2008 and 2020, partly because of US tariffs [@morganBudgetaryReliefWhom2026].
+
+::: {.callout-tip collapse="true"}
+## Exercise: predict the balances
+
+Suppose US tariffs and a strong franc shrink Switzerland's export surplus from about 7% to 3% of GDP, and the debt brake keeps the government balance at zero. What must happen to the private sector's balance? Who within the private sector might feel it first?
+
+*Answer:* because the three balances add up to zero, the private surplus must also shrink, from about 7% to about 3% of GDP. In practice this happens through lower incomes (firms sell less, workers lose hours or jobs) and through more borrowing. Export-oriented firms and their employees are hit first. If the government were allowed to run a deficit instead, it could take over part of the gap and protect private incomes. This is exactly what Belgium did after 2008 (see the deep dive below).
+:::
+
+::: {.callout-note collapse="true"}
+## For those who like formulas
+
+The three-sector rule is usually written as:
+
+$$(S - I) + (T - G) + (M - X) = 0$$
+
+- $S - I$: private saving minus private investment (the private balance),
+- $T - G$: tax revenue minus government spending (the government balance),
+- $M - X$: imports minus exports (the balance of the rest of the world).
+
+Strictly speaking, the last term is the current account with the sign reversed, which also includes income flows such as dividends and interest. For Switzerland, with its large foreign investments, these income flows matter a lot. The framework goes back to Wynne Godley and is used in stock-flow consistent macroeconomics [@nikiforosStockflowConsistentMacroeconomic2017a].
+
+*Data note:* different statistics (IMF, the European Commission's AMECO database, Eurostat) give somewhat different values for single years, and in years with a small Swiss surplus, such as 2008 and 2020, even the signs can differ. The long-run pattern, a large private surplus mirrored by the rest of the world, appears in all of them.
+:::
+
+::: {.callout-note collapse="true"}
+## Deep dive: households versus firms
+
+The private sector can be split into households, non-financial firms, and banks and insurers. For Switzerland, @morganBudgetaryReliefWhom2026 find:
+
+- **Households** have been in surplus throughout. Their balance averaged 7.6% of national income in 1995–2007 and rose by almost three percentage points in 2007–2020, peaking in 2020.
+- **Non-financial firms** have run growing deficits: they spend more than they earn, by drawing on their assets or borrowing. Part of this spending flows into household incomes.
+- **Comparison with Belgium:** when Belgium's export income declined after 2008, the Belgian state ran deficits. This allowed not only households but also Belgian firms to stay in surplus, unlike in Switzerland.
+
+Keep in mind that these are sector totals: within the household sector, some households save a lot while others go into debt.
+:::
+
+### Who pays?
+
+If the government reduces its debt, someone else's financial position changes in the opposite direction. Since the debt brake was introduced, federal debt has fallen, while Swiss household debt has risen sharply, from 1.4 years of disposable income in 2000 to around 2 years in 2023, among the highest levels in Europe [@morganBudgetaryReliefWhom2026]. Most of it is mortgage debt, concentrated in the middle class. About half of the population cannot afford to own a home at all; among lower-income households, debt often takes the form of consumer credit and unpaid bills. According to the Federal Statistical Office, 14.1% of the population are affected by payment arrears, most often unemployed people, single parents, and people without post-compulsory education.
+
+Put simply: **public debt went down, private debt went up.** Debt does not disappear when the state stops borrowing; it moves elsewhere. Be careful, though, not to read this as the whole story. Rising house prices and years of very low interest rates also drove mortgage debt up. The sectoral rule tells us that the balances must add up; it does not tell us on its own which change caused which.
+
+### Today's test: the 2027 relief programme
+
+In September 2025, the Federal Council presented a "relief programme" for the federal budget from 2027 onwards (*Entlastungspaket 2027*), to prevent a projected deficit of around CHF 2 billion that would breach the debt brake. Parliament reduced the cuts from about CHF 8.5 billion to CHF 5.2 billion over 2027–2029. About 90% of the programme consists of spending cuts. The largest items [@morganBudgetaryReliefWhom2026]:
+
+| Area | Cuts 2027–2029 (CHF million) |
+|---|---|
+| Research and education | 1,439 |
+| Asylum policy | 1,067 |
+| Federal administration | 914 |
+| Transport | 846 |
+
+Further cuts affect international cooperation, agriculture, energy, and climate policy. The Federal Council argued that deficits result from spending decisions and that tax increases are already planned elsewhere (the OECD minimum tax, VAT for the old-age pension, AHV/AVS). A commissioned study compared two options, spending cuts or a VAT increase, and found cuts less harmful to growth. Morgan and colleagues call this a false dilemma: both options are austerity measures, and VAT weighs most heavily on lower-income households. Two alternatives were not considered: temporarily relaxing the rule, as Germany did in 2025 to finance defence and infrastructure, or closing the gap with other, more progressive taxes.
+
+How large is the room for manoeuvre? In 2019, Cédric Tille estimated that if Switzerland stabilised its debt-to-GDP ratio at its then level (about 15%) rather than reducing it further, it could spend an additional CHF 2.6 billion per year, every year. If it raised the ratio to 24% of GDP, it could spend CHF 80 billion additionally, as a one-off [@tilleBurdenSwissPublic2019]. These figures are worth holding against the Swiss climate investment gap, the shortfall in development aid, and the backlog in research and infrastructure, and against the cuts in the table above.
+
+::: {.callout-important}
+## In a nutshell: three contradictions
+
+@morganBudgetaryReliefWhom2026 sum up the relief programme in three contradictions:
+
+1. **Political:** it claims technical neutrality, but it makes political choices about who carries the burden.
+2. **Economic:** it aims at "sustainable" finances, but it pushes deficits onto households and firms, whose finances become less sustainable.
+3. **Strategic:** it cuts research, education, energy, and climate, exactly the areas a small, open, import-dependent economy needs in a more turbulent world.
+:::
+
+The Swiss debt brake is not a neutral instrument: it was designed to constrain public spending, it serves identifiable interests, and its economic foundations are contested. Treating it as a natural law, as most public debate does, is itself a political act.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-5a.Rmd", "quiz/q2-5b.Rmd", "quiz/q2-5c.Rmd", "quiz/q2-5d.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Who benefits from treating the debt brake as a natural law, and who bears the costs?
+- Switzerland can combine a saving private sector with a balanced budget because it exports more than it imports. What would happen if every country tried to follow the Swiss model?
+- Look at the table of cuts. Which of them would you consider "relief", and for whom?
+:::

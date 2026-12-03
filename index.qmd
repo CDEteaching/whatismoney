@@ -1,0 +1,58 @@
+# Welcome {.unnumbered}
+
+Whether at the municipal, regional, national, or international level, public investment in education, climate protection, and infrastructure is routinely postponed or rejected because there is supposedly "not enough money." This course asks whether that scarcity is as natural as it feels, and what changes once we understand where money actually comes from, who creates it, and how it could be designed differently.
+
+The course is an open educational resource by the [Centre for Development and Environment (CDE)](https://www.cde.unibe.ch/), University of Bern. It is aimed at advanced bachelor and master students and at anyone interested in the politics of money. No prior knowledge of economics is required.
+
+## Two ways to use this course
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-note appearance="simple"}
+## Self-paced, open to everyone
+
+Work through chapters 1 to 7 in your own time. Every section ends with a short quiz and reflection questions. Exercises marked as hand-ins come with a checklist, so you can assess your own answer.
+
+**Workload:** about 20 to 25 hours, including exercises.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.callout-note appearance="simple"}
+## Spring course, University of Bern
+
+The same chapters are the preparation for four in-person sessions, in which we play the Trading Floor experiment, debate the Swiss debt brake, design a currency, and discuss climate finance with a guest. Hand-ins are submitted on ILIAS.
+
+See [Spring course overview](spring/overview.qmd).
+:::
+:::
+
+:::
+
+## Learning outcomes
+
+After completing this course, you can:
+
+- explain how mainstream and heterodox economics understand the origins and nature of money differently
+- describe how money is actually created in modern banking systems (endogenous money)
+- apply Modern Monetary Theory's (MMT) core claims to evaluate fiscal policy debates, and name their limits
+- compare three types of complementary currency and their governance logics
+- connect monetary design to sustainability challenges: climate finance, commons governance, and post-growth economics
+
+## How each section works
+
+| Element | What it is | Who it is for |
+|---|---|---|
+| **Check your understanding** | Short interactive quiz with instant feedback | Everyone |
+| **Reflect** | Open questions linking the content to your own experience and to current debates. Note your answers: chapter 7 asks you to look back at them. | Everyone |
+| **Exercise** | Short practice task, discussed with peers or done alone | Everyone |
+| **Hand-in** | A written task of 300 to 600 words. Spring course participants submit on ILIAS; self-paced learners use the "What a good answer covers" checklist. | Spring course: required. Self-paced: recommended |
+
+Chapter 6 is a classroom experiment. It works best with other people, but it can also be done alone as a predict-then-reveal exercise. **Spring course participants:** do not read chapter 6 before Session 1, where we play the game together.
+
+## License and citation
+
+Unless otherwise indicated, all materials are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The quizzes are built with the open-source R package [exams](https://www.r-exams.org/). Chapter 6 adapts the Trading Floor game by Matthew Slater and Sybille Saint Girons (CC BY-NC 4.0).
+
+Bader, C. (2027). *What Is Money? Heterodox monetary theory and the politics of monetary design.* Centre for Development and Environment, University of Bern. https://cdeteaching.github.io/whatismoney/

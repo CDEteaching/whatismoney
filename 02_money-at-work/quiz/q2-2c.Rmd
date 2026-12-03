@@ -1,0 +1,28 @@
+Question
+========
+Why can a bank not simply create unlimited money by lending to anyone?
+
+Answerlist
+----------
+* If borrowers default, the bank's assets fall while its liabilities stay the same, which in the worst case makes it bankrupt
+* Because the amount of money is fixed by law
+* Because every loan has to be backed by gold
+* Because banks can only lend what savers have deposited
+
+Solution
+========
+Loans are assets only as long as they are expected to be repaid. Writing down many loans changes the relation of assets to liabilities and can make the bank insolvent.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why can a bank not simply create unlimit
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

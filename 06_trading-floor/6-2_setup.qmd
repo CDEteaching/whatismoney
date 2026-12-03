@@ -1,0 +1,3 @@
+## Setup
+
+**Objective:** assemble sets of four cards of the same value by trading with other players; each completed set earns one nut (representing wealth). **Materials:** a deck of playing cards distributed among players (4 cards each to start), green paper slips (representing money, introduced differently in each round), and a bowl of nuts. Players return all cards, greens, and nuts between rounds: each round starts from zero, which is what makes the four systems comparable.

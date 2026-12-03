@@ -1,0 +1,30 @@
+Question
+========
+Which structural biases of private bank money creation does this section describe? Select all that apply.
+
+Answerlist
+----------
+* Lending favours those who already hold collateral, wealth, or stable income
+* Lending is self-reinforcing and amplifies boom-bust cycles
+* Compound interest transfers wealth from debtors to creditors and adds pressure to grow
+* Banks can only lend what savers have deposited
+* The central bank decides on each individual loan
+
+Solution
+========
+Unequal access to credit, procyclical lending, and compound interest are built into how bank money is created. The last two options repeat the intermediary myth from chapter 2.
+
+Answerlist
+----------
+* True
+* True
+* True
+* False
+* False
+
+Meta-information
+================
+exname: Which structural biases of private bank
+extype: mchoice
+exsolution: 11100
+exshuffle: TRUE

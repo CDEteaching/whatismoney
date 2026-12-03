@@ -1,0 +1,28 @@
+Question
+========
+Which statement best reflects the Metallist imaginary?
+
+Answerlist
+----------
+* The money supply is exogenous, fixed by the available stock of metal or set by the central bank
+* Government spending logically precedes tax revenue
+* Money is endogenous, created by credit and destroyed by repayment
+* Deficits expand the money supply
+
+Solution
+========
+In the Metallist imaginary money is a thing whose quantity is fixed from outside the economy. The other three statements belong to the Chartalist imaginary.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Which statement best reflects the Metall
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

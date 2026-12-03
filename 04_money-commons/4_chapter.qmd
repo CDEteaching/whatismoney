@@ -1,0 +1,12 @@
+---
+title: "Money Commons"
+lightbox: true
+---
+
+
+
+{{< include "4-1_commons-imaginary.qmd" >}}
+
+{{< include "4-2_design-principles.qmd" >}}
+
+{{< include "4-3_complementary-to-systemic.qmd" >}}

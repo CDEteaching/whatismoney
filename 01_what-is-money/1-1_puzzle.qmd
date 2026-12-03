@@ -1,0 +1,50 @@
+## The Puzzle
+
+In most countries, we live in a monetary economy: most of what we need such as food, housing, transport, electricity, has to be paid for with money. If you don't have money, you often can't access those things. Money is everywhere, yet almost nobody learns how it actually works. Open a standard economics textbook and you will find a paragraph like this:
+
+> "Money is anything generally accepted as a medium of exchange, a unit of account, and a store of value."
+
+That definition tells you what money *does*, not what it *is*. It says nothing about who creates it, along whose interests it is designed, or why we accept it in the first place.
+
+::: {.callout-note}
+## Opening question
+
+Before reading further, take two minutes to write down your answer: *Where does money come from?* Hold your answer; you will revisit it at the end of this section.
+:::
+
+The question matters because money is not neutral. The architecture of the monetary system (who creates it, on what terms, governed by whom) shapes economic life in profound ways. @barinagamartinRemakingMoneySustainable2024 [p. 7] puts it directly:
+
+> "Far from being neutral, the 'end' of money relates to the sectoral interests of the economic class that issues and governs it. Money itself is interested, coloured by the loyalties of its masters."
+
+Imagine sitting with friends at the café around the corner. You want to pay the bill, but the café only accepts cash; you have none, only a card. You consider simply writing a note that says "I promise you 5 francs." You suspect the waiter would not accept it [translated from @egererWasIstGeld2026, p. 229].
+
+As we will later discuss, while the waiter would hardly accept your handwritten note, our economic system does contain institutions whose promises *are* recognised as means of payment. Banks issue such promises, and it is precisely these that count as money: a mechanism that works in a way remarkably similar to your café example.
+
+Most **monetary systems** share four components:
+
+- **People**: everyone who takes part by spending, earning, saving, borrowing, or exchanging.
+- **Institutions**: organisations that manage or influence the system, such as states, central banks, commercial banks, mobile payment companies, and community groups.
+- **Forms of money**: the tools or technologies used to make exchanges, such as coins, notes, bank accounts, mobile money apps, and local tokens. These only work because people trust and accept them.
+- **Rules, laws, and social norms**: these shape who can create money, how debt works, what forms of money are allowed, and who has access to the system.
+
+Standard textbooks describe three functions of money: a *medium of exchange* (used to get what we need or want), a *unit of account* (to measure and compare value), and a *store of value* (to carry purchasing power over time, for example earning money today for something you buy tomorrow, provided the system is stable).
+
+![Functions of money and of a monetary system. [Rights to check: own figure? Fix typo 'Funtions' in the image.]](images/functions-of-money.png)
+
+If we think of money only as a tool for exchange, we may never question the system behind it. But once we understand money as part of a monetary system shaped by human choices, we can ask: What values does it reflect? Could it be designed differently? 
+
+A monetary *system*, beyond the functions of money itself, also (1) settles debts and obligations, helping people track what they owe or are owed over time, and (2) shapes economic activity, channelling how and where money flows through rules, rewards, and restrictions. Whether monetary systems support sustainable economies depends on how they are designed, who controls them, and what values they encode.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q1-1a.Rmd", "quiz/q1-1b.Rmd", "quiz/q1-1c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Where does money come from? Compare your opening answer to what you have just read: has it changed?
+- Think of a recent purchase you made with a bank card or payment app. Which institution's "promise" did you actually rely on?
+:::

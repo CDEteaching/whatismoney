@@ -1,0 +1,28 @@
+Question
+========
+Why does Barinaga conclude that Bitcoin is "just an asset" rather than a currency?
+
+Answerlist
+----------
+* It has no perpetuum mobile: nothing in its design obliges holders to spend it forward
+* Because it is digital
+* Because it is not issued by a state
+* Because its supply grows too fast
+
+Solution
+========
+A newly mined coin carries no counterparty obligation. Fixed, deflationary supply rewards holding over spending.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why does Barinaga conclude that Bitcoin
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Which of the following is a genuine limitation of MMT raised by heterodox critics themselves?
+
+Answerlist
+----------
+* Currency sovereignty is not universal, and many Global South states face real foreign-currency and balance-of-payments constraints
+* MMT cannot explain endogenous money creation
+* MMT applies with fewest qualifications to non-sovereign, import-dependent economies
+* MMT denies that inflation is ever possible
+
+Solution
+========
+Most Global South states borrow in foreign currency or face balance-of-payments constraints. The Zambia case in chapter 5 makes this concrete.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Which of the following is a genuine limi
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

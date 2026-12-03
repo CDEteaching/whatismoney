@@ -1,0 +1,36 @@
+# Hand-ins and assignments {.unnumbered}
+
+All hand-ins are submitted on ILIAS. The tasks and checklists are in the chapters, so self-paced learners can do them too.
+
+| Code | Task | Where | Length | Due |
+|---|---|---|---|---|
+| H1 | Imaginaries in a Swiss debate | [Section 1.3](../01_what-is-money/1_chapter.qmd) | 300 to 400 words | before Session 1 |
+| H2 | Policy memo on the Swiss debt brake | [Section 2.7](../02_money-at-work/2_chapter.qmd) | 400 to 600 words | before Session 2 |
+| H5 | Trading Floor reflection log | [Section 6.4](../06_trading-floor/6_chapter.qmd) | 300 to 400 words | before Session 2 |
+| H3 | Currency profile and commons audit | [Section 4.2](../04_money-commons/4_chapter.qmd) | 500 to 600 words | before Session 3 |
+| H4 | Switzerland vs. Zambia | [Section 5.4](../05_money-sustainability/5_chapter.qmd) | table plus 300 to 400 words | before Session 4 |
+
+Hand-ins are assessed pass/fail against the "What a good answer covers" checklist under each task. You receive short written feedback on ILIAS and we work with your hand-ins in the following session.
+
+## Final assignment: currency design brief
+
+**In groups of 3 to 4**, based on the design developed in Session 3 and the feedback from the pitch in Session 4.
+
+Write a design brief for a currency that addresses a concrete social or ecological problem in a community of your choice. The brief covers:
+
+1. **Problem and community:** what problem does the currency address, and for whom? Why is conventional money not solving it?
+2. **Design:** who creates the money, how it enters circulation, its perpetuum mobile, and the relationship to the Swiss franc.
+3. **Governance:** an assessment against Ostrom's seven design principles.
+4. **Imaginary:** which imaginary of money does your design embody, and why?
+5. **Risks and limits:** what could go wrong (acceptance, legal limits, fraud, exclusion, scale), and how would you respond?
+6. **Reflection:** a short individual paragraph from each member on what they learned.
+
+**Length:** 2,500 to 3,000 words plus appendices. **Due:** two weeks after Session 4.
+
+| Criterion | Weight |
+|---|---|
+| Problem analysis and fit of the design to the problem | 25% |
+| Use of the course concepts (imaginaries, endogenous money, perpetuum mobile, commons principles) | 30% |
+| Critical assessment of risks and limits | 20% |
+| Clarity and structure | 15% |
+| Individual reflections | 10% |

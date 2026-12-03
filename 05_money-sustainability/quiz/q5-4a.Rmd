@@ -1,0 +1,28 @@
+Question
+========
+Why can only part of Zambia's climate finance needs be met with domestically created money?
+
+Answerlist
+----------
+* About 19% of the financing requires foreign currency, which Zambia cannot issue
+* Zambia's central bank is not allowed to create money at all
+* The IMF prohibits Zambia from creating any new domestic currency
+* Domestic lending margins in Zambia are lower than in Switzerland
+
+Solution
+========
+Imported technology and equipment must be paid in foreign currency. The remaining 81% could, in principle, be financed in kwacha.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why can only part of Zambia's climate fi
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

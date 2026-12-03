@@ -1,0 +1,63 @@
+## Why the Imaginary Matters
+
+These are not merely academic debates: each imaginary embeds assumptions that directly shape policy. The next section  *How money is made to work* is thus structured along the following questions:
+
+| Question                                                  | Metallist / Mainstream                | Chartalist / Heterodox                      |
+| --------------------------------------------------------- | ------------------------------------- | ------------------------------------------- |
+| Where does money come from?                               | Central bank / fixed supply           | Credit creation; state issuance             |
+| What enables investment? Preconditions for money creation | Prior savings (loanable funds theory) | Credit: investment creates savings          |
+| What limits government spending?                          | Budget / debt ceiling                 | Real resources + inflation                  |
+| Is more money inflationary?                               | Yes (quantity theory)                 | Only at full employment                     |
+| Can the state run deficits?                               | Only within revenue constraints       | Yes, up to real capacity and inflation      |
+| What are taxes for?                                       | Funding expenditure                   | Regulating demand; creating currency demand |
+
+Economic historians and anthropologists who study money argue that these answers aren't fixed truths but historical accidents of sorts - different civilizations leaned on commodity-money or debt-money depending on the era and the purpose at hand. In other words, what counts as the correct answer to "what is money" (or "what was it") shifts depending on the particular time, place, and people involved. Even the kind of trade merchants conducted mattered: Silver often changed hands for dealings with distant regions, while debt served for exchanges closer to home. Money has never been one fixed thing, and it never was [@barinagamartinRemakingMoneySustainable2024, pp. 12–13].
+The confusion starts when such contextually determined answers are presented as ontological truths. The problem is that what money is cannot be found solely in either the material world of objects nor the conceptual world of ideas. Instead of asking what money is we should better ask how does money work?
+
+::: {.callout-tip collapse="true"}
+## Exercise: identify the imaginary
+
+For each statement below, identify which imaginary, Metallist or Chartalist, it is embedded in. Discuss your answers with a partner.
+1. "We need to ask: where is the money going to come from?" (a politician opposing a social programme)
+2. "The government is the currency issuer: it cannot run out of its own money." [@keltonDeficitMythModern2020]
+3. "Inflation is always and everywhere a monetary phenomenon." (Friedman 1956)
+4. "There is no magic money tree." (Theresa May, 2017)
+5. "Taxes are the mechanism by which a sovereign state reclaims the money it has spent into the economy." [@wrayModernMoneyTheory2015]
+:::
+
+::: {.callout-important}
+## Hand-in H1: Imaginaries in a Swiss debate
+
+Find a recent public statement about public money in Switzerland: a newspaper commentary, a parliamentary speech, a referendum leaflet, or a party programme.
+
+1. Quote the statement and give the source.
+2. Identify the imaginary of money it rests on and point to the words that give it away.
+3. Reformulate the core claim from the perspective of the other imaginary.
+
+**Length:** 300 to 400 words.
+
+**Spring course participants:** submit on ILIAS before Session 1. **Self-paced learners:** write your answer first, then compare it with the checklist below.
+:::
+
+::: {.callout-important collapse="true"}
+## What a good answer covers
+
+- a real, sourced statement, not an invented one
+- a clear classification (Metallist or Chartalist), justified with concrete wording from the statement
+- at least one assumption made explicit, for example that the state must collect money before spending it
+- a reformulation that changes the policy conclusion, not just the vocabulary
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q1-3a.Rmd", "quiz/q1-3b.Rmd", "quiz/q1-3c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Which of the two imaginaries did your own opening answer (section 1.1) belong to?
+- Think of a recent debate about public spending in Switzerland. Which imaginary was doing the argumentative work?
+:::

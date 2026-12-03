@@ -1,0 +1,28 @@
+Question
+========
+According to David Graeber's review of the historical and anthropological evidence, which claim about barter is correct?
+
+Answerlist
+----------
+* No documented barter economy preceded a monetary one; barter appears mainly between strangers or after monetary collapse
+* Barter economies reliably preceded monetary economies
+* Barter and money emerged simultaneously in all known societies
+* Barter was replaced by money only after the gold standard ended
+
+Solution
+========
+Graeber (2011) found no documented case of a barter economy that preceded a monetary one. The barter story is a founding myth, not a historical account.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: According to David Graeber's review of t
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

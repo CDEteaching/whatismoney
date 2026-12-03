@@ -1,0 +1,30 @@
+Question
+========
+Which of the following are design principles for monetary commons? Select all that apply.
+
+Answerlist
+----------
+* Clearly defined boundaries of the user community
+* Collective-choice arrangements: members take part in changing the rules
+* Graduated sanctions for free-riding or defaulting
+* Rule-making reserved for central bank experts
+* Full subordination to the conventional monetary system
+
+Solution
+========
+Ostrom's principles stress boundaries, local fit, collective choice, monitoring, graduated sanctions, conflict resolution, and minimal external recognition.
+
+Answerlist
+----------
+* True
+* True
+* True
+* False
+* False
+
+Meta-information
+================
+exname: Which of the following are design princi
+extype: mchoice
+exsolution: 11100
+exshuffle: TRUE

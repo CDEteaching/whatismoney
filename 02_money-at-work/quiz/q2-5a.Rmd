@@ -1,0 +1,28 @@
+Question
+========
+What is the core rule of the Swiss debt brake?
+
+Answerlist
+----------
+* Over the business cycle, federal spending may not exceed federal revenue
+* Federal debt may never exceed 60% of GDP
+* The Swiss National Bank must buy all federal bonds
+* Every deficit must be repaid within one year by raising taxes
+
+Solution
+========
+Each year's spending ceiling is the expected revenue, adjusted for the state of the economy: small deficits are allowed in downturns, surpluses are required in booms. Overspending forces cuts later, while underspending is used to repay debt rather than spent later.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What is the core rule of the Swiss debt
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

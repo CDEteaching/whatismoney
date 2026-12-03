@@ -1,0 +1,28 @@
+Question
+========
+What third imaginary does Barinaga propose, beyond the Metallist and Chartalist accounts?
+
+Answerlist
+----------
+* Money as public infrastructure managed democratically by its users
+* Money as a purely digital phenomenon
+* Money as a private commodity like any other
+* Money as an exclusively national instrument
+
+Solution
+========
+The money commons: money designed and governed by the communities that use it.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What third imaginary does Barinaga
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

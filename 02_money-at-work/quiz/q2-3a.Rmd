@@ -1,0 +1,28 @@
+Question
+========
+From an MMT perspective, what actually limits government spending by a sovereign currency issuer?
+
+Answerlist
+----------
+* Real productive capacity and the risk of inflation when resources are fully employed
+* The size of its tax base
+* The debt-to-GDP ratio set by international agreement
+* The willingness of foreign creditors to buy its bonds
+
+Solution
+========
+The operational question is not "how will we pay for it?" but "how will we resource it?": are workers, materials, and technology available?
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: From an MMT perspective, what actually l
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,19 @@
+## The Commons Imaginary
+
+Barinaga introduces a third imaginary that moves beyond both the Metallist (money as commodity) and the Chartalist (money as state instrument) accounts: money understood "as a public infrastructure that can be managed democratically to attend the evolving needs and priorities of the people using it." [@barinagamartinRemakingMoneySustainable2024, p. 18]
+
+This is the **money commons**: Money organised along the principles of commons governance [@ostromGoverningCommonsEvolution1990], with clearly defined community boundaries, democratic rule-making, conflict resolution mechanisms, and protection from external interference. The money commons imaginary does not require choosing between market money and state money; it opens a third space: money designed and governed by the communities that use it, adapted to their specific social and ecological contexts.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q4-1a.Rmd", "quiz/q4-1b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Does it make sense to think of money as a commons when most people never see how it is governed?
+- Which community you belong to could plausibly govern its own currency? What would it need it for?
+:::

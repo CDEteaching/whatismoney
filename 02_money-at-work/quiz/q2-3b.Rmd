@@ -1,0 +1,28 @@
+Question
+========
+When does additional public spending become inflationary, according to this section?
+
+Answerlist
+----------
+* When resources are already fully employed, so the state competes with the private sector and bids up wages and prices
+* Whenever the state runs a deficit
+* Whenever the money supply grows
+* Never, because a currency issuer cannot cause inflation
+
+Solution
+========
+Inflation arises when spending exceeds the economy's capacity to supply the resources. With spare capacity, extra spending can be resourced without bidding up prices.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: When does additional public spending bec
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

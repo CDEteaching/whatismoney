@@ -1,0 +1,69 @@
+## Where does money come from: Endogenous Money Creation
+
+When people see a number in their bank account, that money does not actually exist as cash in a vault. In most countries today, most money exists only as digital figures. But where does it come from?
+
+Until the financial crisis of 2007–2009, most people would have answered that the government creates money.  The most knowledgeable among them might have added that central banks are also involved in the process of creating money. Few would have told you that private banks create the bulk of the money circulating in the economy. Even fewer would have acknowledged the key role that borrowers of all statuses, including you, play in the process of creating money[^1] .
+
+However, many mainstream economics textbooks still teach that banks are financial intermediaries: they collect deposits from savers and lend them to borrowers, while the central bank controls the money supply by setting reserve requirements. This is **analytically incorrect**. The Bank of England [@mcleayMoneyCreationModern2014] published a landmark paper stating plainly:
+
+> "Whenever a bank makes a loan, it simultaneously creates a matching deposit in the borrower's bank account, thereby creating new money. The reality of how money is created today differs from the description found in some economics textbooks: rather than banks receiving deposits when households save and then lending them out, bank lending creates deposits."
+
+::: {.callout-note collapse="true"}
+## Watch: banks don't lend other people's money (2:47)
+
+The documentary takes apart the intermediary myth with a mainstream textbook quote, then walks through a $50,000 loan on the balance sheets of the bank and the borrower: the loan is the bank's asset, the new deposit its liability. The money comes "from the keyboard" and disappears again when the loan is repaid.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=4125&end=4292&rel=0" title="Finding the Money: how banks create money" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 1:08:45–1:11:32. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=4125).*
+:::
+
+Currently, more than 90% of the money in circulation is created by private commercial banks. In today's system, money typically enters circulation through bank lending, illustrated by the following example:
+
+> Suppose you need money for a major investment, such as a house or an apartment. You approach the bank, and the bank assesses how likely you are to repay the loan you want. Based on this assessment, it proposes the loan's terms, for example interest payments. If you agree, the bank credits the money to your account. Additional money equal to the loan amount is now available in the economic circuit.
+
+The bank does not need to already own this money, or in other words: The bank does not need your savings, it simply types the new money in as a digital figure. This is what heterodox economists call **endogenous money**: money created endogenously (inside the economy) by the banking system in response to loan demand, not exogenously by a central authority controlling a fixed stock. Because banks can create money out of nothing, they need to be regulated: they can extend good loans, or they can extend bad ones (see chapter 3).
+
+When banks create money, two things are central: (1) one party's promise is simultaneously the other party's claim, and (2) two promises, or debt instruments, come into existence at the same time.
+
+::: {.callout-note collapse="true"}
+## An everyday example
+
+If you promise your parents to fill out their tax return, that is, from your perspective, a debt. At the same time, your parents might promise you dinner in return.
+
+This is very similar to the money creation process: When you take out a loan, you promise to repay it later, plus interest: you owe the bank. From the bank's perspective, your loan is instead an asset, because it expects you to repay principal and interest, so the bank holds a claim against you. The bank grants you book money, that is, money in your account, which is nothing other than a promise to give you the equivalent amount in cash at any time. The bank therefore owes *you* cash.
+:::
+
+![Figure translated from @bauerleGrundfragenOkonomie2026 [fig. 15.1, p. 236] [Rights to check before open publication.]](images/loan-creates-deposit.png)
+
+::: {.callout-note collapse="true"}
+## Commercial bank book money and central bank book money
+
+If our current monetary system, there is no single form of money; rather, different forms of money exist simultaneously.
+
+Digital money on our bank accounts we refer to as **commercial bank book money** (others refer to book money, demand deposits or demand balances). It is a right to exchange for cash.
+
+**Central bank book money** is book money issued by the central bank that commercial banks use for payments to each other. In principle, it is a right to exchange for cash.
+
+![Figure translated from @bauerleGrundfragenOkonomie2026 [fig. 15.2, p. 238] [Rights to check before open publication.]](images/bank-money-types.png)
+:::
+
+You now have an initial impression of the basic architecture of our monetary and financial system. The variety of terms and types of money and banking illustrates the diversity of this system, which cannot be captured by a simple market-state divide. From a material point of view, one could say that book money is created "out of nothing." A social perspective, however, draws attention to the fact that money always emerges within a social context and rests on general acceptance. Beyond this basic acceptance and architecture, further conditions apply, which is where we turn next.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-1a.Rmd", "quiz/q2-1b.Rmd", "quiz/q2-1c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Revisit your prediction from the start of this chapter. Whose money did you think a bank lends you? What surprised you?
+- If banks create money when they lend, who effectively decides what gets financed in an economy? Is that a democratic decision?
+:::
+
+[^1]: A poll conducted by Positive Money in 2017 found out that as much as 85 per cent of  members of the British parliament did not know who created the majority of our money, nor how money was created or what it was created for. A survey administered to 23,000 citizens in countries representing 75 per cent of the world economy (Australia, Belgium, Brazil, Canada, China, France, Germany, India, Italy, Japan, Mexico, Netherlands, Poland, Russia, Spain, South Africa, South Korea, Turkey, United Kingdom and the United States) showed the general public was similarly ignorant. To the question of who they thought created more than 95 per cent of the money in circulation, 20 per cent of world citizens compared to 15 per cent of British parliamentarians answered ‘private/ commercial banks’. Financial professionals, who directly or indirectly work with money creation, knew only slightly better, 26 per cent of them acknowledging private banks’ central role in creating most of our money. See @clarkePollShows852017 and @lampertKnowledgeWhoCreates2016.

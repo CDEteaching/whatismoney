@@ -1,0 +1,28 @@
+Question
+========
+Which relational pattern follows the principle "from each according to their abilities, to each according to their needs"?
+
+Answerlist
+----------
+* Mutuality
+* Reciprocity
+* Solidarity
+* Market exchange
+
+Solution
+========
+Mutuality is found in horizontal collectives. Reciprocity is person-to-person tit-for-tat; solidarity links the individual to a hierarchically organised collective.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Which relational pattern follows the pri
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

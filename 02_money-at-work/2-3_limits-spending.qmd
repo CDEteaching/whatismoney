@@ -1,0 +1,53 @@
+## What Limits Government Spending and is more money always inflationary?
+
+Until now, we learned that money can be created without pre-existing savings or tax revenues. The operational question for any major spending programme is thus not "how will we pay for it?" but "how will we resource it?", meaning: do we have the people, equipment, raw materials, and technology to do this work?
+
+As nicely put by Stephanie Kelton [-@keltonBigMythGovernment2021], if we're going to build high-speed rail, fix crumbling infrastructure and greening our economy, then we'll need concrete, steel and lumber. We'll need construction workers, architects and engineers. We'll need companies that can fill thousands of orders for solar panels, EV charging stations and electric school and public buses. If our economy has the productive capacity to quickly supply all of those things, then we can easily resource it. 
+
+In a full-employment economy, all of the resources you need are, well, fully employed. There's no spare capacity anywhere in the system. So if the government suddenly tried to make all of these investments at once, it would quickly discover that it doesn't have the people or the building materials to do the work. To get the resources it needs, it would have to compete with the private sector, bidding up wages and prices. That would be inflationary and it would be fiscally irresponsible. But for most of recent history, economies has had spare capacities. The real deficits bearing down on society, in education, health care, housing, climate, are not financial. They are deficits of political will and of real resources directed at the right ends.
+
+::: {.callout-note collapse="true"}
+## Watch: "How will we resource it?" (2:28)
+
+Kelton argues that inflation, not the deficit, is the real limit on spending, and walks through what it takes to resource green infrastructure, health care and free college.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/FATQ0Yf0Fhc?start=625&end=773&rel=0" title="Stephanie Kelton: how will we resource it?" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from @keltonBigMythGovernment2021, TED talk* The big myth of government deficits*, 10:25–12:53. [Watch on YouTube](https://youtu.be/FATQ0Yf0Fhc?t=625).*
+:::
+
+::: {.callout-note collapse="true"}
+## Background: functional finance (Lerner 1943)
+
+The idea that a government should judge its budget by its effects on the economy, not by whether it balances, is older than MMT. In 1943, the economist Abba Lerner called it *functional finance*: government spending and taxing, borrowing and repaying, creating and withdrawing money "shall all be undertaken with an eye only to the results of these actions on the economy and not to any established traditional doctrine about what is sound or unsound" [@lernerFunctionalFinanceFederal1943, p. 39].
+
+In practice, this gives the government two tasks: keep total spending high enough to use the available workers and resources (otherwise unemployment), and not so high that it outbids everyone for the same resources (otherwise inflation). The budget balance is the result of doing this, not the goal. Section 2.5 contrasts this view with the Swiss debt brake.
+:::
+
+::: {.callout-note collapse="true"}
+## Watch: causes of inflation and policy responses (4:25)
+
+Before attributing a price rise to "too much money," always ask where the inflation actually comes from: demand-pull, cost-push, and supply-shock inflation call for different diagnoses and different policy responses. The documentary compares this to finding the source of a leak before fixing it, and runs through the options: conserving and building capacity in bottleneck sectors, curbing corporate mark-ups, freeing up wasted resources, and steering bank credit towards public purposes. It ends with climate change as the biggest inflationary pressure ahead.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=4751&end=5016&rel=0" title="Finding the Money: causes of inflation and policy responses" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 1:19:11–1:23:36. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=4751).*
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-3a.Rmd", "quiz/q2-3b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Name a "real deficit" (education, care, housing, climate) where you think resources, not money, are the bottleneck. Which resources exactly?
+- Think of the inflation episode of 2022 and 2023. Was it mainly demand-pull, cost-push, or a supply shock? What follows for the right policy response?
+:::

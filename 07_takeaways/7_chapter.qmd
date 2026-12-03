@@ -1,0 +1,20 @@
+---
+title: "Key Takeaways"
+lightbox: true
+---
+
+What this module argued
+ 1. **Money is not neutral.** Its architecture reflects the interests of those who create and govern it. This is not a radical claim, but what the evidence shows.
+ 2. **The Metallist imaginary is a myth.** Barter economies did not precede money; the gold standard ended in 1971; the constraint on government spending is real productive capacity, not the budget.
+ 3. **Money is created by credit, not by central banks controlling a fixed stock.** "Loans create deposits" is now accepted by central banks themselves.
+ 4. **MMT follows from the Chartalist imaginary.** Currency-issuing governments face a real resource constraint and an inflation constraint, not a financial one.
+ 5. **Complementary currencies are monetary experiments in governance.** They test different imaginaries of money, different perpetuum mobile mechanisms, and different purposes: some inclusive, some ecological, some both.
+ 6. **The money commons is a framework, not a blueprint.** It challenges the expert monopoly on monetary design and opens space for community-based monetary governance.
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Revisit your very first answer to "Where does money come from?" (section 1.1). Write two or three sentences on how, or whether, your answer has changed.
+- Which of the six takeaways do you find least convincing, and what evidence would change your mind?
+- Which topic would you most want to pursue further, and in what form (essay, policy brief, campus currency design)?
+:::

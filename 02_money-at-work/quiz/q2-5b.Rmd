@@ -1,0 +1,28 @@
+Question
+========
+According to Tille (2019), how much more could Switzerland spend every year if it stabilised its debt-to-GDP ratio at the current level instead of reducing it further?
+
+Answerlist
+----------
+* About CHF 2.6 billion per year
+* About CHF 80 billion per year
+* About CHF 260 million per year
+* Nothing, because the debt brake forbids any additional spending
+
+Solution
+========
+Stabilising at around 15% of GDP frees about CHF 2.6 billion per year. Raising the ratio to 24% would allow about CHF 80 billion as a one-off.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: According to Tille (2019), how much more
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,39 @@
+## Debrief and synthesis
+
+::: {.callout-tip collapse="true"}
+## Final discussion
+
+- Which of the four rounds felt the most stressful to trade in? Which felt fairest? Are those the same round?
+- What are the parallels between Round 3 (private debt money) and how mortgages, student loans, or sovereign debt actually work?
+- Round 2's scarce, centrally-issued greens and Round 3's freely-lent-but-interest-bearing greens are both "chartalist" in origin, yet feel very different to trade with. What exactly changed between the two rounds?
+- If you ran a fifth round using the Zambia case's public finance facility (section 5.4) instead of a private commercial bank, what design choices from Round 4 would you borrow?
+:::
+
+::: {.callout-important}
+## Hand-in H5: Trading Floor reflection log
+
+Write a reflection log on the Trading Floor experiment: either the one we played in Session 1, or your predict-then-reveal run if you are learning self-paced.
+
+1. Describe what happened in the round you found most revealing, including your own behaviour.
+2. Link it to a real-world institution (for example mortgages, student loans, sovereign debt, WIR).
+3. Name one thing the game simplifies too much.
+
+**Length:** 300 to 400 words.
+
+**Spring course participants:** submit on ILIAS before Session 2. **Self-paced learners:** write your answer first, then compare it with the checklist below.
+:::
+
+::: {.callout-important collapse="true"}
+## What a good answer covers
+
+- a concrete observation, not a summary of the rules
+- a link to a real institution that goes beyond naming it
+- a critical point about the model's limits, for example that real banks spend interest income back into circulation
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q6-a.Rmd", "quiz/q6-b.Rmd", "quiz/q6-c.Rmd", "quiz/q6-d.Rmd"), n = 1)
+```

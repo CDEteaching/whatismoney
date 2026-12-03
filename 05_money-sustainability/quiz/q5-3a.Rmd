@@ -1,0 +1,28 @@
+Question
+========
+How does the Turuta currency in Vilanova i la Geltrú remunerate ecological work?
+
+Answerlist
+----------
+* Members earn ten turutas per hour in land-recuperation projects, debited to the project's own account
+* The municipality prints turutas and pays them as a subsidy
+* Turutas are bought with euros and donated to projects
+* Projects receive turutas from a crypto protocol
+
+Solution
+========
+Turuta is a mutual credit currency: the member is credited, the land-recuperation project is debited, and the tokens then circulate with local merchants.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: How does the Turuta currency in Vilanova
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

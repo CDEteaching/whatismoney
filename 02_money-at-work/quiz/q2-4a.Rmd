@@ -1,0 +1,28 @@
+Question
+========
+Why is the household analogy for government finance false for a currency-issuing state?
+
+Answerlist
+----------
+* A household uses money and must earn before spending; a currency-issuing government issues money and can spend it into existence
+* Because governments never have to pay back debt
+* Because households are not allowed to borrow
+* Because governments cannot run deficits
+
+Solution
+========
+A currency-issuing government cannot run out of its own money. The relevant question is not whether it can afford something, but how much a deficit matters and what effects it has.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why is the household analogy for governm
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

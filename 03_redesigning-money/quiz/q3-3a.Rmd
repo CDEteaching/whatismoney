@@ -1,0 +1,28 @@
+Question
+========
+In the comparison table, who governs algorithmic (crypto) money?
+
+Answerlist
+----------
+* Code and developers
+* A community assembly
+* Local government
+* The central bank
+
+Solution
+========
+Issuance and transfer rules are hard-coded in a protocol. Ordinary holders have no formal say in the rules.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In the comparison table, who governs alg
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+In Round 2, the green slips are not backed by anything. Why do players still want them?
+
+Answerlist
+----------
+* Every player owes one green to the tax office at the end of the round
+* Greens can be exchanged for nuts at a fixed rate
+* Greens are scarce playing cards
+* The facilitator promises to buy them back
+
+Solution
+========
+The tax obligation creates demand for the greens, the Chartalist logic from chapters 1 and 2.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In Round 2, the green slips are not back
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

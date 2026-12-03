@@ -1,0 +1,28 @@
+Question
+========
+Why does it matter whether Zambia's restored development bank gets access to central bank liquidity and can take deposits?
+
+Answerlist
+----------
+* Only a genuine bank can create local-currency credit; a fund can only pass on money it already has, such as donor money
+* Because deposits are needed to pay foreign suppliers
+* Because the IMF requires all banks to take deposits
+* It does not matter; both forms have the same capacity
+
+Solution
+========
+The distinction decides how much of the 81% local-currency gap the institution can close through endogenous money creation.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why does it matter whether Zambia's rest
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+In the Climate Bank / Climate Agency model (Oberholzer 2020), what does the household or firm become?
+
+Answerlist
+----------
+* An energy service customer paying a monthly fee lower than its previous energy bill
+* A shareholder in the Climate Bank
+* A debtor to a private commercial bank
+* A direct owner of the installed equipment from day one
+
+Solution
+========
+The Climate Agency owns the investment; the household pays for the service rather than taking on debt.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In the Climate Bank / Climate Agency mod
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

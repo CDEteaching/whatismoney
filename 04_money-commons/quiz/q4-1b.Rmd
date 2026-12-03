@@ -1,0 +1,28 @@
+Question
+========
+Whose work on governing common resources does the money commons imaginary draw on?
+
+Answerlist
+----------
+* Elinor Ostrom
+* Milton Friedman
+* Adam Smith
+* Friedrich Hayek
+
+Solution
+========
+Ostrom (1990) identified design principles for sustainable commons governance.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Whose work on governing common resources
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

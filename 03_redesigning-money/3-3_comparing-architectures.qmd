@@ -1,0 +1,30 @@
+## Comparing Monetary Architectures
+
+| Dimension    | Conventional money              | Citizen money / Mutual credit | Municipal                          | Ecological crypto               |
+| ------------ | ------------------------------- | ----------------------------- | ---------------------------------- | ------------------------------- |
+| Who creates? | Commercial banks                | Community members (mutually)  | Local authority                    | Protocol / algorithm            |
+| Backed by    | State / central bank            | Trust / reciprocal obligation | National currency / tax acceptance | Community assets / services     |
+| Governance   | Central bank + commercial banks | Community assembly            | Local government                   | Code + developers               |
+| Purpose      | Private profit                  | Community exchange            | Local welfare / circulation        | Inclusion / ecological services |
+| Scalability  | Global                          | Local                         | Regional                           | Variable                        |
+| Demurrage?   | No (stores value)               | Sometimes                     | Classic Wörgl model: yes           | Sometimes                       |
+
+::: {.callout-tip collapse="true"}
+## Exercise: analysing a currency design
+
+Choose one of the following (or a complementary currency you know): Sardex (Sardinia, B2B mutual credit); WIR (Switzerland, since 1934, for SMEs); CarbonCoin (hypothetical ecological currency). For your chosen case, answer: (1) Who creates the money? Who governs it? (2) What is the perpetuum mobile? Why do people accept and spend it? (3) What imaginary of money does it embody? (4) What sustainability potential does it have, and what are its limits?
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q3-3a.Rmd", "quiz/q3-3b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Can you think of an existing informal exchange practice around you (a favour economy, a shared meal rota, a tool library) that already functions like mutual credit, even without being called "money"?
+- Which row of the comparison table would you add, and why?
+:::

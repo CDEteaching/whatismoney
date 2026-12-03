@@ -1,0 +1,28 @@
+Question
+========
+The standard textbook definition says money is "a medium of exchange, a unit of account, and a store of value." What does this definition leave out?
+
+Answerlist
+----------
+* Who creates money, whose interests shape it, and why we accept it
+* How money is used to buy goods
+* That money can be used to compare prices
+* That money can be saved for later
+
+Solution
+========
+The definition describes what money *does*, not what it *is*: it is silent on who creates money, along whose interests it is designed, and why we accept it.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: The standard textbook definition says mo
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

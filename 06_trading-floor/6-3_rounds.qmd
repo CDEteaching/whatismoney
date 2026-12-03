@@ -1,0 +1,43 @@
+## Four rounds
+
+::: {.callout-note collapse="true"}
+## Round 1: Barter
+
+**Rules:** trade cards directly. No green paper exists yet. A trade must leave both parties better off: you cannot swap away a card you need for one you don't.
+**Predict:** how easily will trade happen? What determines who ends up with the most nuts?
+
+**What typically happens:** trade is slow and frustrating. Players struggle to find someone who has what they need *and* wants what they have. This is the double coincidence of wants problem from section 1.2. Some players never manage a single full set.
+
+**Debrief:** Did anyone arrange a three-way exchange to get around a stuck trade? What does that tell you about what money is actually *for*?
+:::
+
+::: {.callout-note collapse="true"}
+## Round 2: Chartalist money
+
+**Rules:** the facilitator (playing central bank or king) gives a small number of green slips to roughly 1 in 10 players, deliberately fewer greens than the marketplace really needs. At the end of the round, every player owes one green to the "tax office."
+**Predict:** what advantage does holding greens confer? Where does a green's "value" come from, given it isn't backed by anything?
+
+**What typically happens:** trade speeds up markedly compared to barter, and collective productivity (total nuts earned) rises. But a new dynamic appears: the few players who started with greens have a structural advantage, since everyone now needs greens to pay the tax. This is section 2.5's tax-circuit logic (taxes create demand for the currency), and section 3.1's point that money's origin point shapes who benefits first.
+
+**Debrief:** Are greens worth more or less than a needed playing card? What set their value, if not a commodity backing?
+:::
+
+::: {.callout-note collapse="true"}
+## Round 3: Private debt money
+
+**Rules:** the facilitator now plays a commercial bank. Any player can borrow as many greens as they like, marked against their name, but must repay the loan plus interest (e.g. one green for every five borrowed) by the end of the round.
+**Predict:** will more greens in circulation help, or create a new problem?
+
+**What typically happens:** with enough greens available, trade flows even more easily than in Round 2; productivity is often highest here. But at settlement, some players cannot repay what they owe plus interest: the total interest owed always exceeds the greens actually in circulation, since interest is never itself issued (the same structural point made about compound interest in section 3.1). The bank (facilitator) ends up holding the most tokens.
+
+**Debrief:** Did players who borrowed more do better, or just end up more exposed? What happened to the people who couldn't repay?
+:::
+
+::: {.callout-note collapse="true"}
+## Round 4: Mutual credit (complementary currency)
+
+**Rules:** alongside the commercial bank from Round 3, players can now also extend each other interest-free credit directly (the citizen-money / mutual-credit design from section 3.2.1): a trade simply moves both traders' balance up or down from zero, with no issuer in between.
+**Predict:** does this change how it feels to trade, even if total production ends up similar to Round 3?
+
+**What typically happens:** productivity stays roughly at Round 3's level, but very few players still ask the bank for an interest-bearing loan once mutual credit is available, and nobody ends the round in unpayable debt. Wealth (nuts) is distributed noticeably more evenly than in either Round 2 or Round 3.
+:::

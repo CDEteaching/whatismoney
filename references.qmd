@@ -1,0 +1,18 @@
+---
+nocite: |
+  @*
+---
+
+# References {.unnumbered}
+
+## Key readings
+
+- @barinagamartinRemakingMoneySustainable2024
+- @keltonDeficitMythModern2020
+- @mcleayMoneyCreationModern2014
+- @wrayModernMoneyTheory2015
+
+## All references
+
+::: {#refs}
+:::

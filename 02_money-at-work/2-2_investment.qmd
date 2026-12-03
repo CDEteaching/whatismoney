@@ -1,0 +1,25 @@
+## What Enables Investment? Preconditions for money creation
+
+A closer look at the concrete process of money creation is worthwhile, to better understand who can decide on money creation within the existing system, and under what conditions.
+
+Adopting a materialist perspective alone, we might conclude that book money is created out of thin air. Chartalism suggests that money is always created in a social context and is based on the social body's general acceptance. We have shown that money typically emerges through credit creation. What matters here is that credit creation presupposes not only a supply of credit but also a *demand* for credit. 
+On one side stands a bank willing to lend; on the other, for example, a firm wishing to take out a loan. Without a willingness to take on debt, no book money can be created; this is what post-Keynesian economists term *endogenous money creation*. The money supply is therefore not primarily determined *exogenously*, from outside by the central bank.
+Simultaneously, commercial banks have to make sure that they make no deficits, at least in the long run. In other words: Your credit for the house is an asset for the commercial bank since you promised to pay it back in the future. If you wouldn't pay back the credit, the commercial bank would have less wealth because the bank would need to correct their expectations regarding your credit payments. At the same time, the liabilities of the banks remain the same which changes the relation of assets and liabilities. If a bank has to revise many assets like credits downwards, the bank would bankrupt in the worst case.
+
+Mechanically, when a parliament and or a president agree to spend, the Federal Reserve works with the banking system to get money into accounts, everything electronic, no physical printing involved. What this means is that the "where does the money come from?" question, applied to a sovereign currency issuer, is not a question about scarcity; it is a question about democratic will. Finding the votes is hard; finding the money is not.
+
+Thus, money is not a thing that pre-exists economic activity. It is created when a creditworthy borrower takes on debt, and destroyed when that debt is repaid. The monetary system is therefore dynamic, not a fixed stock: investment is financed by newly created credit, not drawn from a pre-existing pool of savings.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-2a.Rmd", "quiz/q2-2b.Rmd", "quiz/q2-2c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- "Finding the votes is hard; finding the money is not." Do you agree? What could make finding the money hard after all?
+- What does it mean for the ecological transition if new investment does not depend on prior savings?
+:::

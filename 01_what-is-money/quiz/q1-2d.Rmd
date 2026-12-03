@@ -1,0 +1,30 @@
+Question
+========
+Which statements belong to the Chartalist / heterodox imaginary? Select all that apply.
+
+Answerlist
+----------
+* Money is a record of a debt-credit relationship
+* The source of money is endogenous, internal to the doings of the economy
+* The sovereign's organisational power is a prerequisite for markets
+* Money's value comes from its metal content
+* Money is, and should be, apolitical
+
+Solution
+========
+Intrinsic metallic value and apolitical money are features of the Metallist imaginary. The Chartalist imaginary sees money as a debt relation, endogenous, and inherently political.
+
+Answerlist
+----------
+* True
+* True
+* True
+* False
+* False
+
+Meta-information
+================
+exname: Which statements belong to the Chartalis
+extype: mchoice
+exsolution: 11100
+exshuffle: TRUE

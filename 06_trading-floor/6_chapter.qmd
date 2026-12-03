@@ -1,0 +1,20 @@
+---
+title: "Classroom Experiment: The Trading Floor"
+lightbox: true
+---
+
+::: {.callout-note}
+## Source
+
+Adapted from the "Trading Floor" workshop game by Matthew Slater & Sybille Saint Girons, licensed CC BY-NC 4.0. Full facilitator instructions (materials list, card counts by group size, all nine monetary-system variations, mutual-credit wallet templates): `R€ game. Trading floor (Slater). wmy notes.pdf`.
+:::
+
+Chapters 2 and 3 argued that different monetary designs produce different individual behaviour and different collective outcomes: who ends up wealthy, who ends up in debt, how much gets produced. This section lets you experience that difference directly instead of only reading about it, using a simple card-trading simulation that runs through four monetary systems in turn: barter, chartalist (state-issued) money, private debt money, and mutual credit.
+
+{{< include "6-1_format.qmd" >}}
+
+{{< include "6-2_setup.qmd" >}}
+
+{{< include "6-3_rounds.qmd" >}}
+
+{{< include "6-4_debrief.qmd" >}}

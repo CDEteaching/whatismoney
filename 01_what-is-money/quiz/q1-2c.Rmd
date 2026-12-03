@@ -1,0 +1,28 @@
+Question
+========
+Which two assumptions make the barter story logically inconsistent, according to Barinaga (2024)?
+
+Answerlist
+----------
+* It presupposes that a market and a unit of account already exist before money
+* It assumes that people never trade with strangers
+* It assumes that states issued the first coins
+* It assumes that debts were recorded on clay tablets
+
+Solution
+========
+The barter story assumes from the outset a market where individuals trade, and a unit of account to compare the worth of goods. Both are things money is supposed to explain.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Which two assumptions make the barter st
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+What happens to bank money when a loan is repaid?
+
+Answerlist
+----------
+* It is destroyed
+* It goes back into a pool of savings for the next borrower
+* It is transferred to the central bank
+* It becomes the bank's profit
+
+Solution
+========
+Money is created when a creditworthy borrower takes on debt and destroyed when that debt is repaid. The money supply is dynamic, not a fixed stock (interest payments are a separate matter).
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What happens to bank money when a loan i
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

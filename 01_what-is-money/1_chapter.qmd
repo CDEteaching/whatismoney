@@ -1,0 +1,12 @@
+---
+title: "What Is Money, Really?"
+lightbox: true
+---
+
+Whether at the municipal, regional, national, or international level, public investment in education, climate protection, and infrastructure is routinely postponed or rejected because there is supposedly "not enough money." This module asks whether that scarcity is as natural as it feels, and what changes once we understand where money actually comes from.
+
+{{< include "1-1_puzzle.qmd" >}}
+
+{{< include "1-2_two-stories.qmd" >}}
+
+{{< include "1-3_imaginary-matters.qmd" >}}

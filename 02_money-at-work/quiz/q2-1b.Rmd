@@ -1,0 +1,28 @@
+Question
+========
+Roughly what share of the money in circulation is created by private commercial banks?
+
+Answerlist
+----------
+* More than 90%
+* About 10%
+* About half
+* None: only the central bank creates money
+
+Solution
+========
+More than 90% of money in circulation is commercial bank book money, created when banks lend.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Roughly what share of the money in circu
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

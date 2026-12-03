@@ -1,0 +1,28 @@
+Question
+========
+Why does MMT apply with the fewest qualifications to the United States?
+
+Answerlist
+----------
+* Because the US issues the global reserve currency
+* Because the US has no central bank
+* Because the US has a balanced budget rule
+* Because the US imports very little
+
+Solution
+========
+As the issuer of the global reserve currency, the US faces weaker foreign-currency and exchange-rate constraints than small open economies such as Switzerland.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why does MMT apply with the fewest quali
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

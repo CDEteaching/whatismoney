@@ -1,0 +1,30 @@
+Question
+========
+Which of the following are components that most monetary systems share? Select all that apply.
+
+Answerlist
+----------
+* People who spend, earn, save, borrow, or exchange
+* Institutions such as states, central banks, commercial banks, and community groups
+* Forms of money such as coins, notes, bank accounts, and local tokens
+* Rules, laws, and social norms
+* A stock of gold that backs every unit of currency
+
+Solution
+========
+The four shared components are people, institutions, forms of money, and rules, laws and social norms. Gold backing is not a component of today's monetary systems: the gold standard ended in 1971.
+
+Answerlist
+----------
+* True
+* True
+* True
+* True
+* False
+
+Meta-information
+================
+exname: Which of the following are components th
+extype: mchoice
+exsolution: 11110
+exshuffle: TRUE

@@ -1,0 +1,28 @@
+Question
+========
+Which monetary architecture is created mutually by its members, without a central issuer?
+
+Answerlist
+----------
+* Citizen money / mutual credit
+* Conventional money
+* Municipal money
+* Algorithmic money
+
+Solution
+========
+In mutual credit, members create money between themselves through matched credits and debits.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Which monetary architecture is created m
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

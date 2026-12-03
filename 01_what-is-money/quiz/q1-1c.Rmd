@@ -1,0 +1,28 @@
+Question
+========
+Beyond the three functions of money itself, what does a monetary *system* also do?
+
+Answerlist
+----------
+* It settles debts and obligations, and it shapes economic activity
+* It guarantees that prices stay stable
+* It makes sure everyone has the same amount of money
+* It replaces the need for markets
+
+Solution
+========
+A monetary system also settles debts and obligations over time and shapes economic activity by channelling where money flows through rules, rewards, and restrictions.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Beyond the three functions of money itse
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

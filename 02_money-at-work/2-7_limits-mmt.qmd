@@ -1,0 +1,55 @@
+## Limitations of MMT
+
+MMT is largely correct for a specific category of state, but it does not apply universally.
+
+- **Currency sovereignty is not universal.** Most Global South states borrow in foreign currency or face balance-of-payments constraints; see the Zambia case in section 5.4, where roughly 19% of the country's climate finance needs require foreign currency it cannot itself issue, and a 2020 default plus an ongoing IMF programme keep interest rates structurally high. @assaGeneralRelativityFiscal2025 measure such differences with an index of monetary sovereignty, which combines the status of a currency, the share of debt in national currency, foreign exchange reserves, and dependence on imports of food and energy. Switzerland scores 0.67 out of 1, second of 164 countries after the United States (0.76). Even so, the franc makes up only 0.18% of global central bank reserves, and about 70% of the energy used in Switzerland is imported [@morganBudgetaryReliefWhom2026].
+- **The inflation risk is real, not just theoretical.** Credit creation runs into real resource constraints at full employment, and often well before it: a single sector can hit full resource utilisation first (e.g. the housing market), and its rising prices spill over into other sectors long before the economy as a whole is at full employment.
+- **The political brake is as powerful as the monetary one.**
+
+::: {.callout-tip collapse="true"}
+## Critical perspectives on MMT
+
+- **Institutional prerequisite:** MMT assumes unity between state and central bank. In the Eurozone, and in Switzerland where the SNB is formally independent, this unity is absent. The ECB can constrain member-state spending even where economic logic would support expansion.
+- **Tradeable sectors:** more spending means more imports. For small open economies (including Switzerland), this can translate into trade deficits and currency depreciation. MMT applies with the fewest qualifications to the issuer of the global reserve currency (the United States).
+- **Asset price inflation:** even without goods-price inflation, loose fiscal policy may fuel financial asset bubbles, redistributing wealth upward rather than creating demand-side growth.
+- **Political feasibility:** using flexible taxation as the inflation brake requires rapid, countercyclical tax adjustments, technically possible, but politically very difficult.
+:::
+
+::: {.callout-important}
+## Hand-in H2: Policy memo on the Swiss debt brake
+
+Write a short memo to a member of the Finance Committee of the Swiss National Council. Question: *should Switzerland close the federal budget gap with the 2027 relief programme, or differently, for example by stabilising its federal debt ratio instead of reducing it further?*
+
+Use the debt brake mechanics and the sectoral balances (section 2.5), the fiscal space estimates [@tilleBurdenSwissPublic2019], and at least one limitation from this section.
+
+**Length:** 400 to 600 words.
+
+**Spring course participants:** submit on ILIAS before Session 2. **Self-paced learners:** write your answer first, then compare it with the checklist below.
+:::
+
+::: {.callout-important collapse="true"}
+## What a good answer covers
+
+- a clear recommendation in the first paragraph
+- a correct description of how the debt brake works, in your own words
+- the CHF 2.6 billion per year figure, and what it could be used for
+- one sentence on what a smaller government deficit means for the balances of households and firms
+- a view on whether "spending cuts or VAT" is the only choice
+- a distinction between financial and real resource constraints
+- at least one honest limitation, such as SNB independence, inflation risk in specific sectors, or political feasibility
+- plain language a non-economist politician can follow
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-7a.Rmd", "quiz/q2-7b.Rmd", "quiz/q2-7c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Pick one recent Swiss policy debate (health insurance premiums, pension reform, army budget, climate fund). Which MMT claims, if accepted, would change the terms of that debate?
+- Does the independence of the Swiss National Bank strengthen or weaken the argument of this chapter for Switzerland?
+:::

@@ -1,0 +1,28 @@
+Question
+========
+From a heterodox monetary perspective, what is the key question for financing the transition?
+
+Answerlist
+----------
+* Do we have the real resources (workers, materials, technology) to carry it out?
+* Where does the money come from?
+* How high will public debt become?
+* Will private investors earn a market return?
+
+Solution
+========
+If the real resources exist, the monetary financing can be created. The obstacle is political will, not monetary constraint.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: From a heterodox monetary perspective, w
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

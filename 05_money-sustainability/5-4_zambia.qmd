@@ -1,0 +1,81 @@
+## Case: Financing Zambia's Climate Transition
+
+::: {.callout-note collapse="true"}
+## Source (to verify before publishing)
+
+This case is reconstructed from a guest presentation by Basil Oberholzer, given during the CDE "What is Money" learning event [@oberholzerFinancingZambiaClimate2026; recording timestamps 18:07–21:22 and 29:35–30:25, see clips below]. The speaker reviewed this script (August 2026) and agreed to keep the case, without reference to his employing institution. The USD 17.2bn figure is independently confirmed [@ndcpartnershipZambiaCountryPage]; the 19%/81% foreign/local-currency split and the national-development-bank timeline are the speaker's own analysis and have not been independently verified here. Note also: the speaker's own slide read "USD 17 million," corrected verbally to billion. The slide has a typo; the spoken figure is the one that matches the independently confirmed NDC Partnership number.
+:::
+
+::: {.callout-note collapse="true"}
+## Watch: Zambia's climate finance gap explained (3:15)
+
+<div class="ratio ratio-16x9">
+<iframe src="https://tobira.unibe.ch/~embed/!v/DDgEcoL9lnP" title="Zambia's climate finance gap explained" allow="fullscreen" allowfullscreen></iframe>
+</div>
+
+*Clip from the CDE "What is Money" learning event, hosted on Tobira (University of Bern).*
+:::
+
+Zambia's Nationally Determined Contribution (NDC) Implementation Framework, 135 measures across 11 priority sectors, is costed at **USD 17.2 billion (2023–2030)**. On the presenting economist's analysis, only around **19% of this requires foreign currency** (imported technology and equipment); the remaining **81% could, in principle, be financed in local currency** (Zambian kwacha).
+
+That 81% is where the Climate Bank/Climate Agency logic from section 5.2 applies directly, but under much harder conditions than in Switzerland:
+
+- **Zambia cannot issue US dollars.** Foreign-currency finance depends on the currency-issuing country's own banking system, not Zambia's. This is a concrete illustration of the "currency sovereignty is not universal" limitation flagged in section 2.6.
+- **Interest rates are structurally high.** Weaker currencies in the international financial hierarchy require higher interest rates to retain foreign capital and defend currency stability; Zambia defaulted on its foreign debt in 2020 and operates under an IMF programme, both of which further narrow its room to lower rates.
+- **Commercial lending margins are unusually high**, even compared to other African and Asian economies, on top of the policy rate: a direct cost barrier to domestic climate and development investment.
+
+**The proposed fix mirrors section 5.2 exactly:** a public finance facility, or a national development bank, that creates the local-currency 81% share directly and lends it at a policy-set margin instead of a profit margin. It applies the endogenous-money logic behind the Climate Bank/Climate Agency model to a country where private lending margins are prohibitively high rather than merely profit-seeking.
+
+::: {.callout-note collapse="true"}
+## A live development, not a hypothetical
+
+Around two months before this recording, the Government of Zambia decided to re-establish its national development bank, which had previously collapsed and been privatised. As of the recording, key institutional questions were still open: would it be a genuine bank with access to central bank liquidity and the ability to take deposits, or merely a fund channelling donor money onward? The distinction matters for how much of the 81% local-currency gap it can actually close.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://tobira.unibe.ch/~embed/!v/ArUXWMwvFGk" title="Zambia re-establishes its national development bank" allow="fullscreen" allowfullscreen></iframe>
+</div>
+
+*Watch (0:50): the speaker announcing this development live and naming the open institutional questions. Clip from the CDE "What is Money" learning event, hosted on Tobira (University of Bern).*
+:::
+
+This is not a separate idea from section 5.2's Climate Bank/Climate Agency model; it is that model under real-world constraints, which is precisely why it also serves, in section 2.6, as the concrete example of why MMT's claims travel less cleanly to Global South, non-reserve-currency states.
+
+::: {.callout-tip collapse="true"}
+## Exercise: Switzerland vs. Zambia
+
+Fill in a comparison table for the two country cases in this module, using these rows: *Currency issued domestically? Interest rate constraint? Main institutional actor? What limits spending/investment: political choice or real/foreign-currency constraint? What would "more fiscal space" look like in practice?* 
+Complete one column from section 2.5 (the Swiss debt brake) and one from section 5.4 (Zambia). Then answer: which of MMT's core claims (section 2, table in 1.3) hold for both cases without qualification, and which hold only for Switzerland?
+:::
+
+::: {.callout-important}
+## Hand-in H4: Switzerland vs. Zambia
+
+Complete the comparison table from the exercise above, with one column for Switzerland (section 2.5) and one for Zambia (section 5.4). Then answer in a short text: *which of MMT's core claims hold for both countries without qualification, and which hold only for Switzerland?*
+
+**Length:** table plus 300 to 400 words.
+
+**Spring course participants:** submit on ILIAS before Session 4. **Self-paced learners:** write your answer first, then compare it with the checklist below.
+:::
+
+::: {.callout-important collapse="true"}
+## What a good answer covers
+
+- a complete table, all five rows filled for both countries
+- a clear distinction between a political constraint (debt brake) and a foreign-currency constraint
+- the 19% / 81% split and why it matters
+- a reasoned answer on which MMT claims travel and which do not
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q5-4a.Rmd", "quiz/q5-4b.Rmd", "quiz/q5-4c.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Zambia can finance 81% of its climate targets domestically in principle, but only if lending is priced at a policy margin rather than a private profit margin. What would have to be institutionally true for a restored national development bank to deliver that margin?
+- Which of your answers from chapter 2 would you now qualify after reading the Zambia case?
+:::

@@ -1,0 +1,48 @@
+## Key Design Principles
+
+Drawing on Ostrom's principles for sustainable commons governance, Barinaga identifies several design conditions for successful monetary commons:
+
+1. **Clearly defined boundaries**: who is in the community of users? How do new members join?
+2. **Rules adapted to local conditions**: the monetary architecture should reflect the community's actual needs, resources, and relationships.
+3. **Collective choice arrangements**: members participate in modifying the rules.
+4. **Monitoring**: the monetary system must be transparent and auditable.
+5. **Graduated sanctions**: mechanisms for responding to free-riding or defaulting.
+6. **Conflict resolution**: accessible and low-cost dispute mechanisms.
+7. **Minimal recognition by external authorities**: the currency needs some degree of legitimacy without being absorbed by or subordinated to the conventional monetary system.
+
+::: {.callout-important}
+## Hand-in H3: Currency profile and commons audit
+
+Choose one existing complementary currency, for example WIR (Switzerland), Sardex (Sardinia), a time bank, or a local currency in your region. Building on the exercise in section 3.3:
+
+1. Describe who creates the money, who governs it, and what its perpetuum mobile is.
+2. Assess it against the seven design principles in this section: which does it meet, which does it lack?
+3. Name its sustainability potential and its main limit.
+
+**Length:** 500 to 600 words, a table for step 2 is welcome.
+
+**Spring course participants:** submit on ILIAS before Session 3. **Self-paced learners:** write your answer first, then compare it with the checklist below.
+:::
+
+::: {.callout-important collapse="true"}
+## What a good answer covers
+
+- accurate facts about the chosen currency, with at least one source
+- a precise perpetuum mobile: what obliges or motivates people to accept and spend it
+- an assessment of all seven principles, not only the ones that fit
+- a link between design and sustainability outcome, not only a description
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q4-2a.Rmd", "quiz/q4-2b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Which of the seven principles do you think is hardest to fulfil for a currency, and why?
+- Who monitors the Swiss franc, and who can take part in changing its rules? Compare this with principles 3 and 4.
+:::

@@ -1,0 +1,28 @@
+Question
+========
+Besides a bank willing to lend, what else does credit creation require?
+
+Answerlist
+----------
+* A borrower willing to take on debt (a demand for credit)
+* Prior savings deposited at the same bank
+* Permission from the central bank for each loan
+* A matching tax payment to the state
+
+Solution
+========
+Without a willingness to take on debt, no book money can be created. This is what post-Keynesian economists call endogenous money creation.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Besides a bank willing to lend, what els
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

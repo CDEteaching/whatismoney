@@ -1,0 +1,28 @@
+Question
+========
+What are the three structural reasons private capital under-invests in the ecological transition?
+
+Answerlist
+----------
+* Upfront cost barrier, risk aversion, and the profit imperative
+* Lack of technology, lack of demand, lack of regulation
+* Currency instability, trade deficits, and inflation
+* Lack of skilled labour, high wages, and low productivity
+
+Solution
+========
+Even investments that pay off over their lifetime are not made when the initial outlay is unaffordable, payback is slow, or profit cannot be extracted.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What are the three structural reasons pr
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

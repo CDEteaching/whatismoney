@@ -1,0 +1,72 @@
+## How Much Do Public Deficits Matter?
+
+> "Running out of money" is a political choice, not a technical constraint. (~[6:00](https://www.youtube.com/watch?v=FATQ0Yf0Fhc&t=360s))
+
+As presented by Stephanie Kelton [-@keltonBigMythGovernment2021] in her TED talk, the prime minister of Great Britain, Margaret Thatcher, said back in 1983 these words: "If the state wishes to spend more, it can do so only by borrowing your savings or by taxing you more, and it is no good thinking that someone else will pay. That someone else is you. There is no such thing as public money. There is only taxpayers' money." 
+
+You've probably heard the updated version of Thatcher's line: "There is no magic money tree." It's shorthand for the idea that everything has a price tag, and taxpayers ultimately foot the bill for government spending. It sounds alarming, and intuitively it tracks with our own experience. When we borrow money to go to college, start a business or buy a home, the debt is ours to repay. We have to find the money to pay it back. Taking on too much personal debt can lead to all sorts of problems. Even small businesses and large corporations have to walk a fine line when it comes to debt. 
+
+But the federal government is fundamentally different. 
+
+### False analogy: the state is not a household
+
+Politicians informed by neoclassical economics often argue: "The government is like a household. It earns income (taxes), has a fixed budget, and if it spends more than it earns, it goes into debt, which future generations must repay." This is a false analogy. 
+Unlike households or businesses, a currency-issuing government never has to check its bank balance before spending. It can't run out of its own money: it can always afford to buy anything for sale in the currency it issues.
+
+A household *uses* money; a government *issues* money. 
+A household must earn before spending; a government can spend money into existence.
+
+::: {.callout-note collapse="true"}
+## Watch: "There is no magic money tree"? (2:15)
+
+Kelton quotes Thatcher's 1983 dictum and explains why a currency issuer is fundamentally different from a household: finding the votes for a spending bill can be hard, but finding the money is never the problem.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/FATQ0Yf0Fhc?start=261&end=396&rel=0" title="Stephanie Kelton: there is no magic money tree?" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from Kelton (2021), TED talk* The big myth of government deficits*, 4:21–6:36. [Watch on YouTube](https://youtu.be/FATQ0Yf0Fhc?t=261).*
+:::
+
+::: {.callout-tip collapse="true"}
+## Exercise: myth-check
+
+True, false, or "it depends"? And why?
+1. "The Swiss government is a household: if it spends more than it earns, it has to borrow, just like a family." 
+2. "The Swiss National Bank (SNB) is a household in the same sense as the government." 
+3. "The Swiss government can simply instruct the SNB to create the money it needs."
+
+Hold your answers. Statement 3 is more complicated than 1 or 2: Switzerland's currency-issuing capacity is split between the government (which spends and taxes) and the SNB (which is formally independent of it). This is an institutional detail that section 2.6 comes back to directly, since it is one of the sharpest real-world qualifications to the claims made in this section.
+:::
+
+But due to the permeative false analogy that a government is like a household, deficits are almost always seen negative. When we hear the word deficit, we often think that there is a shortfall, a deficiency. If a government announces a 3 billion deficit this sounds alarming for most of us - but there is another way to look at it:
+
+::: {.callout-note collapse="true"}
+## Watch: their red ink is our black ink (2:24)
+
+Stephanie Kelton reframes the deficit: just as a six becomes a nine when viewed from a different angle, a government deficit becomes a financial surplus for the rest of the economy. Every deficit is good for someone, so the question is for whom and what the deficit is used to accomplish.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/FATQ0Yf0Fhc?start=480&end=624&rel=0" title="Stephanie Kelton: their red ink is our black ink" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from Kelton (2021), TED talk* The big myth of government deficits*, 8:00–10:24. [Watch on YouTube](https://youtu.be/FATQ0Yf0Fhc?t=480).*
+:::
+
+Against this background we have to ask to what extent instruments like debt brakes are the result of a misguided understanding of what money is and how it is made to work. Public austerity politics should thus be interpreted as political decisions rather than economic necessities [@egererTransformativeBildungGeld2026; @sigl-glocknerGutesGeldWege2024; @wegelinWemNutztSchuldenbremse2026].
+
+Section 2.5 takes this question to the Swiss case: how the debt brake works, how it came to look like a technical necessity, and what it means for households, firms, and the rest of the world.
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-4a.Rmd", "quiz/q2-4b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Where do you find the false household analogy in political rhetoric you have encountered recently?
+- Kelton says every deficit is good for someone. Think of a recent government deficit you know of (for example during Covid). Whose "black ink" did it become?
+:::

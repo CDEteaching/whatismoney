@@ -1,0 +1,46 @@
+# Spring course overview {.unnumbered}
+
+The spring course uses this e-learning course as its backbone and adds four in-person sessions at CDE, University of Bern. You prepare each session by working through the relevant chapters and submitting a short hand-in. The sessions are not lectures: we play, debate, design, and discuss what the chapters can only describe.
+
+<!-- TODO Christoph: fill in programme/module code, ECTS, dates, room, ILIAS link. Workload estimate below supports 3 ECTS. -->
+
+| | |
+|---|---|
+| **Format** | Blended: self-paced e-learning plus four in-person sessions of 3 hours |
+| **Credits** | [3 ECTS, to confirm] |
+| **Language** | English |
+| **Dates and room** | [to be announced] |
+| **Platform** | ILIAS course [link to follow]: hand-ins, announcements, forum |
+| **Lecturer** | Christoph Bader, CDE |
+
+## How it fits together
+
+| Session | Topic | Prepare (chapters) | Due before the session |
+|---|---|---|---|
+| [1](session-1.qmd) | Playing with money: the Trading Floor | 1 (do **not** read 6) | H1 |
+| [2](session-2.qmd) | Who creates money? The Swiss debt brake on trial | 2 | H2, H5 |
+| [3](session-3.qmd) | Currency design studio | 3, 4 | H3 |
+| [4](session-4.qmd) | Money for sustainability: the Zambia case | 5, 7 | H4 |
+| | Final assignment: currency design brief | | two weeks after Session 4 |
+
+The order follows the chapters with one deliberate exception: the Trading Floor (chapter 6) is played in Session 1, *before* you read about money creation. Experiencing the four monetary systems first gives the theory in chapters 2 to 4 something concrete to attach to. You read chapter 6 afterwards, as part of hand-in H5.
+
+## Assessment
+
+| Element | Weight | Criteria |
+|---|---|---|
+| Hand-ins H1 to H5 | pass/fail, at least 4 of 5 passed | on time, complete, and addressing the "What a good answer covers" checklist |
+| Quizzes | not graded | for your own self-check |
+| Active participation in the sessions | required | presence in at least 3 of 4 sessions |
+| Final assignment: currency design brief | graded | see [Hand-ins and assignments](handins.qmd) |
+
+## Workload
+
+| Activity | Hours |
+|---|---|
+| E-learning chapters 1 to 7, including quizzes | 20 |
+| Hand-ins H1 to H5 | 15 |
+| Four sessions of 3 hours | 12 |
+| Final assignment | 25 |
+| Preparation for the pitch in Session 4 | 8 |
+| **Total** | **80, about 3 ECTS** |

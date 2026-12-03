@@ -1,0 +1,28 @@
+Question
+========
+In the Chartalist (debt) story, what gives a token issued by a central authority its value?
+
+Answerlist
+----------
+* The obligation to use it to pay taxes or tribute to the issuing authority
+* Its metal content
+* Broad consumer trust in private banks
+* Its scarcity relative to the money supply
+
+Solution
+========
+The authority imposes obligations (tributes, taxes, fines) payable in its own token. People need the token to settle these obligations, and this demand gives it value.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In the Chartalist (debt) story, what giv
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

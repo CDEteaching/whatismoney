@@ -1,0 +1,120 @@
+## Two Stories About the Origin of Money
+based on @barinagamartinRemakingMoneySustainable2024 [chap. 2]
+
+>"T]he ideas of economists and political philosophers, both when they are right and when they are wrong, are more powerful than is commonly understood. Indeed the world is ruled by little else. Practical men, who believe themselves to be quite exempt from any intellectual influences, are usually the slaves of some defunct economist. Madmen in authority, who hear voices in the air, are distilling their frenzy from some academic scribbler of a few years back. I am sure that the power of vested interests is vastly exaggerated compared with the gradual encroachment of ideas. ... But, soon or late, it is ideas, not vested interests, which are dangerous for good or evil."
+John Maynard Keynes [-@keynesGeneralTheoryEmployment1936, p. 383]
+
+This is particularly true for imaginaries of money. There are two fundamentally different accounts of where money comes from. They lead to different conclusions about how money works, who controls it, and whether and how it can be redesigned.
+
+### The Barter Story (Metallist Imaginary)
+**Origin:** Adam Smith, *The Wealth of Nations* [-@smithWealthNations1776]; later formalised in neoclassical economics.
+
+You've probably heard this story. Long ago, to meet their needs, people bartered: they swapped what they had (grain) for what they needed (shoes). But barter is inefficient: you can only trade with someone who has exactly what you want *and* wants exactly what you have (the "double coincidence of wants" problem). To solve this, people spontaneously agreed to use a commodity everyone would accept: first cattle, salt, or shells, eventually precious metals.
+Adam Smith exemplified with the challenges a baker, a brewer and a butcher may have had in agreeing to exchange:
+
+"The butcher has more meat in his shop than he himself can consume, and the brewer and the baker would each of them be willing to purchase a part of it. But they have nothing to offer in exchange, except the different productions of their respective trades, and the butcher is already provided with all the bread and beer which he has immediate occasion for. No exchange can, in this case, be made between them. He cannot be their merchant, nor they his customers; and they are all of them thus mutually less serviceable to one another."
+
+Adam Smith continued:  
+
+"In order to avoid the inconvenience of such situations, every prudent man in every period of society, after the first establishment of the division of labour, must naturally have endeavoured to manage his affairs in such a manner as to have at all times by him, besides the peculiar produce of his own industry, a certain quantity of some one commodity or other, such as he imagined few other people would be likely to refuse in exchange for the produce of their industry."
+
+In this story, money emerged spontaneously as a *private innovation* that makes markets more efficient by making goods directly comparable in the same unit of account and exchangeable for the same type of tokens. The kind of tokens, whether salt, shells, tobacco or leather, didn't really matter. Whatever the thing exchanged for the goods wanted, it acted as *a medium of exchange* whose value was assessed as equal to the good bought.
+
+This barter story assumes, from the outset, that a market already exists, one where individuals trade with each other to meet their own needs and desires. It also assumes the prior existence of some unit of account, a way to measure and compare the worth of the goods being exchanged. These two assumptions are, in effect, the first in a series of logical inconsistencies built into the myth of money originating from barter [@barinagamartinRemakingMoneySustainable2024, p. 21].
+
+Thus, the barter story implies money emerged through a natural, logical process and describes it as a commodity with intrinsic (originally metallic) value. In other words, money is *exogenous*, fixed by the available stock of metal or, later, by the central bank. It underwrites the mainstream narrative that markets are natural and that the state's only role is to certify metal content, nothing more. Even after the gold standard ended in 1971, this imaginary persists in quantity theory of money, loanable-funds models and the household-budget analogy for government finance.
+
+::: {.callout-warning collapse="true"}
+## The empirical problem
+
+Many economics textbooks still tell the barter story, and it is likely that almost everyone you know explains the origin of money this way. But historians and anthropologists, most influentially David Graeber [-@graeberDebtFirst50002011], reviewed the ethnographic and archaeological evidence and found *no documented case of a barter economy that preceded a monetary one*. Barter does exist, but between strangers or after monetary systems collapse, not as the historical precursor to money. The barter story is a founding myth, not a historical account.
+:::
+
+::: {.callout-note collapse="true"}
+## Watch: the textbook barter story and what is wrong with it (1:12)
+
+The clip opens with a vintage educational film telling the barter story exactly as textbooks do, followed by economists explaining why it fits mainstream ideology: the market comes first, the state only later.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=1708&end=1780&rel=0" title="Finding the Money: the barter story" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 28:28–29:40. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=1708).*
+:::
+
+### The Debt Story (Chartalist Imaginary)
+**Origin:** Henry Dunning Macleod [-@macleodTheoryPracticeBanking1856], Georg Friedrich Knapp *State Theory of Money* [-@knappStateTheoryMoney1924, German original 1905], Alfred Mitchell-Innes [-@mitchell-innesWhatMoney1913]; revived in Modern Monetary Theory [@wrayModernMoneyTheory2015]; popularised by @graeberDebtFirst50002011.
+
+Before formal markets or coins existed, people met their needs through social commitment and cooperation. In many early societies, and in some societies today, daily life didn't run on trade or instant payment. Instead, people helped one another over time: you help me harvest my crops, and I'll help you build your house next season. These obligations were built on trust or power and remembered by the people involved; everyone knew who had contributed what, and when help might be needed in return.
+
+As societies grew more complex, people felt the need to record these obligations. Some groups used notched tally sticks, shells, or strings; on the island of Yap, communities used round stones, some several metres wide, where the record of obligations was maintained through oral history.
+
+![A photograph of a tally stick](https://lh3.googleusercontent.com/sitesv/AA5AbUAzJwN6Xv-0Yg0CUqOI_Gvgn4I-PiwOfJN4tPq3hUKROppNIB8JcaJM2afnK9Gs3LJ2kHxe2zWXFw_bdtvhEPTHEvXji0EV3S8MGikLZqvTPxNx1IeiPKirKea1E5P3ETWS_qQYQXXCU_3V02hV0QYumPgVhTht-kCzJRvRRnpC3Nf6Wxpq0VPCqYhGwI9gpKGl7-WiT6wZ6PEN6HRpF0w2FQQH6NQPJqINL04=w1280)
+*Figure 8.1. A split tally stick, a money system used in medieval England. Credit: [Winchester City Council Museums](https://en.wikipedia.org/wiki/Tally_stick#/media/File:Medieval_tally_sticks.jpg), CC BY-SA 2.0.*
+
+![Photograph of Rai stones from the Island of Yap](https://lh3.googleusercontent.com/sitesv/AA5AbUDUiti00Co_U7x3fGA6mnTgZdY5MVPE3tDNePr6n1Pc4Rz9cuxSSYyP_DO6ukQCbkRFgpNtHD_7JS1bP1IFe_yErBw0Qk1NaTk0KIUzaWJNae8M37CsJz3SIMSrUM5g7yM4uVMiR0SroydCu71DOJecKtxQa5xGSjWXL8Ff-wqLcW-yk9AFqejez6E8A7CeJ8plJXy-a2416eT0KFADBrqtpWVN17sHhYqg=w1280)
+*Figure 8.2. Rai stones on the Island of Yap kept track of social obligations. Photograph from 1904. Credit: [Furness](https://en.wikipedia.org/wiki/Rai_stones#/media/File:Stone_Money_of_Uap,_1903,_Jayne,_String_Figures,_p.160.jpg), public domain.*
+
+These tools worked because people shared an understanding of what they meant: a kind of social technology that helps a group track and manage cooperation over time. The objects mattered less than the relationships and responsibilities behind them. These were monetary systems even though no physical money changed hands.
+
+Money, then, originates not in barter but in a debt-relation - a credit extended alongside a corresponding promise to repay. The debt story thus locates the origin of money within an economy of promises and social obligations, with money-tokens serving as simple debt records, mementos of social relations, IOUs (I-owe-yous). A central authority (a temple, a state, a lord) establishes a unit of account (a *money of account*) and imposes obligations on its subjects: tributes, taxes, fines denominated in that unit. To pay these obligations, people need the tokens the authority issues, and this demand for the token is what gives it value. Money is therefore a social and political institution, not a natural market phenomenon.
+
+::: {.callout-tip collapse="true"}
+## Excursus: first coins and formal monetary systems
+
+Some of the earliest known systems for managing value and resources appeared in Mesopotamia over 5,000 years ago. They were not created by markets or traders but designed and controlled by temples and palaces. In cities like Uruk and Babylon, temples stored grain, tools, and textiles; people gave part of their harvest or labour to the temple and received food, cloth, or other goods in return. These exchanges were recorded on clay tablets in cuneiform, one of the world's earliest writing systems: ledgers of credits and debts, measured in agreed references such as weights of grain.
+
+Coins began appearing in ancient kingdoms like Lydia (modern-day Türkiye) around 600 BCE, as part of a wider system of military power, taxation, and state control. Some historians believe rulers first issued coins to pay soldiers, who then spent them in local markets in newly conquered areas. To guarantee acceptance, rulers required that taxes be paid using these coins, creating population-wide demand for them. Over time, people accepted coins as money not because the metal itself was valuable, but because it was accepted as payment. This kind of state-backed money is called *legal tender*: the law requires it to be accepted to settle debts. One reason states introduce a tax system payable only in their own currency may be precisely to guarantee that currency's acceptance.
+:::
+
+Money is thus a *claim* on goods based on debt relations, not a commodity. Money is therefore *endogenous*: created by credit and destroyed by debt repayment. The state constitutes money through its power to impose tax obligations. Government spending logically *precedes* tax revenue: you cannot tax what has not yet been issued. Deficits expand the money supply; surpluses contract it.
+
+::: {.callout-note collapse="true"}
+## Watch: money as a record of social debt (2:42)
+
+Pavlina Tcherneva and Randall Wray trace money back to the Egyptian deben and Mesopotamian clay tablets: a unit of account and a ledger of obligations rather than a physical object. Notice the closing line: money is a tool invented by political authorities to organise and mobilise real resources.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=1780&end=1942&rel=0" title="Finding the Money: money as a record of social debt" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 29:40–32:22. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=1780).*
+:::
+
+|                                                                                   | Metallist / Mainstream                                                                                       | Chartalist / Heterodox                                                                                                |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| Origin story                                                                      | Barter market economies                                                                                      | Babylonian distributive economies                                                                                     |
+| Nature of monetary units                                                          | A thing, an object, a commodity                                                                              | A record/token of a debt-credit relationship between a central authority and the polity                               |
+| Main original function                                                            | Medium of exchange                                                                                           | Means of payment (of an obligation/debt)                                                                              |
+| Individuals relation to money                                                     | As property, something one 'has' or 'does not have'                                                          | As a relationship, a promise to pay or its mirror, a claim for payment; an IOU                                        |
+| Source of money                                                                   | Exogenous: external to the doings in the economy                                                             | Endogenous: internal to the doings in the economy                                                                     |
+| Source of value - or why would anyone accept it in payment of goods and services? | Intrinsic/"natural": first in metal content, then in the backing of the paper note.                          | Political: central authority with the power to force the payment of tributes/taxes and to impose the means of payment |
+| Main goal of the monetary arrangement                                             | Market efficiency: reduce transaction costs, make the functioning of markets more efficient                  | Social well-being: distribute a community's resources across its members for the well-being of the social body        |
+| Existence of markets                                                              | Markets exist pervious to money                                                                              | Sovereign's organisational power is a prerequisite for the existence of markets                                       |
+| Role of money in political economy                                                | An instrument of trade neutral to the dynamics of the social body. Thus, money is, and should be, apolitical | An instrument to organise the social body. Money is thus inherently political                                         |
+| Most known                                                                        | Locke, Fisher, Hayek, Friedman                                                                               | Knapp, Keynes, Kaldor, Moore, Wray, Kelton                                                                            |
+Table based on @barinagamartinRemakingMoneySustainable2024 [table 2.1]: Comparing two main money imaginaries, p. 30-31 (names in the last row extended: Fisher, Kaldor, Moore)
+
+::: {.callout-note collapse="true"}
+## Watch: is it true that money was invented to replace barter?
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.arte.tv/embeds/en/123428-002-A?autoplay=false&mute=0" title="arte: Is it true that...?" allow="autoplay; fullscreen" allowfullscreen></iframe>
+</div>
+
+*arte, series* Is it true that...? *[Watch on arte.tv](https://www.arte.tv/en/videos/123428-002-A/is-it-true-that/). Availability on arte is time-limited.*
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q1-2a.Rmd", "quiz/q1-2b.Rmd", "quiz/q1-2c.Rmd", "quiz/q1-2d.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Where did you first hear the barter story (school, a textbook, the media)? Why do you think it persists despite the evidence?
+- Think of an informal obligation in your own life, such as a favour among friends or a cleaning rota in a shared flat. In what sense does it work like a debt record?
+:::

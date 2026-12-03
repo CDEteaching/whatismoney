@@ -1,0 +1,20 @@
+# Session 3: Currency design studio {.unnumbered}
+
+**Before the session:** work through chapters 3 and 4, and submit hand-in H3 (currency profile and commons audit) on ILIAS.
+
+**Goal:** move from analysing currencies to designing one, and test it against the commons design principles.
+
+| Time | Activity |
+|---|---|
+| 0:00 | Gallery walk: H3 currency profiles printed as posters. Each participant leaves one question and one "steal this idea" note on two other posters. |
+| 0:30 | Input and discussion: what makes a perpetuum mobile work? Wörgl, Sardex, WIR, and Bitcoin compared. |
+| 0:50 | Design studio, part 1: groups of 3 to 4 choose a community (a neighbourhood in Bern, the university, a farmers' cooperative, a care network) and a problem the currency should address. They draft: who creates the money, how it enters circulation, its perpetuum mobile, and its governance. |
+| 1:30 | Break |
+| 1:45 | Design studio, part 2: peer audit. Each group audits another group's design against Ostrom's seven principles and returns written feedback. |
+| 2:20 | Debate: should money creation be centralised or local? (section 4.3), run with the designs as examples. |
+| 2:50 | Outlook: the group designs become the basis of the final assignment. Hand-in H4 for Session 4. |
+
+## Facilitator notes
+
+- Optional field input: a short visit or video call with a local currency or WIR Bank representative. The script mentions a Bern example ("Bidi"); check whether it can be presented here. [to confirm]
+- Groups stay the same for the final assignment.

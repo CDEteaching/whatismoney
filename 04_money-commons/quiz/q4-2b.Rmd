@@ -1,0 +1,28 @@
+Question
+========
+What does the principle "minimal recognition by external authorities" mean for a currency?
+
+Answerlist
+----------
+* It needs some legitimacy from outside without being absorbed by or subordinated to the conventional monetary system
+* It must be fully approved and run by the central bank
+* It should avoid any contact with state authorities
+* It must be convertible into national currency at all times
+
+Solution
+========
+Wörgl shows the risk: without such recognition, higher levels of government can shut a currency down.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: What does the principle minimal recogni
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

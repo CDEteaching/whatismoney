@@ -1,0 +1,28 @@
+Question
+========
+Why can inflation appear before the economy as a whole reaches full employment?
+
+Answerlist
+----------
+* A single sector, for example housing, can hit full resource use first, and its rising prices spill over into other sectors
+* Because central banks always raise interest rates too late
+* Because any deficit immediately raises all prices
+* It cannot: inflation only occurs at full employment
+
+Solution
+========
+Resource constraints are often sectoral. Bottlenecks in one sector can push up prices that then travel to other sectors long before overall full employment.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: Why can inflation appear before the econ
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

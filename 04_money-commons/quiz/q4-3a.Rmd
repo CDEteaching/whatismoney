@@ -1,0 +1,28 @@
+Question
+========
+How does Barinaga answer the question of whether complementary currencies can scale?
+
+Answerlist
+----------
+* Deliberately open: the money commons is a challenge to economists' knowledge monopoly, not a blueprint for reform
+* They cannot scale and should be abandoned
+* They should replace national currencies within a decade
+* Only algorithmic currencies can scale
+
+Solution
+========
+The book challenges a hierarchy of knowledge in which only economists have a say about money.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: How does Barinaga answer the ques
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

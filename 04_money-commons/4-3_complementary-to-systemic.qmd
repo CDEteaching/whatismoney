@@ -1,0 +1,26 @@
+## From Complementary to Systemic
+
+A persistent question: can complementary currencies scale? Are they permanent features of a plural monetary system, or transitional experiments pointing toward deeper reform? Barinaga's answer is deliberately open. The money commons imaginary is not primarily a blueprint for reform but a challenge to the knowledge monopoly of economists over monetary questions. In advancing the commons argument, Barinaga's book [-@barinagamartinRemakingMoneySustainable2024, p. 18] "challenges a hierarchy of knowledge in which economists alone are supposed to have anything to say about money and in which the management of money is left exclusively in the hands of established monetary experts."
+
+::: {.callout-tip collapse="true"}
+## Debate: should money creation be centralised or local?
+
+Split into two positions and argue each in turn, even if it isn't the one you hold: 
+(A) Money creation should stay centralised (state and/or central bank), because a plural landscape of locally-decided currencies risks fragmentation, weaker consumer protection, and no coordinated response to system-wide shocks. 
+(B) Communities should be able to decide their own monetary rules locally, because situated knowledge of local needs beats a one-size-fits-all national design, and Wörgl (section 3.2.2) and Sardex/Málaga Común (section 3.2.1) show it can work.
+What would have to be true institutionally for position (B) to scale without losing what Ostrom's design principles (section 4.2) are meant to protect?
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q4-3a.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- Barinaga frames the money commons as a challenge to economists' "knowledge monopoly." What situated knowledge might your own community bring to a conversation about redesigning money?
+- After the debate exercise: which argument of the side you do not hold was hardest to counter?
+:::

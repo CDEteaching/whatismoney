@@ -1,0 +1,45 @@
+## What Are Taxes For?
+As we have learned so far, taxes do not and cannot precede government spending in logical terms. Governments can spend into existence. They perform two other functions: 
+
+- (1) they create demand for the currency, by forcing people to earn it, and 
+- (2) they drain excess money from the economy to manage inflation.
+
+::: {.callout-note collapse="true"}
+## Watch: what is taxation for? (0:23)
+
+Asked by a journalist about the role of taxation, Stephanie Kelton answers in one sentence: a government that issues its own currency does not need to tax you in order to get the currency.
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=1081&end=1104&rel=0" title="Finding the Money: what is taxation for?" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 18:01–18:24. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=1081).*
+:::
+
+The documentary develops the tax circuit in more depth with a colonial example. Taxes do not *fund* government spending: a tax payable only in the new currency makes people need that currency, so the authority can then buy the labour and goods it wants with it.
+
+::: {.callout-note collapse="true"}
+## Watch: taxes drive money (2:19)
+
+"If government can create the money, then why do we have to pay taxes?" A colonial government wants roads built and offers wages in its new currency, but nobody wants to work for it until a tax payable only in that currency is imposed. "The government did not need the money. What the government wanted was for the people to need the money."
+
+<div class="ratio ratio-16x9">
+<iframe src="https://www.youtube-nocookie.com/embed/x3TJFoQWCHA?start=2004&end=2143&rel=0" title="Finding the Money: taxes drive money" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+*Clip from* Finding the Money [@poitrasFindingMoney2023]*, 33:24–35:43. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=2004).*
+:::
+
+### Check your understanding {.unnumbered .unlisted}
+
+```{r}
+#| results: asis
+exams2forms::exams2forms(c("quiz/q2-6a.Rmd", "quiz/q2-6b.Rmd"), n = 1)
+```
+
+::: {.callout-tip collapse="true"}
+## Reflect
+
+- If taxes do not fund spending, what are the strongest remaining reasons to tax wealth or carbon emissions?
+- Explain the tax circuit in three sentences to someone who has never heard of MMT.
+:::

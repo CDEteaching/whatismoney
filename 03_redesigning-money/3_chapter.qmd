@@ -1,0 +1,12 @@
+---
+title: "Redesigning Money"
+lightbox: true
+---
+
+
+
+{{< include "3-1_why-redesign.qmd" >}}
+
+{{< include "3-2_complementary-currencies.qmd" >}}
+
+{{< include "3-3_comparing-architectures.qmd" >}}
