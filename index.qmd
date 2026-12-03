@@ -22,7 +22,7 @@ Work through chapters 1 to 7 in your own time. Every section ends with a short q
 ::: {.callout-note appearance="simple"}
 ## Spring course, University of Bern
 
-The same chapters are the preparation for four in-person sessions, in which we play the Trading Floor experiment, debate the Swiss debt brake, design a currency, and discuss climate finance with a guest. Hand-ins are submitted on ILIAS.
+The same chapters are the preparation for four in-person sessions, in which we play the Trading Floor experiment, run our own class currency, debate the Swiss debt brake, design a currency, and discuss climate finance with a guest. Hand-ins are submitted on ILIAS.
 
 See [Spring course overview](spring/overview.qmd).
 :::

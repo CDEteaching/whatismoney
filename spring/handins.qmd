@@ -23,7 +23,7 @@ Write a design brief for a currency that addresses a concrete social or ecologic
 3. **Governance:** an assessment against Ostrom's seven design principles.
 4. **Imaginary:** which imaginary of money does your design embody, and why?
 5. **Risks and limits:** what could go wrong (acceptance, legal limits, fraud, exclusion, scale), and how would you respond?
-6. **Reflection:** a short individual paragraph from each member on what they learned.
+6. **Reflection:** a short individual paragraph from each member on what they learned. You may draw on your experience with the [class currency](class-currency.qmd).
 
 **Length:** 2,500 to 3,000 words plus appendices. **Due:** two weeks after Session 4.
 

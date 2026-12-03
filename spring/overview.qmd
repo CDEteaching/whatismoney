@@ -23,6 +23,8 @@ The spring course uses this e-learning course as its backbone and adds four in-p
 | [4](session-4.qmd) | Money for sustainability: the Zambia case | 5, 7 | H4 |
 | | Final assignment: currency design brief | | two weeks after Session 4 |
 
+**Running through all four sessions:** the [class currency experiment](class-currency.qmd). The class has its own money from Session 1 to Session 4: you earn it, trade it, and pay a tax with it on Tax Day in Session 4.
+
 The order follows the chapters with one deliberate exception: the Trading Floor (chapter 6) is played in Session 1, *before* you read about money creation. Experiencing the four monetary systems first gives the theory in chapters 2 to 4 something concrete to attach to. You read chapter 6 afterwards, as part of hand-in H5.
 
 ## Assessment
@@ -32,6 +34,7 @@ The order follows the chapters with one deliberate exception: the Trading Floor 
 | Hand-ins H1 to H5 | pass/fail, at least 4 of 5 passed | on time, complete, and addressing the "What a good answer covers" checklist |
 | Quizzes | not graded | for your own self-check |
 | Active participation in the sessions | required | presence in at least 3 of 4 sessions |
+| Class currency experiment | not graded | part of active participation; the tax only decides the order of pitches in Session 4 |
 | Final assignment: currency design brief | graded | see [Hand-ins and assignments](handins.qmd) |
 
 ## Workload

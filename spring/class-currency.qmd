@@ -1,0 +1,60 @@
+# Class currency experiment {.unnumbered}
+
+The Trading Floor in Session 1 lets you experience four monetary systems in one afternoon. The class currency runs alongside it for the whole course: from Session 1 to Session 4, the class has its own money. You earn it, you may trade it, and at the end you need it to pay a tax. Living with a currency for a few weeks, as its user rather than its analyst, shows what chapters 2 and 3 describe: money is a designed relationship between an issuer and its users, not a thing.
+
+The experiment is adapted from a classroom prompt by Benjamin Wilson (SUNY Cortland, spring 2025), published by *Money on the Left* [@wilsonAssignmentPromptClassroom2025]. Wilson's starting point: "If money is a designed human construct, then we can design experiments that test various design elements to yield alternative outcomes." We have shortened his semester-long design to four sessions and added a link to the sectoral balances (section 2.5).
+
+## How it works
+
+| | |
+|---|---|
+| **Issuer** | The lecturer acts as the monetary authority. It can issue as much currency as it likes, but it cannot create more time, work, or expertise. |
+| **Name** | The class chooses the name in Session 1. |
+| **Form** | Stamped paper notes with a serial number. The issuer keeps a ledger of every note issued and every tax payment received. |
+| **Enterprises** | Groups of 3 to 4. Keep the same groups for the design studio in Session 3, the pitch in Session 4, and the final assignment. |
+| **Earning** | The issuer pays a fixed rate for contributions from the list below. Each payment is confirmed with a short form signed by the person who benefited (a peer, an event organiser, a volunteer coordinator). |
+| **Tax** | On Tax Day (start of Session 4), each group pays a tax of 20 units per member. Paying the tax is the condition for the group's pitch slot. |
+| **Trading** | Allowed. You may pay other participants in the class currency, for example for proofreading, for a summary of a session you missed, or for help with a hand-in. |
+| **Saving and lending** | Allowed. Whether and how groups lend to each other is up to them. |
+
+### What you can earn currency for
+
+The list follows Wilson's idea of rewarding work that means "mobilizing underutilized labor for social benefit" rather than ordinary coursework. All rates: **5 units per hour** of documented work.
+
+- **Peer support:** written feedback on another participant's hand-in, beyond what the course requires.
+- **Public events:** attending a public lecture or event on money, the economy, or sustainability (for example at CDE or the University of Bern), and posting a three-sentence report in the ILIAS forum.
+- **Community work:** volunteering with a local non-profit, such as a repair café, a food-sharing initiative, or a local currency initiative in Bern.
+- **Course commons:** helping to prepare a session, for example sorting the Trading Floor materials or documenting results on the flipchart.
+
+Hand-ins, quizzes, and attendance are **not** paid: they are the ordinary requirements of the course.
+
+## Timeline
+
+| When | What happens |
+|---|---|
+| **Session 1** (end) | Launch: groups form, the class names the currency, the rules and price list are handed out. |
+| **Between sessions** | Groups earn currency. The issuer pays out notes at the start of each session against the signed forms. |
+| **Sessions 2 and 3** (5 minutes each) | Ledger check: the issuer shows how many units have been issued so far, and how many each group holds. |
+| **Session 4** (start) | Tax Day: each group pays its tax. The issuer then shows the final ledger. |
+| **Session 4** (end) | Debrief, together with the closing circle (see below). |
+
+## Debrief questions
+
+1. **Why did you want the currency?** It has no value outside this classroom. What made it worth earning? (Section 2.6: taxes drive money.)
+2. **Who had to act first?** Could anyone pay the tax if the issuer had not spent first? (Section 2.4.)
+3. **The issuer's deficit is your saving.** Compare the units the issuer spent with the tax it collected. The difference is exactly what the class still holds. What would have happened if the issuer had spent only as much as it later collected? (Section 2.5: the sectoral balances.)
+4. **What was the real limit?** The issuer could print any number of notes. What limited how much currency could actually be earned? (Section 2.3: real resources, not money, set the limit.)
+5. **Which institutions did you invent?** Did groups lend to each other, specialise, or set internal rules? Who emerged as a leader, and how were conflicts solved? (Chapter 4: money as a commons.)
+6. **Was it fair?** Who found it easy to earn, and who struggled? What does this say about the design?
+
+## Reflection
+
+There is no separate hand-in. In the individual reflection of the final assignment (point 6 of the [currency design brief](handins.qmd)), you may draw on your experience with the class currency: what did it change in your understanding of money as a public project, and what would you design differently?
+
+## Facilitator notes
+
+- **Set the amounts so the issuer runs a deficit.** With a tax of 20 units per member, plan to issue roughly 1.5 times the total tax due over the course. Some groups will then hold a surplus after Tax Day, which makes debrief question 3 visible. If you issue less than the total tax, some groups cannot pay and must compete for scarce units: an instructive alternative, but tell participants in advance that the design may be changed.
+- **Make the experimental nature explicit** from the start, and stress that the currency is about governance, not grades. The tax affects only the order of pitches, never the assessment.
+- **Keep tracking simple:** one ledger (spreadsheet) with columns for date, group, units issued, and units received in tax. Show it at every ledger check.
+- **Counterfeiting:** stamped notes with serial numbers are usually enough. If someone does forge notes, discuss it in the debrief: why is it a problem for the issuer, and for the other users?
+- **Wilson's original** also lets groups set impact goals and track measures such as volunteer hours. For a four-session course, the price list above is enough; extend it if the course runs over a full semester.

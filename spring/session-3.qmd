@@ -17,4 +17,5 @@
 ## Facilitator notes
 
 - Optional field input: a short visit or video call with a local currency or WIR Bank representative. The script mentions a Bern example ("Bidi"); check whether it can be presented here. [to confirm]
-- Groups stay the same for the final assignment.
+- Groups stay the same for the final assignment, and are the same groups as in the [class currency](class-currency.qmd) experiment.
+- **Class currency:** pay out notes at the start and show the ledger for 5 minutes. Remind groups that Tax Day is at the start of Session 4.

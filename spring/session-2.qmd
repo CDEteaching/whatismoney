@@ -17,4 +17,5 @@
 ## Facilitator notes
 
 - Optional guest: an economist from the Federal Finance Administration or a think tank with a different position on the debt brake, invited to the hearing as an "expert witness".
+- **Class currency:** pay out notes against the signed forms at the start, and show the ledger (units issued so far, units held per group) for 5 minutes during the clarification round.
 - Post a selection of anonymised quiz statistics, if exported from ILIAS, to show which concepts need clarification.

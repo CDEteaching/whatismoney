@@ -12,11 +12,13 @@
 | 1:30 | Break |
 | 1:45 | Trading Floor, Rounds 3 and 4: private debt money, then mutual credit. Count the nuts and the outstanding debts after each round, and record them on a flipchart table. |
 | 2:30 | Debrief: compare the four rounds on productivity, distribution, and stress. Which round felt fairest? Which institution in real life does each round resemble? |
-| 2:50 | Outlook: hand-ins H2 and H5 for Session 2 |
+| 2:45 | Launch of the [class currency](class-currency.qmd): groups of 3 to 4 form, the class names the currency, rules and price list are handed out. |
+| 2:55 | Outlook: hand-ins H2 and H5 for Session 2 |
 
 ## Facilitator notes
 
 - **Materials:** full instructions in the facilitator PDF of the Trading Floor game (Slater and Saint Girons, CC BY-NC 4.0): playing cards, green paper slips, nuts or tokens, bowls, and flipchart.
 - **Group size:** the game works from about 10 players. With more than 25, run two trading floors in parallel with one facilitator each.
 - **Roles:** in Round 2 you play the central bank and tax office; in Round 3 the commercial bank. Keep a visible ledger of loans in Round 3.
+- **Class currency:** bring the stamped notes and the ledger template. The debrief of Round 2 (chartalist money with a tax) is a good moment to announce that the class will now get its own currency.
 - **Data:** photograph the flipchart results. They are the material for hand-in H5 and for Session 2.

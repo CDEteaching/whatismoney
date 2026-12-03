@@ -30,11 +30,27 @@ The documentary develops the tax circuit in more depth with a colonial example. 
 *Clip from* Finding the Money [@poitrasFindingMoney2023]*, 33:24–35:43. [Watch on YouTube](https://youtu.be/x3TJFoQWCHA?t=2004).*
 :::
 
+::: {.callout-tip collapse="true"}
+## Thought experiment: a currency for this class
+
+Imagine your lecturer announces a new class currency, inspired by a classroom experiment by Benjamin Wilson [@wilsonAssignmentPromptClassroom2025]. The notes are worthless outside the classroom. You can earn them by helping fellow students or volunteering locally. At the end of the course, every group must pay a tax of 20 units per member in this currency.
+
+Before reading on, write down your answers:
+
+1. Would you try to earn the currency? Why, if it buys nothing outside the classroom?
+2. Can anyone pay the tax if the lecturer has not first paid out any notes?
+3. The lecturer pays out 600 units during the course and collects 400 in tax. Where are the other 200?
+
+*Answers:* (1) Most people would, because they need it to pay the tax: the tax creates the demand for the currency, exactly as in the colonial example above. (2) No: the issuer has to spend first, otherwise there is nothing to pay the tax with. (3) They are held by the students as savings. The lecturer's "deficit" of 200 is the class's surplus of 200, the same logic as the sectoral balances in section 2.5. If the lecturer had collected everything it paid out, nobody could have kept any savings.
+
+**Spring course participants:** you will not just imagine this. See the [class currency experiment](../spring/class-currency.qmd).
+:::
+
 ### Check your understanding {.unnumbered .unlisted}
 
 ```{r}
 #| results: asis
-exams2forms::exams2forms(c("quiz/q2-6a.Rmd", "quiz/q2-6b.Rmd"), n = 1)
+exams2forms::exams2forms(c("quiz/q2-6a.Rmd", "quiz/q2-6b.Rmd", "quiz/q2-6c.Rmd"), n = 1)
 ```
 
 ::: {.callout-tip collapse="true"}

@@ -1,0 +1,28 @@
+Question
+========
+In a classroom currency experiment, the lecturer issues the currency and collects it back as a tax at the end of the course. Why must the lecturer pay out more currency than it collects in tax if students are to keep any savings?
+
+Answerlist
+----------
+* Because whatever the issuer collects back can no longer be held by the students: only the difference between what it pays out and what it collects remains as their savings
+* Because taxes must always exceed spending in a healthy system
+* Because the lecturer needs the surplus to fund next year's course
+* Because otherwise the currency would cause inflation in the classroom
+
+Solution
+========
+The students can only hold what the issuer has spent and not yet taxed back. If the issuer collects everything it paid out, the students' savings are zero. The issuer's deficit is the students' surplus, the same logic as the sectoral balances in section 2.5.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: In a classroom currency experiment, the
+extype: schoice
+exsolution: 1000
+exshuffle: TRUE

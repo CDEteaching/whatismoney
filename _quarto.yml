@@ -51,6 +51,7 @@ book:
     - part: "Spring course (in person)"
       chapters:
         - spring/overview.qmd
+        - spring/class-currency.qmd
         - spring/session-1.qmd
         - spring/session-2.qmd
         - spring/session-3.qmd
