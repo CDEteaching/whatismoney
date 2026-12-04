@@ -3,18 +3,144 @@ title: "Key Takeaways"
 lightbox: true
 ---
 
-What this module argued
- 1. **Money is not neutral.** Its architecture reflects the interests of those who create and govern it. This is not a radical claim, but what the evidence shows.
- 2. **The Metallist imaginary is a myth.** Barter economies did not precede money; the gold standard ended in 1971; the constraint on government spending is real productive capacity, not the budget.
- 3. **Money is created by credit, not by central banks controlling a fixed stock.** "Loans create deposits" is now accepted by central banks themselves.
- 4. **MMT follows from the Chartalist imaginary.** Currency-issuing governments face a real resource constraint and an inflation constraint, not a financial one.
- 5. **Complementary currencies are monetary experiments in governance.** They test different imaginaries of money, different perpetuum mobile mechanisms, and different purposes: some inclusive, some ecological, some both.
- 6. **The money commons is a framework, not a blueprint.** It challenges the expert monopoly on monetary design and opens space for community-based monetary governance.
+The nine takeaways below follow the course in three steps. Each card ends with links back to the sections where you can revisit the argument.
+
+## What money is {.unnumbered}
+
+::: {.grid .tk-grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-what}
+[1]{.tk-number}
+
+[Money is a promise, not a thing]{.tk-title}
+
+Every franc is a claim on someone: a bank, the state, a community. Its design reflects the interests of those who create and govern it. That is not a radical claim, but what the evidence shows.
+
+[Revisit: [1.1](../01_what-is-money/1_chapter.qmd#the-puzzle) · [1.3](../01_what-is-money/1_chapter.qmd#why-the-imaginary-matters)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-what}
+[2]{.tk-number}
+
+[The barter story is a myth]{.tk-title}
+
+No barter economy has been found that came before money. Money grew out of credit, debt, and obligations, and has not been tied to gold since 1971. How we imagine money's origin shapes what we believe is possible today.
+
+[Revisit: [1.2](../01_what-is-money/1_chapter.qmd#two-stories-about-the-origin-of-money) · [1.3](../01_what-is-money/1_chapter.qmd#why-the-imaginary-matters)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-what}
+[3]{.tk-number}
+
+[Banks create money when they lend]{.tk-title}
+
+When a bank grants a loan, it does not pass on savers' deposits: it creates a new deposit. "Loans create deposits" is now accepted by central banks themselves.
+
+[Revisit: [2.1](../02_money-at-work/2_chapter.qmd#where-does-money-come-from-endogenous-money-creation) · [2.2](../02_money-at-work/2_chapter.qmd#what-enables-investment-preconditions-for-money-creation)]{.tk-revisit}
+:::
+:::
+
+:::
+
+## What it means for public finances {.unnumbered}
+
+::: {.grid .tk-grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-public}
+[4]{.tk-number}
+
+[The limit is real resources, not money]{.tk-title}
+
+A state that issues its own currency cannot run out of it. What limits its spending is whether workers, materials, and technology are available, and the risk of inflation. This holds with fewer qualifications for Switzerland than for Zambia.
+
+[Revisit: [2.3](../02_money-at-work/2_chapter.qmd#what-limits-government-spending-and-is-more-money-always-inflationary) · [2.7](../02_money-at-work/2_chapter.qmd#limitations-of-mmt)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-public}
+[5]{.tk-number}
+
+[Taxes drive money, they do not fund it]{.tk-title}
+
+The state spends first. Taxes make people need its currency, and they take money out of circulation when prices rise. The class currency experiment shows the same logic on a small scale.
+
+[Revisit: [2.6](../02_money-at-work/2_chapter.qmd#what-are-taxes-for) · [class currency](../spring/class-currency.qmd)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-public}
+[6]{.tk-number}
+
+[A public deficit is someone else's surplus]{.tk-title}
+
+The balances of government, private sector, and rest of the world always add up to zero. A rule like the Swiss debt brake is therefore a political choice about who saves and who borrows, not a technical necessity.
+
+[Revisit: [2.4](../02_money-at-work/2_chapter.qmd#how-much-do-public-deficits-matter) · [2.5](../02_money-at-work/2_chapter.qmd#the-swiss-debt-brake-up-close)]{.tk-revisit}
+:::
+:::
+
+:::
+
+## How money could be different {.unnumbered}
+
+::: {.grid .tk-grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-different}
+[7]{.tk-number}
+
+[Every currency is an experiment in governance]{.tk-title}
+
+Bank money favours those who already have wealth and amplifies booms and busts. Citizen, municipal, and algorithmic money try other designs. The key question for each: what keeps it moving?
+
+[Revisit: [3.1](../03_redesigning-money/3_chapter.qmd#why-redesign-money-private-bank-money-drives-unsustainability) · [3.2](../03_redesigning-money/3_chapter.qmd#three-types-of-complementary-currency) · [3.3](../03_redesigning-money/3_chapter.qmd#comparing-monetary-architectures)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-different}
+[8]{.tk-number}
+
+[Money can be governed as a commons]{.tk-title}
+
+The money commons is a framework, not a blueprint. It challenges the experts' monopoly on monetary design and opens space for communities to set the rules of their own money.
+
+[Revisit: [4.1](../04_money-commons/4_chapter.qmd#the-commons-imaginary) · [4.2](../04_money-commons/4_chapter.qmd#key-design-principles) · [4.3](../04_money-commons/4_chapter.qmd#from-complementary-to-systemic)]{.tk-revisit}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.tk-card .tk-different}
+[9]{.tk-number}
+
+[For the climate, ask "do we have the resources?"]{.tk-title}
+
+Not "where does the money come from?" A public Climate Bank could create the credit the transition needs. Where a country must pay in a currency it cannot issue, as in Zambia, the financial constraint is real.
+
+[Revisit: [5.2](../05_money-sustainability/5_chapter.qmd#a-monetary-solution-climate-bank-and-climate-agency) · [5.4](../05_money-sustainability/5_chapter.qmd#case-financing-zambias-climate-transition)]{.tk-revisit}
+:::
+:::
+
+:::
+
+## Where to go from here {.unnumbered}
+
+- **Play it:** the [Trading Floor](../06_trading-floor/6_chapter.qmd) lets you experience four monetary systems in one afternoon.
+- **Read further:** the [key readings](../references.qmd#key-readings) list the books this course draws on most.
+- **Join in:** the [spring course](../spring/overview.qmd) adds four in-person sessions, a class currency, and a currency design studio.
 
 ::: {.callout-tip collapse="true"}
 ## Reflect
 
 - Revisit your very first answer to "Where does money come from?" (section 1.1). Write two or three sentences on how, or whether, your answer has changed.
-- Which of the six takeaways do you find least convincing, and what evidence would change your mind?
+- Which of the nine takeaways do you find least convincing, and what evidence would change your mind?
 - Which topic would you most want to pursue further, and in what form (essay, policy brief, campus currency design)?
 :::
